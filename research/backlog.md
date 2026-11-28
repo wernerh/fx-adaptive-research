@@ -6590,3 +6590,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   semiannually until 2024 (below power floor) and the statement calendar is not in the repo (calendar-blocked as B6).
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+- 2026-11-28 R512 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/ and knowledge/: "collateral" had no entry; "sanction" 8 (no tested item), "Ukraine" 2, "TTF" 11;
+  ~70 other calendar/flow/liquidity keywords (FOMC minutes, ECB accounts, swap line, TLTRO, TARGET2, dividend, early close, MSCI
+  rebalance ...) already have entries. Angles: (a) Eurosystem collateral-framework announcements -> EUR/USD; (b) EU Russia
+  sanctions-package announcements -> EUR/USD. One standard search each.
+  (a) Opened Hüttl, Ider & Kaldorf, "Collateral Policy Surprises", Bundesbank DP 22/2026 (doi 10.71734/DP-2026-22), landing page
+  https://www.bundesbank.de/en/publications/research/discussion-papers/collateral-policy-surprises-957108 and working-paper PDF
+  https://kaldorfmatthias.github.io/Files/Collateral_Policy_Surprises.pdf (first ~1/3 read verbatim): 44 collateral announcements
+  2007-2022, surprise = PC of intraday bank-stock reactions; effects on bank stocks, V2X, CDS, sovereign yields; abstract/intro do
+  not study EUR/USD. A reported null on USD/EUR (same-day/5-day/10-day, none significant) is in the unread part: UNVERIFIED. No OOS,
+  no costs. ~44 events over 16 years is below the R090 power floor and the surprise sign is not known in real time.
+  (b) Opened Kagerer, "The price of geoeconomic dependence: Sanction intensity and corporate credit spreads" (slides, Bocconi-CEPR-
+  Kiel workshop 10 Jun 2026), https://iep.unibocconi.eu/sites/default/files/media/attach/Kagerer_The%20price%20of%20geoeconomic%20dependence%20Sanction.pdf
+  (full deck read): euro-area corporate spreads only, 2022-2024; EUR/USD not studied; no OOS, no costs. Other hits (CESifo WP 12650,
+  UCLouvain thesis, Hawks-and-Doves J. Pol. Econ. 2025, FXStreet/news pages) not opened, not cited. Sanctions packages fall in
+  2022+ (val/OOS years), so no dev sample exists.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
