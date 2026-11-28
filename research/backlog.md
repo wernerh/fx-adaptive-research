@@ -6541,3 +6541,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   EUR/AUD commentary and a TradingView page (not opened, not cited). No study of EUR/USD after Australian CPI.
 - No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
   as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R509 (not an item; no item added)
+- 2026-11-28 R509 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "China CPI" and "Korean exports" had no entry. Angles: (a) China CPI/PPI
+  release (01:30 GMT) -> Asian-session EUR/USD; (b) Korea first-20-days export data (global-trade bellwether) -> EUR/USD. One
+  standard search each.
+  (a) Hits were FXStreet/VT Markets/IC Markets/ActionForex/XTB/XE headline pages (single-day AUD/EUR reactions; not evidence, not
+  opened, not cited) and CESifo WP 7239 (already logged). No study of EUR/USD drift after China CPI.
+  (b) Hits were FXStreet/ING/Bloomberg/MNI/Korea Times news and snaps on KRW and trade (not opened, not cited). No study of
+  EUR/USD after Korean early export data.
+- No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
+  as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

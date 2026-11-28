@@ -3490,3 +3490,8 @@ Why each run chose what it did, and any judgement calls.
 - **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: ISTAT Italian business/consumer confidence release -> EUR/USD, and Australian CPI release -> Asian-session EUR/USD.
 - **Action:** two standard searches; no new study opened (hits were calendar/headline pages or a paper already logged); no item added (see R508 refill note).
 - **Housekeeping note:** reused clone's local `main` again divergent (shallow-history artefact); left it untouched and worked on local branch `run` from origin/main, pushed HEAD:main.
+
+## 2026-11-28 R509 (unattended)
+- **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: China CPI/PPI release -> Asian-session EUR/USD, and Korea first-20-days export data -> EUR/USD.
+- **Action:** two standard searches; no new study opened (hits were headline/news pages or a paper already logged); no item added (see R509 refill note).
+- **Housekeeping note:** reused clone's local `main` was divergent (stale history); saved it as local branch `stale-local-main-backup` and reset local `main` to origin/main.
