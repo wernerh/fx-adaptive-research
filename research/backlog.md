@@ -6501,3 +6501,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Berkeley undergraduate project PDF (not opened, not cited, UNVERIFIED). No study of EUR/USD after Chinese trade data.
 - No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
   as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R506 (not an item; no item added)
+- 2026-11-28 R506 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "euro-area unemployment" and "Swiss CPI" had only incidental hits in earlier
+  refill notes. Angles: (a) Eurostat euro-area unemployment release (11:00 CET) -> EUR/USD; (b) Swiss CPI release -> EUR/USD
+  (CHF spillover). One standard search each.
+  (a) Hits were XTB/DailyFX/Dukascopy headline pages (single-day reactions; not evidence, not opened, not cited) and papers already
+  logged (Jandejsek MODUL MBA thesis 2021, Cardiff ORCA 33529, Cagliesi-Bina-Tivegna CEPGR2, Fed IFDP 823). No study of an EUR/USD
+  drift after the euro-area unemployment release.
+  (b) Hits were XTB/Forex.com/FXStreet commentary on USD/CHF single-day reactions (not opened, not cited). No study of EUR/USD after
+  Swiss CPI.
+- No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
+  as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
