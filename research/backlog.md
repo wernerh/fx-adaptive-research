@@ -6623,3 +6623,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Other hits (BCCh DTBC 433/962/1017/975, CEMLA, U. Chile) not opened, not cited.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+- 2026-11-28 R514 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive, whole word) over research/, knowledge/, agent_logs/: "Reserve Bank of India"/"RBI" and "Bank of Thailand" had no
+  entry. Angles: (a) Reserve Bank of India policy decisions -> Asian-session EUR/USD; (b) Bank of Thailand policy surprises ->
+  EUR/USD. One standard search each.
+  (a) Hits were FXStreet/TradersUnion news snaps (EUR/INR, USD/INR) and an RBI press release (not evidence, not cited). The one
+  study-like hit (Ideas for India, "Does forex intervention change how the rupee responds to monetary policy surprises") could not
+  be fetched (robots disallowed): UNVERIFIED, not used.
+  (b) Opened abstract page of Vithessonthi, "Monetary policy and the first- and second-moment exchange rate change during the global
+  financial crisis: Evidence from Thailand", J. Int. Fin. Markets, Inst. & Money 29 (2014) 170-194, doi 10.1016/j.intfin.2013.12.006,
+  https://econpapers.repec.org/RePEc:eee:intfin:v:29:y:2014:i:c:p:170-194 (full text not read): THB vs JPY/USD/GBP and THB/USD
+  forwards 2003-2011; "no effect on the baht against the dollar in the spot market"; same-event responses only; no EUR/USD, no drift
+  test, no OOS, no costs stated in abstract.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
