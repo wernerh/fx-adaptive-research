@@ -3500,3 +3500,4 @@ Why each run chose what it did, and any judgement calls.
 - **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: Global Dairy Trade auctions -> Asian-session EUR/USD (spillover), and Greek debt-crisis (Grexit) news in 2015 -> EUR/USD.
 - **Action:** two standard searches; two studies opened (Stein, Boston Fed WP 23-1; Haupenthal-Neuenkirch, Trier RP 8/16); neither covers EUR/USD or implies a post-event drift; no item added (see R510 refill note).
 - **Housekeeping note:** reused clone's local `main` was divergent (stale history); renamed it to local branch `stale-local-main-backup` (not pushed) and recreated local `main` from origin/main.
+- 2026-11-28 R511: Actions idle (last run 44712462069, recorded as E052); no backlog item ready -> refill pass (protocol step 4). Angles: yen-carry unwind -> next-day EUR/USD; MAS statements -> Asian-session EUR/USD. Result: no item added.

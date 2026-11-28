@@ -6572,3 +6572,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Event set is one-off (2015 only), not a repeatable rule.
 - No item added: no verified EUR/USD directional post-event evidence in either angle; event data not in repo. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R511 (not an item; no item added)
+- 2026-11-28 R511 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "yen carry" and "Asian open" had no entry ("carry unwind" 1, generic);
+  "Singapore" 2 (unrelated); ~60 other indicator/flow/calendar/technical keywords (Tankan, ZEW, Ifo, PMI, Sentix, JOLTS, TIC, gold,
+  Sydney, Hurst, wavelet, Kalman, cross-pair lead-lag ...) already have entries. Angles: (a) yen-carry unwind days (sharp USD/JPY
+  drop) -> next-day EUR/USD; (b) Monetary Authority of Singapore policy statements -> Asian-session EUR/USD. One standard search each.
+  (a) Opened Guyot, Montgomery & Yang, "Risk Premiums, Market Volatility, and Exchange Rate Dynamics: Evidence from the Yen Carry
+  Trade", Risks 14(3) 46 (2026), https://www.mdpi.com/2227-9091/14/3/46 (doi 10.3390/risks14030046; page partly read): JPY/USD only,
+  daily 2018-2024, in-sample VAR/Cholesky impulse responses, no EUR/USD, no OOS, no costs. BIS Bulletin 124 (Banerjee-Boneva-Pinter-
+  Sushko 2026), landing page https://www.bis.org/publications/bulletin-124-monetary-policy-transmission-exchange-rates-role-currency-carry-trades
+  opened (PDF not read): carry positions amplify policy-tightening transmission; no next-period EUR/USD rule stated (method UNVERIFIED).
+  IMF WP/19/136 and news/broker hits (CME, Axios, FXStreet, XTB, Forex.com) not opened, not cited. Lagged USD/JPY -> EUR/USD at daily
+  horizon is also close to the cross-pair lead-lag line already covered (R140 and later notes).
+  (b) Hits were CME/Econoday calendar pages only (not evidence, not cited). No study of EUR/USD after MAS statements; MAS met
+  semiannually until 2024 (below power floor) and the statement calendar is not in the repo (calendar-blocked as B6).
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
