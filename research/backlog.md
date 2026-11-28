@@ -6487,3 +6487,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   reversal experiments).
 - No item added: no verified EUR/USD directional evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+
+### Refill note R505 (not an item; no item added)
+- 2026-11-28 R505 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "leading index", "Chinese trade", "German trade", "Eurozone unemployment"
+  had no entry; ~50 other candidates (NY cut, option expiry, Caixin, Ramadan, SNB, PBoC/CNY fix, Riksbank, Hurst, wavelet, Kalman,
+  COT, risk reversals, EIA, quarter-end, FOMC minutes, ECB accounts, TARGET2, flash PMI, TIC, French/Spanish CPI R444 ...) already
+  have entries. Angles: (a) Conference Board Leading Economic Index release (10:00 NY) -> later EUR/USD drift; (b) China monthly
+  trade-balance release -> EUR/USD. One standard search each.
+  (a) Hits were XTB/FXStreet headline pages (single-day "USD muted" reactions; not evidence, not opened, not cited) and papers
+  already logged (Cagliesi-Bina-Tivegna CEPGR2, Lochstoer EFM06, Cardiff a2006_4, CESifo WP 7239). No study of a LEI-release drift.
+  (b) Hits were IG/XTB/FXStreet/poundsterlinglive commentary, an Investing.com calendar page, Fed IFDP 823 (already logged) and a
+  Berkeley undergraduate project PDF (not opened, not cited, UNVERIFIED). No study of EUR/USD after Chinese trade data.
+- No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
+  as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

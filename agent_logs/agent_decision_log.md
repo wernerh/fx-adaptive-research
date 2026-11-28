@@ -3470,3 +3470,8 @@ Why each run chose what it did, and any judgement calls.
 - **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: Euribor fixing (11:00 CET) -> intraday EUR/USD, and variance-ratio / return-autocorrelation predictability of intraday EUR/USD.
 - **Action:** two standard searches; no new study opened (hits were EMMI/wiki pages or papers already logged); no item added (see R504 refill note).
 - **Housekeeping note:** reused clone's local `main` still stale/divergent; left it untouched and worked on branch `run-r504` tracking origin/main.
+
+## 2026-11-28 R505 (unattended)
+- **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: Conference Board Leading Economic Index release -> later EUR/USD drift, and China monthly trade-balance release -> EUR/USD.
+- **Action:** two standard searches; no new study opened (hits were broker/calendar pages or papers already logged); no item added (see R505 refill note).
+- **Housekeeping note:** reused clone's local `main` still stale/divergent; left it untouched and worked on branch `run-R505` tracking origin/main.
