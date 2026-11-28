@@ -6553,3 +6553,22 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   EUR/USD after Korean early export data.
 - No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
   as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R510 (not an item; no item added)
+- 2026-11-28 R510 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Global Dairy Trade"/"GDT"/"Fonterra"/"dairy auction" and "Greece" had no
+  entry; ~50 other candidates (Ichimoku, Heikin-Ashi, Donchian, Keltner, KOF, Riksbank, RBNZ, Bank of Canada, Brexit, French
+  election, flash GDP, German CPI, TTF ...) already have entries. Angles: (a) Global Dairy Trade auction results -> Asian-session
+  EUR/USD (spillover); (b) Greek debt-crisis / Grexit news (2015) -> EUR/USD. One standard search each.
+  (a) Opened Stein, "Got Milk? The Effect of Export Price Shocks on Exchange Rates", FRB Boston WP 23-1 (2023),
+  https://www.bostonfed.org/publications/research-department-working-paper/2023/got-milk-the-effect-of-export-price-shocks-on-exchange-rates.aspx
+  (later JIE, doi 10.1016/j.jinteco.2025.104080, not opened): NZD/USD and NZD/AUD minute data 2010-2019, ~212 auctions; a 1% WMP
+  price surprise appreciates NZD ~0.01% within 15 min; contemporaneous only, no EUR/USD (not even as placebo), no OOS, no costs.
+  Needs WMP futures surprises (not in repo).
+  (b) Opened Haupenthal & Neuenkirch, "Grexit News and Stock Returns", Trier Research Papers in Economics 8/16 (2016),
+  https://www.uni-trier.de/fileadmin/fb4/prof/VWL/EWF/Research_Papers/2016-08.pdf: 30-min DAX/ATHEX/EUROSTOXX returns Jan-Aug 2015,
+  coded politician statements; effects within the same 30-min interval, lagged terms n.s.; no FX, no OOS, no costs. Other hits
+  were FXStreet/Investing.com commentary (not opened, not cited) and a Springer DOI 10.1007/s10479-019-03199-x (not opened, UNVERIFIED).
+  Event set is one-off (2015 only), not a repeatable rule.
+- No item added: no verified EUR/USD directional post-event evidence in either angle; event data not in repo. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
