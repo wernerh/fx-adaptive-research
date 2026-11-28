@@ -6514,3 +6514,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Swiss CPI.
 - No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
   as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R507 (not an item; no item added)
+- 2026-11-28 R507 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "economic sentiment", "Commission forecast" had no entry; ~70 other
+  candidates (Bund/BTP/Treasury auctions, jobless claims, Tankan, Beige Book, ZEW, Ifo, Sentix, ISM, Michigan, SLOOS, TLTRO, PCE,
+  carry unwind, Banxico, Landtag elections, US Treasury FX report, holidays ...) already have entries. Angles: (a) European
+  Commission Economic Sentiment Indicator release (11:00 CET, month-end) -> EUR/USD; (b) European Commission seasonal economic
+  forecast publication -> EUR/USD. One standard search each.
+  (a) Hits were FXBlue/FXStreet/CME-Econoday calendar and headline pages (not evidence, not opened, not cited). No study.
+  (b) Hits were papers already logged (ECARES 2013-235612, Bundesbank Monthly Report Jan 2026, Banco de Espana DT 2431, CESifo WP
+  7239), an EC forecast box on exchange-rate pass-through (macro, not FX returns), a JRC repository record and a Konstanz PDF (not
+  opened, not cited, UNVERIFIED), and an FXStreet headline. No study of EUR/USD drift after EC forecast publications.
+- No item added: no verified EUR/USD directional evidence in either angle; neither release history is in the repo (calendar-blocked
+  as B6). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

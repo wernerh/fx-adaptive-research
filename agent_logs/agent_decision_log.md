@@ -3480,3 +3480,8 @@ Why each run chose what it did, and any judgement calls.
 - **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: Eurostat euro-area unemployment release -> EUR/USD, and Swiss CPI release -> EUR/USD (spillover via CHF).
 - **Action:** two standard searches; no new study opened (hits were broker headline pages or papers already logged); no item added (see R506 refill note).
 - **Housekeeping note:** renamed the reused clone's stale/divergent local `main` to a `stale-main-backup-*` branch (not pushed, nothing deleted) and recreated `main` from origin/main.
+
+## 2026-11-28 R507 (unattended)
+- **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: European Commission Economic Sentiment Indicator release -> EUR/USD, and European Commission seasonal economic forecast publication -> EUR/USD.
+- **Action:** two standard searches; no new study opened (hits were calendar/headline pages or papers already logged); no item added (see R507 refill note).
+- **Housekeeping note:** reused clone's local `main` was again divergent (shallow-history artefact); saved it as local branch `backup-stale-main` (not pushed, nothing deleted) and reset `main` to origin/main.
