@@ -3485,3 +3485,8 @@ Why each run chose what it did, and any judgement calls.
 - **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: European Commission Economic Sentiment Indicator release -> EUR/USD, and European Commission seasonal economic forecast publication -> EUR/USD.
 - **Action:** two standard searches; no new study opened (hits were calendar/headline pages or papers already logged); no item added (see R507 refill note).
 - **Housekeeping note:** reused clone's local `main` was again divergent (shallow-history artefact); saved it as local branch `backup-stale-main` (not pushed, nothing deleted) and reset `main` to origin/main.
+
+## 2026-11-28 R508 (unattended)
+- **Decision:** protocol step 4 (refill). No ready item; last batch run 44712462069 completed and recorded (E052); nothing queued. Angles: ISTAT Italian business/consumer confidence release -> EUR/USD, and Australian CPI release -> Asian-session EUR/USD.
+- **Action:** two standard searches; no new study opened (hits were calendar/headline pages or a paper already logged); no item added (see R508 refill note).
+- **Housekeeping note:** reused clone's local `main` again divergent (shallow-history artefact); left it untouched and worked on local branch `run` from origin/main, pushed HEAD:main.
