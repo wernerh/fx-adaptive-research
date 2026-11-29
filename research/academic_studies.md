@@ -2765,3 +2765,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** GPIF working paper, 19 Mar 2025; [link](https://www.gpif.go.jp/en/investment/20250319_workingpaper_en.pdf) (opened 2026-11-29 R520 via web-fetch; fetch summary).
 - **Design/finding:** 2004-2024, 968 US release dates; same-day event regressions of asset returns on macro surprises; USD/JPY is the only FX series (Table 2 adj. R^2 10.38% per fetch summary). No predictive/lagged test, no OOS, no costs.
 - **Relevance:** **None**: no EUR/USD, contemporaneous only. **Status:** VERIFIED (opened, summary).
+
+### Schellekens & Duijm (2022), "Effectiveness of Central Bank Swap Lines in Alleviating the Mispricing of FX Swaps at the Start of the COVID-19 Pandemic" (added 2026-11-29 R521)
+- **Venue:** De Nederlandsche Bank Working Paper No. 752, Oct 2022; [link](https://www.dnb.nl/media/5k0dfjp4/working_paper_no_752.pdf) (opened 2026-11-29 R521 via web-fetch; first ~40k of ~59k characters read verbatim, rest fetch summary).
+- **Design/finding:** MMSR transaction-level FX-swap data; difference-in-differences with EUR/SEK as control around five March 2020 ECB/Fed swap-line dates (15, 18, 19, 20, 23 March). Outcome is the EUR/USD CIP deviation, not spot. Swap lines reduced part of the mispricing; announcement effect limited (Table 1: 15 Mar unfiltered 7-day +34.79*, 20 Mar filtered 7-day -27.31**). No OOS, no costs.
+- **Relevance:** **None** for spot direction: CIP basis only, one episode of five dates. **Status:** VERIFIED (opened).

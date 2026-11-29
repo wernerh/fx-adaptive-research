@@ -6719,3 +6719,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   The Edge) are commentary/news, not opened, not cited.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle (the one OOS test found is negative, on EUR/NOK).
   pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R521 (not an item; no item added)
+- 2026-11-29 R521 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Fed swap line" 0 hits, "central bank swap" 0, "Supreme Court" 0.
+  Angles: (a) Federal Reserve USD swap-line announcements / usage -> EUR/USD spot; (b) major US Supreme Court rulings -> EUR/USD.
+  One standard search each.
+  (a) Opened Schellekens & Duijm, DNB WP 752 (2022; logged in research/academic_studies.md): EUR/USD CIP deviation in FX swaps,
+  diff-in-diff vs EUR/SEK on five March-2020 dates; announcement effect limited; no spot-direction test, no OOS, no costs. Other
+  hits (NBER w31901, w28585, IMF WP 2023/096, ESM WP 77, ECB box) not opened, not cited. Swap-line operations cluster in 2008-2012
+  and 2020 (no dev-period event density).
+  (b) Hits are news/commentary only (XTB, FXStreet, Nasdaq, BNN Bloomberg, Business Recorder on the 2026 tariff ruling and the
+  2024 immunity ruling); not opened as evidence. No study; a handful of rare, non-scheduled events, below the power floor.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
