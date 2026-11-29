@@ -6756,3 +6756,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   a directional FX effect) plus an unrelated ECB WP; no study of an EUR/USD reaction to the Bund roll found; nothing cited.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R524 (not an item; no item added)
+- 2026-11-29 R524 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Bulgaria" 0 hits, "euro adoption" 0, "excessive deficit" 4,
+  "fiscal notification" 0, "European Semester" 0. Angles: (a) euro-area enlargement (euro adoption announcements / adoption dates)
+  -> EUR/USD; (b) Eurostat semi-annual EDP deficit/debt notification releases (April/October) -> EUR/USD. One standard search each.
+  (a) Opened Grigaliuniene, Celov & Hartwell, BAFES WP 20 (Bournemouth, 2018; JIFMIM 2020; logged in research/academic_studies.md):
+  euro-area national stock indices 1996-2015, in-sample event dummies and APARCH volatility; USD/EUR only a control variable; no
+  exchange-rate outcome, no OOS, no costs. Other hits (ZHAW copy, ECB Economic Bulletin focus box 2026/08) not opened, not cited.
+  Enlargement events are rare (a handful of dates in dev), below the power floor.
+  (b) Hits are Eurostat EDP press releases/methodology pages and KSH copies; no study of an exchange-rate reaction found; nothing
+  opened as evidence, nothing cited.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

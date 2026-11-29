@@ -2770,3 +2770,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** De Nederlandsche Bank Working Paper No. 752, Oct 2022; [link](https://www.dnb.nl/media/5k0dfjp4/working_paper_no_752.pdf) (opened 2026-11-29 R521 via web-fetch; first ~40k of ~59k characters read verbatim, rest fetch summary).
 - **Design/finding:** MMSR transaction-level FX-swap data; difference-in-differences with EUR/SEK as control around five March 2020 ECB/Fed swap-line dates (15, 18, 19, 20, 23 March). Outcome is the EUR/USD CIP deviation, not spot. Swap lines reduced part of the mispricing; announcement effect limited (Table 1: 15 Mar unfiltered 7-day +34.79*, 20 Mar filtered 7-day -27.31**). No OOS, no costs.
 - **Relevance:** **None** for spot direction: CIP basis only, one episode of five dates. **Status:** VERIFIED (opened).
+
+### Grigaliuniene, Celov & Hartwell (2018), "The More the Merrier? The Reaction of Euro Area Stock Markets to New Members" (added 2026-11-29 R524)
+- **Venue:** Bournemouth University BAFES Working Paper No. 20, 3 Apr 2018 (journal version: J. Int. Financ. Mark. Inst. Money 66, 2020); [link](https://ideas.repec.org/p/bam/wpaper/bafes20.html), [pdf](https://repec.bmth.ac.uk/bam/wp/BAFES20.pdf) (opened 2026-11-29 R524 via web-fetch; abstract verbatim, later sections fetch summary).
+- **Design/finding:** daily stock indices of 19 euro-area countries, 1996-2015; event dummies around euro adoption announcements/dates, CARs over 20/40 days, APARCH volatility models; USD/EUR only a macro control. Founding-member effects mostly insignificant; enlargement dampened local volatility. No OOS, no costs.
+- **Relevance:** **None**: no exchange-rate outcome, rare events. **Status:** VERIFIED (opened, partly summary).
