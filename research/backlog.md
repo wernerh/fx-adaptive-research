@@ -6745,3 +6745,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   also need consensus forecasts, which are not in the runner data.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+- 2026-11-29 R523 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "VIX settlement" 0 hits, "VIX expir" 2, "Bund futures roll" 0,
+  "futures roll" 3. Angles: (a) monthly VIX futures/options settlement (expiration) days -> EUR/USD; (b) Eurex Bund futures quarterly
+  roll -> EUR/USD. One standard search each.
+  (a) Hits are Cboe FAQ/settlement-calendar pages, an SEC PM-settlement pilot analysis (equity index options), a Revue Banque archive
+  page on a futures maturity (volatility) effect in EUR/USD (volatility, not direction; not opened, UNVERIFIED) and unrelated
+  conference/thesis pages; no study of a directional EUR/USD effect around VIX settlement found; nothing cited.
+  (b) Hits are Eurex roll-analysis news notes and a Eurex research paper on hedging bond futures with FX futures (hedge ratios, not
+  a directional FX effect) plus an unrelated ECB WP; no study of an EUR/USD reaction to the Bund roll found; nothing cited.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
