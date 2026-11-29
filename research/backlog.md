@@ -6884,3 +6884,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed (statsmodels was missing in this workspace; reinstalled via pip install -e ".[dev]"). 0 trials used (dev 262, val 9, total 271).
   Not a pipeline failure.
+
+### Refill note R533 (not an item; no item added)
+- 2026-11-29 R533 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "palladium" 0 hits, "platinum" 2 (SDC Platinum database only),
+  "MarketPsych" 0; silver, gold, Google Trends, StockTwits, Reddit, EPU already covered. Angles: (a) platinum/palladium price
+  changes -> later EUR/USD; (b) commercial news-sentiment indices (MarketPsych-type) -> later EUR/USD. One standard search each.
+  (a) Opened Ciner IRFA 52 2017 abstract: causality runs from ZAR to white metals, "no reverse causality ... from white metals to the
+  exchange rate"; no EUR/USD. Opened Papenfuß-Schischke-Rathgeber NAJEF 76 2025: metals are the forecast target, USD index weak
+  predictor; no FX target. Other hits (core.ac.uk, sapientia, zbw, HEC thesis, IJEEP, FXStreet correlation page) not opened, not cited.
+  (b) Opened Crone-Koeppel IEEE CIFEr 2014 abstract: AUD/USD only, cross-validated accuracy, no costs. Other hits (arXiv 2505.16136,
+  arXiv 2411.07560, Filippou et al. JFQA "media sentiment and currency reversals", FernUni CESA WP 02) already logged. MarketPsych data
+  is licensed and not in runner data.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

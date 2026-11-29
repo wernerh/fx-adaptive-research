@@ -2815,3 +2815,18 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** Bank of Japan Review Series, Aug 2026, Monetary Affairs Dept. and Financial Markets Dept.; [PDF](https://www.boj.or.jp/en/research/wps_rev/rev_2026/data/rev26e10.pdf) (opened 2026-11-29 R530 via web-fetch).
 - **Design/finding:** effect of BoJ's JGB purchase reductions (from 2024) on JGB yields/term premiums, market functioning and holdings; impact on rates "relatively small to date". Exchange rates are not an outcome; no OOS/costs.
 - **Relevance:** **None** for EUR/USD (no FX outcome; Rinban operation-level study not found). **Status:** VERIFIED.
+
+### Crone, Koeppel (2014), "Predicting exchange rates with sentiment indicators: An empirical evaluation using text mining and multilayer perceptrons" (added 2026-11-29 R533)
+- **Venue:** 2014 IEEE CIFEr, pp. 114-121; Lancaster EPrints [166200](https://eprints.lancs.ac.uk/id/eprint/166200) (abstract page opened 2026-11-29 R533 via web-fetch; full text not read).
+- **Design/finding:** text-mined news sentiment indicators as inputs to MLR/MLP models for AUD/USD returns; "sentiment indicators are explanatory for market movements of exchange rate returns"; out-of-sample directional accuracy 60.26% "using cross validation". Frequency, sample, lag structure not stated; no costs.
+- **Relevance:** **None** for EUR/USD: AUD/USD only, cross-validated (not walk-forward) evaluation, needs a news-text pipeline not in runner data. **Status:** VERIFIED (abstract only; body UNVERIFIED).
+
+### Ciner (2017), "Predicting white metal prices by a commodity sensitive exchange rate" (added 2026-11-29 R533)
+- **Venue:** International Review of Financial Analysis 52, 309-315; DOI [10.1016/j.irfa.2017.04.002](https://doi.org/10.1016/j.irfa.2017.04.002); EconPapers [page](https://econpapers.repec.org/RePEc:eee:finana:v:52:y:2017:i:c:p:309-315) (abstract opened 2026-11-29 R533 via web-fetch; full text paywalled).
+- **Design/finding:** South African rand exchange rate has "statistically and economically significant out of sample forecasting power" for palladium, platinum and silver; "no reverse causality is detected from white metals to the exchange rate". No EUR/USD; frequency/costs not stated.
+- **Relevance:** **None** for EUR/USD (direction runs FX -> metals, and reverse causality explicitly not found). **Status:** VERIFIED (abstract only; body UNVERIFIED).
+
+### Papenfuß, Schischke, Rathgeber (2025), "Factors of predictive power for metal commodities" (added 2026-11-29 R533)
+- **Venue:** North American Journal of Economics and Finance 76, 102309; DOI [10.1016/j.najef.2024.102309](https://doi.org/10.1016/j.najef.2024.102309); [open-access PDF](https://opus.bibliothek.uni-augsburg.de/opus4/files/117347/1-s2.0-S1062940824002341-main.pdf) (opened 2026-11-29 R533 via web-fetch; first ~30% read verbatim, rest UNVERIFIED).
+- **Design/finding:** monthly one-month-ahead rolling forecasts of 24 USD metal prices 1995-2019 (Clark-West vs random walk/AR(1)); beats benchmarks in 12 of 24; US Dollar Index is a candidate predictor with little predictive content. No FX target, no costs.
+- **Relevance:** **None** for EUR/USD (metals are the target, not FX). **Status:** VERIFIED (partially read).
