@@ -2775,3 +2775,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** Bournemouth University BAFES Working Paper No. 20, 3 Apr 2018 (journal version: J. Int. Financ. Mark. Inst. Money 66, 2020); [link](https://ideas.repec.org/p/bam/wpaper/bafes20.html), [pdf](https://repec.bmth.ac.uk/bam/wp/BAFES20.pdf) (opened 2026-11-29 R524 via web-fetch; abstract verbatim, later sections fetch summary).
 - **Design/finding:** daily stock indices of 19 euro-area countries, 1996-2015; event dummies around euro adoption announcements/dates, CARs over 20/40 days, APARCH volatility models; USD/EUR only a macro control. Founding-member effects mostly insignificant; enlargement dampened local volatility. No OOS, no costs.
 - **Relevance:** **None**: no exchange-rate outcome, rare events. **Status:** VERIFIED (opened, partly summary).
+
+### Lawson (2020, inferred), "Implications of the German Constitutional Court's Objection to the ECB's Public Sector Purchase Program" (added 2026-11-29 R526)
+- **Venue:** Yale Program on Financial Stability commentary (year not printed; content refers to the May 2020 ruling); [link](https://som.yale.edu/sites/default/files/2022-01/Liquidity_and_Market_Implications%20of%20the%20German%20Constitutional%20Court%E2%80%99s%20Objection%20to%20the%20ECB%E2%80%99s%20Public%20Sector%20Purchase%20Program.pdf) (opened 2026-11-29 R526 via web-fetch, fully read).
+- **Design/finding:** descriptive commentary on the PSPP and the court's arguments; no empirical test, no exchange-rate outcome. Only number: PSPP purchases "from €14.1 billion to €37.3 billion" Feb -> Mar 2020.
+- **Relevance:** **None**: no EUR/USD, no event study. **Status:** VERIFIED (opened).
+
+### Temprano Arroyo (2022), "The EU's Response to the COVID-19 Crisis: A Game Changer for the International Role of the Euro?" (added 2026-11-29 R526)
+- **Venue:** European Commission DG ECFIN, European Economy Discussion Paper 164, June 2022; [link](https://economy-finance.ec.europa.eu/system/files/2022-11/dp164_en_0.pdf) (opened 2026-11-29 R526 via web-fetch; opening ~40k chars and final section verbatim, middle sections fetch summary only).
+- **Design/finding:** descriptive analysis of NGEU/SURE bond supply ("more than EUR 900 bn" envisaged) and the euro's international role (composite index at constant exchange rates). EUR/USD is not an outcome; no event study, no lagged test, no OOS, no costs.
+- **Relevance:** **None** for intraday/daily direction. **Status:** VERIFIED (opened, partly summary).

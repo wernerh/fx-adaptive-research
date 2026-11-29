@@ -6784,3 +6784,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   an EUR/USD effect found; nothing opened as evidence, nothing cited. One event per year: below the power floor.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R526 (not an item; no item added)
+- 2026-11-29 R526 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Constitutional Court" 0 hits, "Karlsruhe" 0, "Bundesverfassungsgericht" 0,
+  "NextGenerationEU" 0, "EU bond auction" 0 ("SURE bonds" 1). Angles: (a) German Constitutional Court (BVerfG) rulings on ECB
+  programmes (OMT 2014/2016, PSPP 5 May 2020) -> EUR/USD; (b) EU joint-bond (NGEU/SURE) syndications -> EUR/USD. One standard search each.
+  (a) Opened Lawson, Yale YPFS commentary (logged in research/academic_studies.md): descriptive, no exchange-rate outcome, no test.
+  Other hits (ING THINK notes, CEPR Policy Insight 74, German Law Journal articles, Project Syndicate, arXiv 2202.12695) not opened
+  as evidence, not cited. A handful of ruling dates in dev: below the power floor.
+  (b) Opened Temprano Arroyo, DG ECFIN DP 164 (logged): international role of the euro, EUR/USD not an outcome. Other hits are EC
+  issuance calendars/press pages and a workshop proceedings PDF; not opened, not cited. NGEU/SURE issuance starts Oct 2020/2021:
+  almost no dev events.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
