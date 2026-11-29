@@ -6733,3 +6733,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   2024 immunity ruling); not opened as evidence. No study; a handful of rare, non-scheduled events, below the power floor.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R522 (not an item; no item added)
+- 2026-11-29 R522 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "TIC data" 0 hits, "Treasury International Capital" 1, "initial claims" 0,
+  "weekly jobless" 2. Angles: (a) monthly US Treasury International Capital (TIC) release -> EUR/USD; (b) weekly US initial jobless
+  claims release -> EUR/USD. One standard search each.
+  (a) Hits are US Treasury TIC press notices/topic pages, a FRED data table and CME/Econoday calendar pages; no study of an
+  exchange-rate reaction to the TIC release found; nothing opened as evidence, nothing cited.
+  (b) Hits are Dukascopy and FXStreet market commentary only; no study found; not opened as evidence. A surprise-based test would
+  also need consensus forecasts, which are not in the runner data.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
