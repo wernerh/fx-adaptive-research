@@ -6927,3 +6927,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   announcements/year are far below the R090 power floor on dev.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R536 (not an item; no item added)
+- 2026-11-29 R536 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "productivity" 0 hits, "unit labour" 0, "wage tracker" 0,
+  "compensation per employee" 0, "negotiated wage" 1, "unit labor" 1. Angles: (a) US productivity and unit labor costs release
+  -> EUR/USD; (b) ECB wage tracker / negotiated wage releases -> EUR/USD. Two standard searches for (a), one for (b).
+  (a) Hits were Andersen et al. IFDP 823 (logged), Dallas Fed GMPI WP 287 (logged), CME/Econoday calendar pages (not evidence),
+  and general news-effect papers (NBER w32596, w15020, IFDP 973, NY Fed CI 1-8; not opened, not cited). Opened Gerdrup-Hallerud-
+  Maffei-Faccioli, Norges Bank Staff Memo 5/2026 "Macroeconomic News and Exchange Rate Dynamics"
+  (https://www.norges-bank.no/contentassets/1da9f16a950d4dba9e5b1f32865cacd5/staff-memo-5-2026-macroeconomic-news.pdf):
+  EURNOK baseline, USDEUR repeat; CPI and policy-decision news only; daily/30-min event windows, "much of the immediate repricing
+  occurring within the first few minutes"; monthly SVAR/local projections; no productivity/ULC release in the part read, no lagged
+  intraday rule, no OOS or costs seen (remainder of PDF read only as summary, UNVERIFIED).
+  (b) Opened ECB press release 17 Jun 2026 (https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260617~79dfc49802.en.html):
+  "New data release: ECB wage tracker points to stable negotiated wage pressures in 2026"; no FX/market content; release time not
+  stated. The tracker is a recent publication (back-data from 2013, but release events are not in the dev period), so no dev sample.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
