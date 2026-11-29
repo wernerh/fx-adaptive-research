@@ -6798,3 +6798,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   almost no dev events.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R527 (not an item; no item added)
+- 2026-11-29 R527 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "excess bond premium" 0 hits, "Gilchrist" 0, "high-yield spread" 0,
+  "fund manager survey" 0, "Bank of America Fund Manager" 0. Angles: (a) US credit spreads / Gilchrist-Zakrajšek excess bond premium
+  -> EUR/USD; (b) BofA Global Fund Manager Survey USD positioning -> EUR/USD. One standard search each.
+  (a) Opened Hofmann-Shim-Shin BIS WP 775 landing page (logged in research/academic_studies.md): EME currencies vs USD, contemporaneous,
+  no EUR/USD. Re-opened Della Corte-Jeanneret-Patelli (AEA 2020 draft; already logged R201): quanto-CDS predictor of USD/EUR at
+  weekly+ horizons, needs licensed IHS Markit data not on the runner (unchanged R201 verdict). No study found on EBP or US HY spreads
+  -> EUR/USD; other hits (NBER w25092, w16427, Stein PDFs, NBER appendix) not opened as evidence, not cited. EBP is monthly
+  (~80 dev months): below the power floor.
+  (b) Hits are broker/news commentary (Continuum, Pound Sterling Live, Bloomberg, Benzinga, Saxo, Investing.com) only; no study.
+  Survey data proprietary and monthly; not in runner data.
+- No item added: no verified EUR/USD directional, lagged evidence testable with runner data in either angle. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

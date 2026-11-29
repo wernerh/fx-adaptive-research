@@ -2785,3 +2785,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** European Commission DG ECFIN, European Economy Discussion Paper 164, June 2022; [link](https://economy-finance.ec.europa.eu/system/files/2022-11/dp164_en_0.pdf) (opened 2026-11-29 R526 via web-fetch; opening ~40k chars and final section verbatim, middle sections fetch summary only).
 - **Design/finding:** descriptive analysis of NGEU/SURE bond supply ("more than EUR 900 bn" envisaged) and the euro's international role (composite index at constant exchange rates). EUR/USD is not an outcome; no event study, no lagged test, no OOS, no costs.
 - **Relevance:** **None** for intraday/daily direction. **Status:** VERIFIED (opened, partly summary).
+
+### Hofmann, Shim & Shin (2019), "Bond risk premia and the exchange rate" (added 2026-11-29 R527)
+- **Venue:** BIS Working Paper 775, March 2019; [link](https://www.bis.org/publ/work775.pdf) (opened 2026-11-29 R527 via web-fetch; the URL served the BIS landing page/abstract, PDF body not read).
+- **Design/finding:** 14 emerging-market economies vs the US dollar; local-currency sovereign spreads and credit risk premia co-move with bilateral USD exchange rates (abstract: "Such compression in yield spreads is driven by the decrease in the credit risk premium."). Contemporaneous co-movement framework; no EUR/USD, no lagged test, no OOS or costs on the landing page.
+- **Relevance:** **None** for EUR/USD direction. **Status:** VERIFIED (landing page opened; body UNVERIFIED).
