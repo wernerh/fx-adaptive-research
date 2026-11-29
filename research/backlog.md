@@ -6963,3 +6963,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   no costs. Euro-area/US Article IV conclusions are ~1 per year each, below the power floor.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R538 (not an item; no item added)
+- 2026-11-29 R538 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "triple witching" 0 hits, "quadruple witching" 0 ("witching" hits are
+  all "switching"), "Massa"/"Peress" 0, "MSCI" hits only in unrelated entries. Angles: (a) US equity quadruple-witching days
+  -> EUR/USD; (b) MSCI index rebalancing / weight-change dates -> EUR/USD. One standard search for each.
+  (a) Opened Caporale-Plastun, "Witching Days and Abnormal Profits in the US Stock Market", Brunel Economics and Finance WP 2117,
+  Oct 2021 (https://www.brunel.ac.uk/economics-finance-and-accounting/research/pdf/2117-Oct-GMC-Witching.pdf): Dow, S&P 500,
+  Nasdaq only, daily 2000-2021; negative same-day effect (S&P -0.24% vs +0.02% normal days), d(-1)/d(+1) mostly insignificant;
+  no FX, no OOS, costs not modelled. ~4 events/year (~20 dev events), below the R090 power floor.
+  (b) Opened IDEAS record of Hau-Massa-Peress, "Do Demand Curves for Currencies Slope Down? Evidence from the MSCI Global Index
+  Change", CEPR DP 4862, 2005 (https://ideas.repec.org/p/cpr/ceprdp/4862.html; abstract only, full text not read, UNVERIFIED):
+  one 2000-2002 MSCI reweighting episode (3 event dates); currencies of countries with falling weights depreciated vs USD at
+  announcement; opposite-signed effects on the two implementation dates; pairs not named in abstract; no OOS/costs. Single
+  episode outside dev; regular MSCI reviews have no verified EUR/USD directional evidence.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
