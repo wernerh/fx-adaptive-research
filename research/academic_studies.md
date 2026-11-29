@@ -2790,3 +2790,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** BIS Working Paper 775, March 2019; [link](https://www.bis.org/publ/work775.pdf) (opened 2026-11-29 R527 via web-fetch; the URL served the BIS landing page/abstract, PDF body not read).
 - **Design/finding:** 14 emerging-market economies vs the US dollar; local-currency sovereign spreads and credit risk premia co-move with bilateral USD exchange rates (abstract: "Such compression in yield spreads is driven by the decrease in the credit risk premium."). Contemporaneous co-movement framework; no EUR/USD, no lagged test, no OOS or costs on the landing page.
 - **Relevance:** **None** for EUR/USD direction. **Status:** VERIFIED (landing page opened; body UNVERIFIED).
+
+### Amini, Hudson, Urquhart et al. (2021), "Nonlinearity everywhere: Implications for empirical finance, technical analysis and value at risk" (added 2026-11-29 R528)
+- **Venue:** The European Journal of Finance 27(13), 1326-1349; DOI [10.1080/1351847X.2021.1900888](https://doi.org/10.1080/1351847X.2021.1900888); accepted manuscript [link](https://eprints.whiterose.ac.uk/170132/3/European%20Journal%20of%20Finance%20accepted.pdf) (opened 2026-11-29 R528 via web-fetch; PDF truncated, later sections not read verbatim).
+- **Design/finding:** US stocks 1925-2019 and 39 national stock indices 1994-2019; returns tend to reverse after large moves and trend after small ones. No currencies; no OOS or costs reported in the part read.
+- **Relevance:** **None** for EUR/USD direction (no FX data). **Status:** VERIFIED (manuscript opened; truncated part UNVERIFIED).
