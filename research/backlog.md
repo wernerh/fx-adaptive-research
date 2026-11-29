@@ -6866,3 +6866,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   for Kostakis-McBride-Sarno-Wang (already logged, move size not direction). No study of narrow-range breakout direction in FX.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R532 (not an item; no item added)
+- 2026-11-29 R532 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Brent settle"/"oil settlement"/"NYMEX settle" 0 hits; EIA report, LBMA
+  gold fix, CME FX settlement, Treasury close already covered. Angles: (a) NYMEX/ICE crude-oil settlement window and oil-price
+  changes -> later EUR/USD; (b) Treasury-futures daily settlement (15:00 ET) price pressure -> EUR/USD. One standard search each.
+  (a) Opened VSE "From the research" news item (https://research.vse.cz/?p=1821) on Bruna and Tran, Energy Economics 2023
+  (https://www.sciencedirect.com/science/article/abs/pii/S014098832300628X, not opened, UNVERIFIED): quarterly US/euro-area data
+  2001-2021; "oil price changes contribute significantly to the fluctuations in the EUR/USD exchange rate"; no intraday, lagged
+  out-of-sample or cost evidence. Opened CEEOL abstract (https://www.ceeol.com/search/article-detail?id=1375073): Dias et al.,
+  Journal of Ecohumanism 4(4) 2025, 2022-01-03..2024-12-08 (outside dev), association study; EUR/USD finding is about USD/JPY
+  ("The EUR/USD pair is influenced by the behaviour of the USD/JPY currency pair"), Brent effect on USD/CHF and USD/JPY; no OOS/costs.
+  No study of a crude-settlement-window effect on EUR/USD found.
+  (b) Hits were BoC SWP 2025-29, BoC SWP 2021-48, NY Fed SR1188 and Liberty Street "Treasury trading at the close", all already logged
+  in research/academic_studies.md; CME FX-markers pages are product notes. Nothing new.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed (statsmodels was missing in this workspace; reinstalled via pip install -e ".[dev]"). 0 trials used (dev 262, val 9, total 271).
+  Not a pipeline failure.
