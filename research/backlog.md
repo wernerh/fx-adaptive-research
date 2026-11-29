@@ -6827,3 +6827,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   no lagged directional study found. Not cited.
 - No item added: no verified EUR/USD directional, lagged evidence testable with runner data in either angle. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R529 (not an item; no item added)
+- 2026-11-29 R529 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Nvidia" 0 hits, "Apple earnings" 0, "Big Tech earnings" 0, "Fed speakers" 0,
+  "central bank speech" 0. Angles: (a) US mega-cap tech earnings releases (after US close) -> Asian-session EUR/USD; (b) Fed officials'
+  speeches / communication sentiment -> later EUR/USD. One standard search each.
+  (a) Hits are news/broker commentary (Fortune, IG, RTTNews, MarketScreener) or already-logged/unrelated papers (Bundesbank MR Jan 2026,
+  CEPGR2); no study on earnings releases -> EUR/USD. Not cited.
+  (b) Opened Ayadi-Ben Omrane-Wang-Welch SEF 40(5) 2023 abstract: contemporaneous jumps, Fed/ECB speech impact small, no OOS/costs.
+  Opened Menzio-Paris-Fersini FinNLP 2024 abstract: in-sample Granger causality from Fed minutes/speech sentiment, no OOS/costs; needs a
+  speech corpus and NLP sentiment not in runner data. Both logged in research/academic_studies.md.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

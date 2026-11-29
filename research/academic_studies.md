@@ -2795,3 +2795,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** The European Journal of Finance 27(13), 1326-1349; DOI [10.1080/1351847X.2021.1900888](https://doi.org/10.1080/1351847X.2021.1900888); accepted manuscript [link](https://eprints.whiterose.ac.uk/170132/3/European%20Journal%20of%20Finance%20accepted.pdf) (opened 2026-11-29 R528 via web-fetch; PDF truncated, later sections not read verbatim).
 - **Design/finding:** US stocks 1925-2019 and 39 national stock indices 1994-2019; returns tend to reverse after large moves and trend after small ones. No currencies; no OOS or costs reported in the part read.
 - **Relevance:** **None** for EUR/USD direction (no FX data). **Status:** VERIFIED (manuscript opened; truncated part UNVERIFIED).
+
+### Ayadi, Ben Omrane, Wang, Welch (2023), "Senior official speeches and severe price discontinuities in the foreign exchange market" (added 2026-11-29 R529)
+- **Venue:** Studies in Economics and Finance 40(5), 773-794; DOI [10.1108/SEF-01-2023-0015](https://doi.org/10.1108/SEF-01-2023-0015); IDEAS [page](https://ideas.repec.org/a/eme/sefpps/sef-01-2023-0015.html) (abstract opened 2026-11-29 R529 via web-fetch; full text paywalled, not read).
+- **Design/finding:** intraday currency jumps (jump-robust volatility estimator with seasonality) around senior official speeches and macro news; Fed and ECB speakers have "a relatively small impact on currency jumps". Contemporaneous event windows; pairs and sample not stated in abstract; no OOS or costs mentioned.
+- **Relevance:** **None** for lagged EUR/USD direction. **Status:** VERIFIED (abstract only; body UNVERIFIED).
+
+### Menzio, Paris, Fersini (2024), "Unveiling Currency Market Dynamics: Leveraging Federal Reserve Communications for Strategic Investment Insights" (added 2026-11-29 R529)
+- **Venue:** Proc. FinNLP-KDF-ECONLP 2024 (LREC-COLING workshop), ACL Anthology [2024.finnlp-1.10](https://aclanthology.org/2024.finnlp-1.10), pp. 94-102 (abstract page opened 2026-11-29 R529 via web-fetch; PDF not read).
+- **Design/finding:** NLP sentiment of FOMC minutes and speeches; abstract says sentiment Granger-causes EUR, USD, GBP, JPY, CNY exchange rates at decreasing lags. Pair quoting, frequency and sample not stated; no OOS test or costs mentioned.
+- **Relevance:** **Low**: lagged claim but in-sample Granger causality, needs a text-sentiment pipeline and speech corpus not in runner data; minutes are ~8/yr (below power floor). **Status:** VERIFIED (abstract only; body UNVERIFIED).
