@@ -6689,3 +6689,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   BNR decisions move EUR/RON, not EUR/USD.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+- 2026-11-29 R519 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Bjønnes"/"dealer behavio" 0 files; "convenience yield" 1 file (Zou entry,
+  contemporaneous); ~90 other central-bank, calendar, TA-indicator, ML and microstructure keywords already have entries. Angles:
+  (a) interdealer order flow / dealer inventory behaviour (Bjønnes-Rime) -> EUR/USD; (b) US Treasury convenience yield -> later
+  EUR/USD. One standard search each.
+  (a) Opened Bjønnes & Rime, Norges Bank WP ANO 2003/10 (logged in research/academic_studies.md): DEM/USD and NOK/DEM, one week of
+  1998 dealer records, information and inventory effects, cointegration in-sample; no lagged predictive test, no EUR/USD, no OOS, no
+  costs; dealer order flow not in the repo. Other hits (UiO memoranda 29/30-2000, Brandeis WP03, SIFR WP 0017, Bundesbank DP 05/2007,
+  Konstanz, BoC/Toronto conference files) not opened, not cited.
+  (b) Jiang-Krishnamurthy-Lustig, NBER w24439: fetch failed (permission not granted), UNVERIFIED; not cited for any finding. Other
+  hits (NBER w32092, AEA programme pages, Lustig slides, NBER Reporter 2024/4) not opened. Convenience-yield inputs (Treasury vs
+  foreign government yields) are not in the runner data.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
