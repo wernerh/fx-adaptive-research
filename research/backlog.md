@@ -6898,3 +6898,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   is licensed and not in runner data.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R534 (not an item; no item added)
+- 2026-11-29 R534 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "catch-up" 0 hits, "common dollar factor" 0, "dollar factor" 1,
+  "w28260" 0, "SSRN-id1930516" 0; arXiv 2512.12727 (EXFormer) and 1504.06235 already logged. Angles: (a) idiosyncratic (non-dollar-
+  factor) EUR component mean reversion / catch-up to the common dollar move; (b) high-frequency lead-lag from GBP/USD or USD/JPY to
+  EUR/USD with OOS and costs. One standard search each.
+  (a) Opened Chernov-Dahlquist-Lochstoer NBER WP 28260 (monthly, cross-sectional pricing; residual not tested as predictor) and
+  Verdelhan 2011 (contemporaneous factor shares, pseudo-OOS only). Other hits (BIS ccaconf2011, BoC SWP 2021-48, NBER w23726, JFQA
+  common macro factors, Bayes WP) not opened or already logged.
+  (b) Hits were EXFormer (logged), Stop-and-Reverse-MinMax lead-lag (logged), Durham repository item (logged) and NBER/UCT/UCP pages
+  not opened. Runner data is EUR/USD only (SPEC instrument rule), so a cross-pair residual is not testable without a SPEC change.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.

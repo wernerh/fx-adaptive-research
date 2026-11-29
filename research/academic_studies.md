@@ -2830,3 +2830,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** North American Journal of Economics and Finance 76, 102309; DOI [10.1016/j.najef.2024.102309](https://doi.org/10.1016/j.najef.2024.102309); [open-access PDF](https://opus.bibliothek.uni-augsburg.de/opus4/files/117347/1-s2.0-S1062940824002341-main.pdf) (opened 2026-11-29 R533 via web-fetch; first ~30% read verbatim, rest UNVERIFIED).
 - **Design/finding:** monthly one-month-ahead rolling forecasts of 24 USD metal prices 1995-2019 (Clark-West vs random walk/AR(1)); beats benchmarks in 12 of 24; US Dollar Index is a candidate predictor with little predictive content. No FX target, no costs.
 - **Relevance:** **None** for EUR/USD (metals are the target, not FX). **Status:** VERIFIED (partially read).
+
+### Chernov, Dahlquist, Lochstoer (2020), "Pricing Currency Risks" (added 2026-11-29 R534)
+- **Venue:** NBER Working Paper 28260; [PDF](https://nber.org/system/files/working_papers/w28260/w28260.pdf) (opened 2026-11-29 R534 via web-fetch; about half read, rest UNVERIFIED).
+- **Design/finding:** monthly G10-vs-USD returns 1985-2020 (daily data only for covariances); carry, real-exchange-rate and 12-month momentum signals; "the fraction of unpriced risk in these assets is at least 85%". No intraday/daily-lag tests; idiosyncratic residual not tested as a predictor; costs not seen in the part read.
+- **Relevance:** **None** for intraday EUR/USD (monthly horizon, cross-section). **Status:** VERIFIED (partially read).
+
+### Verdelhan (2011), "The Share of Systematic Variation in Bilateral Exchange Rates" (added 2026-11-29 R534)
+- **Venue:** working paper (NBER IFM conference, Oct 2011); [PDF](https://conference.nber.org/confer/2011/IFMf11/SSRN-id1930516.pdf) (opened 2026-11-29 R534 via web-fetch).
+- **Design/finding:** monthly 1983-2010, ~25 currencies vs USD; contemporaneous carry and dollar factors explain much of bilateral variation; only pseudo out-of-sample (factors assumed known); "Classic out-of-sample tests rarely beat the random walk." No costs.
+- **Relevance:** **None** (contemporaneous, monthly; no lagged EUR/USD signal). **Status:** VERIFIED.
