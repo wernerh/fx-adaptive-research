@@ -6676,3 +6676,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   journal files) not opened, not cited.
 - No item added: no new verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+- 2026-11-29 R518 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Bank of Israel" 1 file (holiday-list mention only), "Romania|BNR" 0
+  files, so both angles are new. Angles: (a) Bank of Israel rate decisions -> EUR/USD; (b) National Bank of Romania policy
+  announcements -> EUR/USD. One standard search each.
+  (a) Opened Kutai, Zigler & Zohar, "The Impact of Monetary Policy and its Communication on the Exchange Rate and Related
+  Uncertainty", Bank of Israel Research and Policy Analysis Notes 2025.01 (Feb 2025),
+  https://www.boi.org.il/media/c3cnm3xd/202501e.pdf (landing page and PDF read via extracted text): USD/ILS only, ~105 decisions
+  2012-2024, hourly/daily same-event windows; footnote 4 says persistence is not addressed; EUR/USD appears only as an implied-vol
+  control; no OOS, no costs. Not a lagged EUR/USD rule.
+  (b) Hits were BNR press releases, BNR site navigation pages, a UniCredit weekly and a news item; no study; not opened, not cited.
+  BNR decisions move EUR/RON, not EUR/USD.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
