@@ -6637,3 +6637,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   test, no OOS, no costs stated in abstract.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+- 2026-11-29 R515 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of this file): "Philippine" 0 hits, "Colombia" 0 hits, so both angles are new. Angles: (a) Bangko Sentral ng
+  Pilipinas policy surprises -> Asian-session EUR/USD; (b) Banco de la Republica (Colombia) policy surprises -> EUR/USD. One
+  standard search each.
+  (a) Opened https://core.ac.uk/works/130194255, "Reaction of the Philippine stock market to domestic monetary policy surprises: an
+  event study approach" (authors/year not shown on page): Philippine stocks only, daily, 2017-2022; no FX, no EUR/USD, no OOS, no
+  costs.
+  (b) Opened Villamizar, Banco de la Republica Borradores de Economia be_835 ("Identifying the Effects of Simultaneous Monetary
+  Policy Shocks" / "Fear of Floating under Inflation Targeting"; series/year not confirmed on page),
+  https://www.banrep.gov.co/sites/default/files/publicaciones/archivos/be_835.pdf (first half read verbatim, rest via summary,
+  partly UNVERIFIED): USD/COP daily 1999-2012, FX interventions have limited effects; no EUR/USD, no OOS, no costs.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
