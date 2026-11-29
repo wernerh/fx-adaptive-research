@@ -6770,3 +6770,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened as evidence, nothing cited.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R525 (not an item; no item added)
+- 2026-11-29 R525 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "debt brake" 0 hits, "Schuldenbremse" 0, "Davos" 0,
+  "World Economic Forum" 0. Angles: (a) German debt-brake / fiscal-rule reform announcements -> EUR/USD; (b) World Economic Forum
+  (Davos) annual-meeting week -> EUR/USD. One standard search each.
+  (a) Only study-like hit: IfW Kiel policy brief (Farzad), https://www.ifw-kiel.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/00fc1d9b-0299-421e-a028-a3a91baba3af-Policy_Brief_Farzad_englisch.pdf
+  -> redirects to kielinstitut.de, not fetchable this run: UNVERIFIED, not cited. Other hits are bank/asset-manager commentary
+  (ABN AMRO, Russell, SSGA, Morningstar) on the single March-2025 "fiscal bazooka" event. Events are rare and fall outside dev
+  (2015-2020): below the power floor.
+  (b) Hits are FX-broker daily notes (OFX, FXStreet, Convera, Investing.com) and news pieces on CHF exchange at Davos; no study of
+  an EUR/USD effect found; nothing opened as evidence, nothing cited. One event per year: below the power floor.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
