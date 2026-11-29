@@ -2805,3 +2805,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** Proc. FinNLP-KDF-ECONLP 2024 (LREC-COLING workshop), ACL Anthology [2024.finnlp-1.10](https://aclanthology.org/2024.finnlp-1.10), pp. 94-102 (abstract page opened 2026-11-29 R529 via web-fetch; PDF not read).
 - **Design/finding:** NLP sentiment of FOMC minutes and speeches; abstract says sentiment Granger-causes EUR, USD, GBP, JPY, CNY exchange rates at decreasing lags. Pair quoting, frequency and sample not stated; no OOS test or costs mentioned.
 - **Relevance:** **Low**: lagged claim but in-sample Granger causality, needs a text-sentiment pipeline and speech corpus not in runner data; minutes are ~8/yr (below power floor). **Status:** VERIFIED (abstract only; body UNVERIFIED).
+
+### Balima, Minea, Vinturis (2023), "Do sovereign credit rating events affect the foreign exchange market? Evidence from a treatment effect analysis" (added 2026-11-29 R530)
+- **Venue:** Southern Economic Journal 90(1), 156-181; DOI [10.1002/soej.12633](https://doi.org/10.1002/soej.12633); IDEAS [page](https://ideas.repec.org/a/wly/soecon/v90y2023i1p156-181.html) (abstract opened 2026-11-29 R530 via web-fetch; full text paywalled, not read).
+- **Design/finding:** entropy-balancing treatment-effect estimates of sovereign rating events on exchange rates; negative events lower exchange rates, effect significant only under flexible regimes and only for large (above one notch) negative events. Sample, currencies and event timing (same-day vs lagged) not stated in abstract; no OOS or costs mentioned.
+- **Relevance:** **None** for EUR/USD direction: US/euro-area large rating actions are a handful of dates (below power floor), no lagged predictive claim. **Status:** VERIFIED (abstract only; body UNVERIFIED).
+
+### Bank of Japan (2026), "Impact of the Bank of Japan's Reductions in JGB Purchases on the JGB Markets", BoJ Review 2026-E-10 (added 2026-11-29 R530)
+- **Venue:** Bank of Japan Review Series, Aug 2026, Monetary Affairs Dept. and Financial Markets Dept.; [PDF](https://www.boj.or.jp/en/research/wps_rev/rev_2026/data/rev26e10.pdf) (opened 2026-11-29 R530 via web-fetch).
+- **Design/finding:** effect of BoJ's JGB purchase reductions (from 2024) on JGB yields/term premiums, market functioning and holdings; impact on rates "relatively small to date". Exchange rates are not an outcome; no OOS/costs.
+- **Relevance:** **None** for EUR/USD (no FX outcome; Rinban operation-level study not found). **Status:** VERIFIED.

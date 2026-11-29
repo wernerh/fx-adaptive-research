@@ -6840,3 +6840,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   speech corpus and NLP sentiment not in runner data. Both logged in research/academic_studies.md.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R530 (not an item; no item added)
+- 2026-11-29 R530 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "S&P downgrade" 0 hits, "Moody" 1 (Baum et al., euro-area downgrades),
+  "yield curve control" 0, "YCC" 0, "Rinban" 3, "JGB purchase" 2. Angles: (a) US sovereign rating actions (S&P 2011, Fitch 2023,
+  Moody's 2025) -> EUR/USD; (b) BoJ Rinban JGB purchase operations -> Asian-session EUR/USD. One standard search each.
+  (a) Opened Balima-Minea-Vinturis SEJ 90(1) 2023 abstract: rating events move FX under flexible regimes, only large negative events
+  significant; timing, pairs, OOS and costs not stated. Other hits already logged (Baum et al. JFS 2016), equity-only (arXiv 2409.18443,
+  not opened) or broker commentary (Convera). US rating actions are ~3 dates (below power floor).
+  (b) Opened BoJ Review 2026-E-10: JGB yields/term premiums only, no FX outcome. Other hits are news snaps (MNI, FXStreet, Pound
+  Sterling Live, Business Recorder); no study of Rinban -> EUR/USD; operation calendar not in runner data. Both logged in
+  research/academic_studies.md.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
