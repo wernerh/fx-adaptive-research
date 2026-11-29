@@ -6650,3 +6650,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   partly UNVERIFIED): USD/COP daily 1999-2012, FX interventions have limited effects; no EUR/USD, no OOS, no costs.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+- 2026-11-29 R516 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Bank Negara" 0 files, "Peru" 0 files, so both angles are new. Angles:
+  (a) Bank Negara Malaysia policy statements -> Asian-session EUR/USD; (b) Central Reserve Bank of Peru policy surprises -> EUR/USD.
+  One standard search each.
+  (a) Opened Ho & Karagedikli, "Effects of Monetary Policy Communication in Emerging Market Economies: Evidence from Malaysia", CAMA
+  Working Paper 67/2021, https://crawford.anu.edu.au/sites/default/files/2025-07/67_2021_Ho_Karagedikli%280%29.pdf (title page,
+  abstract, Sections 1-4.1 read verbatim; rest not read): 97 BNM statements 2005-2020; MGS yields, KLIBOR, FBMKLCI, corporate
+  spreads; daily announcement-day changes; no FX asset at all, no EUR/USD, no OOS or costs in the part read.
+  (b) The one study-like hit (Perez-Forero & Vega, BCRP, "The dynamic effects of interest rates and reserve requirements", BIS CCA
+  conference Apr 2015) could not be read: the slide URL https://www.bis.org/events/ccaconf2015apr/vega_presentation.pdf returned
+  the event listing page only. UNVERIFIED, not used. Title points to macro transmission, not an FX event study. Other hits (PUCP
+  repository theses, BCRP REE 37, arXiv 2108.01026) not opened, not cited.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
