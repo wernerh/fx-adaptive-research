@@ -6912,3 +6912,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened. Runner data is EUR/USD only (SPEC instrument rule), so a cross-pair residual is not testable without a SPEC change.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R535 (not an item; no item added)
+- 2026-11-29 R535 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "credit impulse" 0 hits, "Finanzagentur" 0, "issuance plan" 0,
+  "Bund issuance" 0; ~100 other calendar/flow/indicator keywords (HICP, TIC, toshin, NGEU, stress test, FSR, M2/M3, buyback,
+  SLOOS, surprise index, dividends, ...) already covered. Angles: (a) credit impulse / credit growth -> later EUR/USD;
+  (b) German Finanzagentur quarterly issuance-plan announcements -> EUR/USD. One standard search each.
+  (a) Hits were Della Corte-Jeanneret-Patelli JFE 2023 (logged R201), Časta CNB WP 7/2022 (logged R397), AEA 2020/2021 drafts
+  (logged), JPE reader and Brunel thesis (not opened, not cited). Credit data are monthly/quarterly; nothing new.
+  (b) Opened Finanzagentur press release 8/2026 (https://www.deutsche-finanzagentur.de/fileadmin/user_upload/Pressemitteilung/en/2026/2026_09_24_PM_08_Issues_planned_by_the_Federal_government_for_the_4th_quarter_2026.pdf):
+  24 Sep 2026, Q4 2026 auction calendar, "The Federal government's issuance plan for the fourth quarter of 2026 remains unchanged";
+  no FX content. Other hits are Bundesbank/Finanzagentur calendar pages (not evidence). No study of an FX effect found; ~4
+  announcements/year are far below the R090 power floor on dev.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
