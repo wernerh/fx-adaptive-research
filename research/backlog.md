@@ -6664,3 +6664,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   repository theses, BCRP REE 37, arXiv 2108.01026) not opened, not cited.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+- 2026-11-29 R517 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "Czech National" 0 files, "Narodowy" 0 files, so both angles looked new.
+  Angles: (a) Czech National Bank policy announcements -> EUR/USD; (b) Narodowy Bank Polski policy surprises -> EUR/USD. One standard
+  search each.
+  (a) The only EUR/USD study hit was IES WP 23/2025 (IDEAS wp2025_23 / IES page), already in research/academic_studies.md; CESifo WP
+  7239 already logged; remaining hits (CNB FAQ on the 2013-2017 exchange-rate commitment, forex.com news, Springer s10663-023-09578-9,
+  NBER w16044, IMF WP/17/206, typeset.io) not opened, not cited. CNB decisions move EUR/CZK, not EUR/USD; no lagged EUR/USD evidence.
+  (b) The study hit was NBP WP 303 (Brzeszczynski-Gajdka-Kutan 2019), already opened and logged in an earlier refill note (PLN, not a
+  EUR/USD rule). Other hits (NBP WP 273, BIS Paper 73, RGU repository files, Bank i Kredyt 03/2017, IJME 2023-0026, SGH and Lodz
+  journal files) not opened, not cited.
+- No item added: no new verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
