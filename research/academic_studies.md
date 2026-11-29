@@ -2755,3 +2755,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** Norges Bank Working Paper ANO 2003/10 (27 Nov 2003); [link](https://www.norges-bank.no/globalassets/upload/import/publikasjoner/arbeidsnotater/pdf/arb-2003-10.pdf) (opened 2026-11-29 R519 via web-fetch; ~37% read verbatim, rest from fetch summary).
 - **Design/finding:** complete transaction records of four interbank dealers at one Scandinavian bank, one week (2-6 March 1998); DEM/USD (three dealers) and NOK/DEM. Quoted: "There is strong support for an information effect in incoming trades." and "We also find strong evidence of inventory control for all the four dealers." Order flow and prices cointegrated (in-sample).
 - **Relevance:** **None** for a new item: pre-euro, one week, proprietary dealer data, no lagged predictive regression of future price changes, no OOS, no costs; dealer order flow is not available in the repo (Dukascopy quotes only). **Status:** VERIFIED (partial text).
+
+### BSIC (2025/2026), "Do Norges Bank's Announced FX Transactions Contain Incremental Information About NOK Exchange Rate Dynamics?" (added 2026-11-29 R520)
+- **Venue:** Bocconi Students Investment Club article (student note, not peer-reviewed; authors not named; copyright 2025, data to Sep 2026); [link](https://bsic.it/wp-content/uploads/2026/10/NB-FX-Article.pdf) (opened 2026-11-29 R520 via web-fetch; fetch summary).
+- **Design/finding:** EUR/NOK, 5 Jan 2015-30 Sep 2026; Norges Bank's monthly announced daily FX amounts for the government. Per fetch summary, NOK 1bn higher announced daily amount weakens the krone ~0.41% on announcement day (p = 0.004); monthly expanding-window forecasts from Feb 2020 give OOS R^2 of -4.46% vs lagged controls; no costs.
+- **Relevance:** **None** for a new item: EUR/NOK only, no EUR/USD, negative OOS. **Status:** VERIFIED (opened, summary).
+
+### Saito & Miyazaki (2025), "Impact of macroeconomic news on asset returns and portfolio risk" (added 2026-11-29 R520)
+- **Venue:** GPIF working paper, 19 Mar 2025; [link](https://www.gpif.go.jp/en/investment/20250319_workingpaper_en.pdf) (opened 2026-11-29 R520 via web-fetch; fetch summary).
+- **Design/finding:** 2004-2024, 968 US release dates; same-day event regressions of asset returns on macro surprises; USD/JPY is the only FX series (Table 2 adj. R^2 10.38% per fetch summary). No predictive/lagged test, no OOS, no costs.
+- **Relevance:** **None**: no EUR/USD, contemporaneous only. **Status:** VERIFIED (opened, summary).

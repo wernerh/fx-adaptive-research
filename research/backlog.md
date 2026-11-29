@@ -6703,3 +6703,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   foreign government yields) are not in the runner data.
 - No item added: no verified EUR/USD directional, lagged evidence in either angle. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+
+### Refill note R520 (not an item; no item added)
+- 2026-11-29 R520 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "GPFG"/"Norwegian oil fund" 0 hits, "NBIM" 2, "GPIF" 3, "Japan Post" 0;
+  ~80 other central-bank, calendar, liquidity, sovereign-fund and communication keywords already have entries. Angles:
+  (a) Norges Bank's monthly announced daily FX transactions for the oil fund -> EUR/USD; (b) GPIF portfolio-rebalancing
+  announcements -> EUR/USD. One standard search each.
+  (a) Opened BSIC (Bocconi Students Investment Club) note "Do Norges Bank's Announced FX Transactions Contain Incremental
+  Information About NOK Exchange Rate Dynamics?" (student note, not peer-reviewed; logged in research/academic_studies.md):
+  EUR/NOK only, 2015-2026; announcement-day krone effect, expanding-window OOS R^2 negative (-4.46%) vs lagged controls, no costs;
+  no EUR/USD. Norges Bank monthly press releases (hits) not opened as evidence.
+  (b) Opened Saito & Miyazaki, GPIF working paper 2025-03-19 (macro-news impact on asset returns; logged): USD/JPY only, same-day
+  event regressions, no OOS, no costs; not about GPIF rebalancing announcements. Other hits (Euromoney, Continuum, forex.com,
+  The Edge) are commentary/news, not opened, not cited.
+- No item added: no verified EUR/USD directional, lagged evidence in either angle (the one OOS test found is negative, on EUR/NOK).
+  pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
