@@ -7147,3 +7147,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   forecasting paper (no FX). Monthly releases, survey data not in runner data.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R550 (not an item; no item added)
+- 2026-11-30 R550 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Reserve Bank of Australia" 0 hits (only "RBA" paper references),
+  "current account" 1 hit (R-era SNB sight-deposit note, not a release-effect test). Angles: (a) RBA policy announcements (Asian
+  session) -> later EUR/USD drift; (b) ECB monthly euro-area balance-of-payments / current-account release -> later EUR/USD.
+  Two standard searches.
+  (a) Hits: Kearns-Manners RBA RDP 2005-02 (already logged R456: own-currency vs USD contemporaneous reactions, no drift, no EUR/USD,
+  no OOS/costs) and Martins-Lopes arXiv 2411.16244 (already logged R328: volatility, not direction). IJCB 2006 PDF is the journal
+  version of RDP 2005-02; not opened again. No new source.
+  (b) Hits were ECB/Banque de France/Banco de Espana press releases of the monthly balance of payments (official data releases, no
+  FX-effect study; not opened, not cited). No study found.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence in either angle; RBA meets ~8-11 times a year (below
+  the R090 power floor on dev) and BoP releases are monthly with no consensus data in the pipeline. pytest 464 passed. 0 trials used
+  (dev 262, val 9, total 271). Not a pipeline failure.
