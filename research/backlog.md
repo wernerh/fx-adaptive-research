@@ -7037,3 +7037,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   power floor even if an FX effect existed.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R543 (not an item; no item added)
+- 2026-11-30 R543 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "construction PMI" 0 hits, "car registration"/"ACEA" 0 (~60 other
+  release, cross-asset and method keywords already have entries). Angles: (a) euro-area/German construction PMI releases -> later
+  EUR/USD drift; (b) ACEA monthly EU new-car registrations releases -> EUR/USD. Two standard searches.
+  (a) Hits were broker/news commentary only (XTB "Eurozone construction PMI in line with little effect on EUR/USD", FXStreet, City
+  Index; not evidence, not opened, not cited). No study. Consensus/surprise data not in runner data.
+  (b) Hits were ACEA press releases/calendar, national association PDFs, an ECB data page and news wires (Investing.com, RTTNews,
+  FXCM; not evidence, not opened). No study of FX reaction; ~12 releases/yr, low-salience release.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
