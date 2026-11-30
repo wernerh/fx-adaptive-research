@@ -7201,3 +7201,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added: no verified signed, lagged EUR/USD effect after either release; both are quarterly (~4 events/yr, below the R090
   power floor) and consensus surprise data are not available on the runner. pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). Not a pipeline failure.
+
+### Refill note R553 (not an item; no item added)
+- 2026-11-30 R553 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Italian CPI" 0, "Bogousslavsky" 0 (German state CPI, flash HICP, French CPI,
+  Heston-Korajczyk-Sadka same-hour persistence and intraday momentum already have entries). Angles: (a) Italian ISTAT preliminary
+  CPI/HICP release -> later EUR/USD; (b) infrequent-rebalancing intraday return periodicity (Bogousslavsky) -> EUR/USD. Two standard
+  searches.
+  (a) Hits were news wires (Newsquawk headlines), economic-calendar pages (CME/Econoday, FXBlue, Euronext) and one Pound Sterling
+  Live commentary piece; no study of EUR/USD reaction or drift after Italian CPI; none opened, none cited.
+  (b) Opened: Bogousslavsky, "Infrequent Rebalancing, Return Autocorrelation, and Seasonality", Journal of Finance 71(6), 2016,
+  2967-3006 (https://econpapers.repec.org/RePEc:bla:jfinan:v:71:y:2016:i:6:p:2967-3006, abstract page; DOI 10.1111/jofi.12436 not
+  opened): stock returns only (time series and cross-section), no FX; data frequency, OOS and costs not stated on the page
+  (UNVERIFIED in detail). Other hits (EPFL thesis, BL catalogue, St. Gallen WP 1914, Nottingham repository) not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle; (b) is the same-time-of-day persistence family already
+  covered (backlog R~503, R~1214). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
