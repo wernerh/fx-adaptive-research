@@ -7078,3 +7078,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   cited). No study. One election every ~4 years is far below the power floor.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R546 (not an item; no item added)
+- 2026-11-30 R546 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "insurance hedg" 0 hits, "pension rebalanc" 1 hit, "Polish" 1 hit (~60
+  other release, holiday, cross-asset, central-bank and method keywords already have entries). Angles: (a) pension/insurer FX hedge-
+  ratio rebalancing flows -> EUR/USD; (b) Polish zloty / CEE currencies leading EUR/USD intraday. Two standard searches.
+  (a) Opened: Danmarks Nationalbank Economic Memo No. 2 (2 May 2024), Steffensen, Jensen and Groenlund, "Currency hedging and the
+  Danish pension sector" (https://www.nationalbanken.dk/media/i5qlfplp/currency-hedging-and-the-danish-pension-sector.pdf): monthly
+  2019-2024 pension transaction data; contemporaneous OLS of USD/DKK hedge-rebalancing flows on dollar-asset value changes; EUR/USD
+  spot not studied; no lagged/out-of-sample forecast test, no trading costs (later part of the memo read via summary only, details
+  UNVERIFIED). Other hits (NBER w32453, ESRB WP 148, Pictet note, news) not opened, not cited. Flow data not in runner data.
+  (b) CESifo WP 7239 could not be opened (redirect to ifo.de blocked; contents UNVERIFIED, not cited). Other hits were news/broker
+  commentary (Reuters via TradingView, ING, BNY, FXStreet, MNI; not evidence, not opened). No verified study; PLN data not in runner data.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
