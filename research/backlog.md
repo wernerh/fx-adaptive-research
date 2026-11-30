@@ -7109,3 +7109,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Futures volume/OI not in runner data.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R548 (not an item; no item added)
+- 2026-11-30 R548 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "spread seasonality" 0 hits, "overnight-intraday" 0 hits, "Pasquariello" 0
+  hits (spread widening, Amihud, Roll measure, KMW clock premia already have entries). Angles: (a) EUR/USD quoted bid-ask spread level
+  or widening -> later EUR/USD return/direction; (b) overnight vs daytime (Asia vs Europe/US hours) return decomposition and reversal.
+  Two standard searches.
+  (a) Opened: Pasquariello, "The Microstructure of Currency Markets: an Empirical Model of Intra-day Return and Bid-Ask Spread
+  Behavior" (NYU Stern working paper, revision 9 Jul 2001, https://webuser.bus.umich.edu/ppasquar/intradayfx.pdf): DEM/USD (not EUR/USD)
+  Reuters indicative quotes, 1996, half-hourly; documents a reverse-U intraday spread profile that co-moves with volatility in the same
+  period; no predictive regression of later returns on spreads, no out-of-sample test, no trading costs for a strategy (second half of
+  the paper read via summary only, details UNVERIFIED). Other hits (Kaul-Sapp Y2K liquidity, Southampton/Massey/Brandeis working papers)
+  not opened, not cited.
+  (b) Hits were Krohn-Mueller-Whelan clock premia, UIP in high frequency, FMG DP961 and AEA 2019/2020 session papers (all already in
+  research/academic_studies.md or earlier refill notes) and Lou-Polk-Skouras "Tug of War" (equities, already noted). No new study opened;
+  overnight/daytime windows of EUR/USD are already covered by E009 hour cells and the KMW tests on dev/val.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
