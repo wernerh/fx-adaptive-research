@@ -7311,3 +7311,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Hits were CME Group Econoday calendar entries and an Investing.com calendar page; no study; none opened, none cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R562 (not an item; no item added)
+- 2026-11-30 R562 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "German retail" 0, "Destatis retail" 0, "Ivey" 0. Angles: (a) Destatis
+  German retail sales release (08:00 CET) -> later EUR/USD drift; (b) Canadian Ivey PMI release -> later EUR/USD drift. Two
+  standard searches.
+  (a) Hits were FXStreet/Mitrade release headlines and an XTB "EUR muted" flash note; no study of EUR/USD reaction or drift; none
+  opened, none cited.
+  (b) Hits already logged (BoC SAN 2025-10, BoC SAN 2018-39, Ghazei UVic essay, BoC SWP 2025-33); no Ivey-specific or EUR/USD
+  drift study; none newly opened, none cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
