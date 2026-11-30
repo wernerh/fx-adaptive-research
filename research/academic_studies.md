@@ -2840,3 +2840,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** working paper (NBER IFM conference, Oct 2011); [PDF](https://conference.nber.org/confer/2011/IFMf11/SSRN-id1930516.pdf) (opened 2026-11-29 R534 via web-fetch).
 - **Design/finding:** monthly 1983-2010, ~25 currencies vs USD; contemporaneous carry and dollar factors explain much of bilateral variation; only pseudo out-of-sample (factors assumed known); "Classic out-of-sample tests rarely beat the random walk." No costs.
 - **Relevance:** **None** (contemporaneous, monthly; no lagged EUR/USD signal). **Status:** VERIFIED.
+
+### Wang & Zhao (2024), "Pre-Refunding Announcement Gains in U.S. Treasurys" (added 2026-11-30 R541)
+- **Venue:** SocArXiv preprint xucf8; [RePEc abstract](https://ideas.repec.org/p/osf/socarx/xucf8.html) (opened 2026-11-30 R541 via web-fetch; abstract only, full text UNVERIFIED).
+- **Design/finding (abstract):** long-term US Treasury returns on the day before quarterly Treasury Refunding Announcements, "since the 1990s"; substantial positive pre-announcement returns; a 4-days-a-year strategy with Sharpe "over 4". No FX, no OOS/costs stated in abstract.
+- **Relevance:** **None** for EUR/USD (bond target; ~4 events/yr, ~24 on dev, below power floor). **Status:** VERIFIED (abstract only).
+
+### Bi, Phillot & Zubairy (2026), "Treasury Supply Shocks: Propagation Through Debt Expansion and Maturity Adjustment" (added 2026-11-30 R541)
+- **Venue:** NBER Working Paper 35098 (Apr 2026); [PDF](https://www.nber.org/system/files/working_papers/w35098/w35098.pdf) (opened 2026-11-30 R541 via web-fetch; partially read, rest UNVERIFIED).
+- **Design/finding:** daily Treasury supply shocks from refunding announcements Oct 1998-Feb 2025; debt shock raises 10y yield 1.7bp on impact (2.8bp peak); maturity extension raises 10-2 spread 1.7bp. Treasury futures, yields, term premia, credit spreads; no FX in the part read; no OOS/costs.
+- **Relevance:** **None** for EUR/USD (no exchange-rate evidence). **Status:** VERIFIED (partially read).
