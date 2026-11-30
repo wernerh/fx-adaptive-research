@@ -7127,3 +7127,23 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   overnight/daytime windows of EUR/USD are already covered by E009 hour cells and the KMW tests on dev/val.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R549 (not an item; no item added)
+- 2026-11-30 R549 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "import prices" 1 hit, "inflation expectations survey" 0 hits,
+  "University of Michigan" 1 hit (other release, holiday, calendar and method keywords already have entries). Angles: (a) US import
+  price index release -> later EUR/USD; (b) consumer inflation-expectations survey releases (NY Fed SCE, UMich) -> later EUR/USD.
+  Two standard searches.
+  (a) Opened: Cagliesi, Della Bina and Tivegna, "Market Response to News: Rationality and Conformism in an Euro-Dollar Exchange Rate
+  Model" (Greenwich WP CEPGR2, 2014, https://gala.gre.ac.uk/11195/1/CEPGR2_Cagliesi_Bina_Tivegna.PDF; already in
+  research/academic_studies.md): EUR/USD, three 8-hour zones 2003-2011, 68 indicators but US import prices not among them; same-zone
+  and up-to-3-zone lagged news responses (news-conditioned, not a forecast of later returns from prices); no out-of-sample test or
+  costs in the parts read (final section not read, details UNVERIFIED). Other hits (Norges Bank Staff Memo 5/2026 and IFDP 823 already
+  logged; USITC pass-through page and Dukascopy market commentary not evidence, not opened). Consensus/surprise data not in runner data.
+  (b) Opened: Binder, Campbell and Ryngaert, "Consumer Inflation Expectations: Daily Dynamics" (MPRA 117628, 15 Dec 2022,
+  https://mpra.ub.uni-muenchen.de/117628/1/Binder_Campbell_Ryngaert%20SCE%20R1b.pdf; already in research/academic_studies.md):
+  survey expectations are the outcome, no FX outcome; contemporaneous event windows; no OOS/costs (second half read via summary only,
+  details UNVERIFIED). Other hits were broker/news commentary (FXStreet, XTB, BNY; not evidence, not opened) and a euro-area inflation
+  forecasting paper (no FX). Monthly releases, survey data not in runner data.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
