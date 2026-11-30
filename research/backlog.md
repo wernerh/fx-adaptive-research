@@ -7216,3 +7216,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (UNVERIFIED in detail). Other hits (EPFL thesis, BL catalogue, St. Gallen WP 1914, Nottingham repository) not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle; (b) is the same-time-of-day persistence family already
   covered (backlog R~503, R~1214). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R554 (not an item; no item added)
+- 2026-11-30 R554 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "consumer credit" 0, "Spanish unemployment" 0, "registered unemployment" 0.
+  Angles: (a) US Federal Reserve G.19 consumer credit release (15:00 NY) -> later EUR/USD drift; (b) Spanish registered unemployment
+  (paro registrado) release (09:00 CET) -> later EUR/USD drift. Two standard searches.
+  (a) Hits were FXStreet release headlines (actual vs consensus) and the Bundesbank Monthly Report Jan 2026 EUR/USD drivers page
+  (already logged R545); no study of EUR/USD reaction or drift after consumer credit; none opened, none cited.
+  (b) Hits were economic-calendar pages (FXBlue, Investing.com, MetaTrader), a TradingView chart idea and a ForexCracked headline;
+  no study; none opened, none cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
