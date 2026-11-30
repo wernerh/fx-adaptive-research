@@ -7179,3 +7179,25 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle (a
   semiconductor-index signal would be a mechanism without evidence and needs a second data source; Korean exports are monthly, below
   the R090 power floor, with no consensus data). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R552 (not an item; no item added)
+- 2026-11-30 R552 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "China GDP"/"Chinese GDP" 0, "Japan GDP"/"Japanese GDP" 0 (BoJ, Tankan,
+  China CPI/PPI, Chinese trade data, Baum-Kurov-Wolfe JIMF 2015 and NBER w15020 already have entries). Angles: (a) China quarterly
+  GDP release (10:00 Beijing) -> later Asian-session EUR/USD; (b) Japanese preliminary quarterly GDP release (08:50 Tokyo) -> later
+  EUR/USD. Two standard searches.
+  (a) Opened: Mathews, "The Effect of Chinese Macroeconomic News on Australian Financial Markets", RBA Bulletin, December 2016
+  (https://www.rba.gov.au/publications/bulletin/2016/dec/6.html): AUD/USD, Australian bond and equity futures, 2000-2016, absolute
+  price change in a 20-minute window around release; China GDP adds AUD/USD volatility (0.05 per cent, full sample). Volatility only,
+  no signed return, no drift, no surprise measure, no EUR/USD, no OOS/costs (page read to ~70 %, rest UNVERIFIED).
+  Opened: Gutierrez, Turen and Vicondoa, "Global Financial Spillovers of Chinese Macroeconomic Surprises", working paper, 1 July 2026
+  (https://economia.uc.cl/wp-content/uploads/2026/08/GTV_China_News.pdf): Bloomberg-consensus surprises 2006-2024; GDP surprises not
+  significant for most assets (Chinese stocks 60-min coefficient 11.16, SE 21.94); significant effects come from industrial
+  production; exchange rates only in the literature review, no EUR/USD outcome, no OOS/costs (tail of PDF read only in summary,
+  UNVERIFIED in detail). Other hits (IMF WP 2025/133, Investing.com commentary, Buffalo State RMB paper, Berkeley undergraduate
+  project, Bank of Canada SWP 834 = Baum-Kurov-Wolfe already logged) not opened or already logged, not cited.
+  (b) Hits were Hashimoto-Ito NBER w15020 (already logged: USD/JPY, contemporaneous/volatility), Fatum et al. (already logged) and
+  CIRJE/Dallas Fed papers on USD/JPY announcement reactions; no study of EUR/USD drift after Japanese GDP; not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect after either release; both are quarterly (~4 events/yr, below the R090
+  power floor) and consensus surprise data are not available on the runner. pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). Not a pipeline failure.
