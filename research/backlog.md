@@ -7162,3 +7162,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence in either angle; RBA meets ~8-11 times a year (below
   the R090 power floor on dev) and BoP releases are monthly with no consensus data in the pipeline. pytest 464 passed. 0 trials used
   (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R551 (not an item; no item added)
+- 2026-11-30 R551 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "semiconductor" 0, "SOX" 0, "Korea export" 0 hits. Angles: (a) semiconductor
+  equity index (SOX / STOXX semis) daily return -> next-day EUR/USD; (b) South Korean monthly export data release -> later EUR/USD.
+  Two standard searches.
+  (a) Opened: Chen and Hsu, "Do stock markets have predictive content for exchange rate movements?", Journal of Forecasting 38(7)
+  699-713, 2019, DOI 10.1002/for.2592 (vLex preview https://law-journals-books.vlex.com/vid/do-stock-markets-have-855666256; already
+  in research/academic_studies.md): broad stock-return differentials, daily, in- and out-of-sample claim in abstract; currencies,
+  lag structure and costs not visible (paywall, UNVERIFIED). Same mechanism already tested as B35/E037 (NONE). Other hits were broker
+  commentary (LiteFinance, FXStreet, Euronext), STOXX index pages and arXiv 2408.13214 (already logged); not evidence, not cited.
+  No sector-specific (semiconductor) evidence found.
+  (b) Hits were data pages (FRED, Trading Economics, CME Econoday) and news/commentary (Korea Times, Asiae, Saxo) on USD/KRW; no study
+  of EUR/USD after Korean export releases; not opened, not cited.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle (a
+  semiconductor-index signal would be a mechanism without evidence and needs a second data source; Korean exports are monthly, below
+  the R090 power floor, with no consensus data). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
