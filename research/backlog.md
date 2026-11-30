@@ -7287,3 +7287,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   new study; none opened, none cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R560 (not an item; no item added)
+- 2026-11-30 R560 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Swedish CPI" 0, "lumber" 0, "Riksbank WP 456"/"Financial Flows and
+  Exchange Rate Dynamics" 0. Angles: (a) Statistics Sweden CPI release (08:00 CET) -> later EUR/USD drift; (b) lumber futures
+  returns -> later EUR/USD. Two standard searches.
+  (a) New hit opened: Artta-Nessén-Savoia-Vredin Riksbank WP 456 (2025): daily Riksbank FX operations -> EURSEK/USDSEK local
+  projections, in-sample, no OOS/costs, not a CPI-release study (logged in research/academic_studies.md). Norges Bank Staff
+  Memo 5/2026 already logged (R536). Rest FXStreet/XTB/Continuum SEK release commentary; none opened, none cited.
+  (b) Hits were commodity-currency/exchange-rate-forecasting papers (NBER c11859, RBA RDP 2004-07, Rossi 2008 workshop, others);
+  none mention lumber in the result snippets; none opened, none cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
