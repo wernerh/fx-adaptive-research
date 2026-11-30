@@ -7241,3 +7241,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   none opened, none cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R556 (not an item; no item added)
+- 2026-11-30 R556 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Swiss KOF" 0, "KOF" 1 (unrelated), "Eurostat trade balance" 0. Angles:
+  (a) Swiss KOF Economic Barometer release -> later EUR/USD drift; (b) Eurostat euro-area trade balance release -> later EUR/USD
+  drift. Two standard searches.
+  (a) Hits were FXStreet/Mitrade/TMGM/Admiral headlines on CHF after KOF releases (news, not studies; none cited) and Jäggi-
+  Schlegel-Zanetti SJES 2019 (opened, entry in research/academic_studies.md): 5-minute contemporaneous surprise responses of
+  CHF/JPY crosses, no KOF, no EUR/USD, no lagged drift, no OOS/costs.
+  (b) Hits were Dukascopy market-news items and CME/Econoday calendar pages; no study; none opened, none cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.

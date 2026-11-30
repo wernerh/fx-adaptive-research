@@ -2850,3 +2850,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Venue:** NBER Working Paper 35098 (Apr 2026); [PDF](https://www.nber.org/system/files/working_papers/w35098/w35098.pdf) (opened 2026-11-30 R541 via web-fetch; partially read, rest UNVERIFIED).
 - **Design/finding:** daily Treasury supply shocks from refunding announcements Oct 1998-Feb 2025; debt shock raises 10y yield 1.7bp on impact (2.8bp peak); maturity extension raises 10-2 spread 1.7bp. Treasury futures, yields, term premia, credit spreads; no FX in the part read; no OOS/costs.
 - **Relevance:** **None** for EUR/USD (no exchange-rate evidence). **Status:** VERIFIED (partially read).
+
+### Jäggi, Schlegel & Zanetti (2019), "Macroeconomic surprises, market environment, and safe-haven currencies" (added 2026-11-30 R556)
+- **Venue:** Swiss Journal of Economics and Statistics 155, article 5; DOI [10.1186/s41937-019-0031-9](https://doi.org/10.1186/s41937-019-0031-9) (opened 2026-11-30 R556 via web-fetch; ~80% read verbatim up to the conclusions; regression tables and appendix not read; author names from the summarised page tail, UNVERIFIED).
+- **Design/finding:** EBS 5-minute EUR/CHF, USD/CHF, EUR/JPY, USD/JPY, 2000-2013; standardised consensus surprises for 10 economies (no KOF barometer); in-sample OLS of the 5-minute post-release return on surprises plus prior-day VIX/news-count. Foreign positive surprises weaken CHF vs EUR; German surprises carry the "wrong" sign in USD/CHF, attributed to EUR/USD moves. No lagged drift, no OOS, no costs.
+- **Relevance:** **None** for a tradable EUR/USD signal (contemporaneous, needs consensus data not in the repo, EUR/USD not analysed directly). **Status:** VERIFIED (partially read).
