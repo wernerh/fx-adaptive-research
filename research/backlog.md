@@ -6996,3 +6996,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   dissertations; not opened, not cited). Forward points/tom-next are not in runner data (EUR/USD spot only).
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R540 (not an item; no item added)
+- 2026-11-30 R540 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "golden cross" 0 hits, "momentum crash" 0, "200-day" 1 (external_research.md
+  Connors RSI(2) vendor claim with a 200-day SMA filter, unrelated rule). Angles: (a) 50/200-day moving-average "golden cross / death
+  cross" -> later EUR/USD direction; (b) currency-momentum crashes / market-state-conditional FX momentum -> EUR/USD. Two standard searches.
+  (a) Hits were broker education and commentary pages only (forex.com, CMC Markets, Plus500, City Index, StoneX, FXStreet, Investing.com;
+  not evidence, not opened, not cited); no empirical study of the 50/200 crossover on EUR/USD. Daily MA rules on USD pairs are already
+  covered by logged studies (academic_studies.md ~line 2519) and B16/E019 (12-month TSMOM NONE).
+  (b) Hits were cross-sectional currency-momentum papers (Menkhoff-Sarno-Schmeling-Schrimpf, BIS WP 366 / JFE; already logged, see
+  backlog ~lines 3439, 4572) and equity momentum tail-risk work (not opened, not cited). Cross-sectional multi-currency portfolios are not
+  testable with EUR/USD-only runner data; single-pair TSMOM already NONE (E019).
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
