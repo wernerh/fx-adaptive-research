@@ -7265,3 +7265,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Hits were FXStreet/Forex.com/StoneX/Yahoo weekly COT commentary and calendar pages; no study; none opened, none cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R558 (not an item; no item added)
+- 2026-11-30 R558 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "producer price" 0, "German PPI" 0. Angles: (a) US BLS producer price index
+  (PPI) release (08:30 NY) -> later EUR/USD drift; (b) German Destatis producer price index release (08:00 CET) -> later EUR/USD
+  drift. Two standard searches.
+  (a) Hits were FXStreet/Dukascopy/XTB release headlines and video commentary (news, not studies); no study of EUR/USD reaction or
+  drift after PPI releases; none opened, none cited.
+  (b) Hits were XTB/RTTNews release headlines and an FXStreet calendar page; no study; none opened, none cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
