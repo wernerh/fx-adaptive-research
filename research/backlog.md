@@ -7253,3 +7253,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Hits were Dukascopy market-news items and CME/Econoday calendar pages; no study; none opened, none cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R557 (not an item; no item added)
+- 2026-11-30 R557 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Blockchain currency" 0, "Viswanath-Natraj" 2 (Trump tweets, unrelated),
+  "BIS WP 1340" logged R265, "COT" 26 and "Commitments of Traders" 2 (earlier passes). Angles: (a) EURC/USDC stablecoin DEX order
+  flow -> later EUR/USD; (b) CFTC Commitments of Traders euro positioning release -> next-week EUR/USD. Two standard searches.
+  (a) Hits: BIS WP 1340 (already logged R265), IMF WP 2026/056 and JFQA/SNB versions (not opened, not cited), and Ranaldo-Viswanath-
+  Natraj-Wang EDHEC slides (opened, entry in research/academic_studies.md): contemporaneous/VAR only, feedback component "does not
+  significantly influence traditional market returns", no lagged EUR/USD test, no OOS/costs; DEX data not on the runner.
+  (b) Hits were FXStreet/Forex.com/StoneX/Yahoo weekly COT commentary and calendar pages; no study; none opened, none cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
