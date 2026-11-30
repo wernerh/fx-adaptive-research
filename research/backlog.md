@@ -7300,3 +7300,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   none mention lumber in the result snippets; none opened, none cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R561 (not an item; no item added)
+- 2026-11-30 R561 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "UK retail sales" 0, "Halifax" 0, "Nationwide" 0. Angles: (a) UK ONS
+  retail sales release (07:00 London) -> later EUR/USD drift; (b) UK Halifax/Nationwide house price index releases -> later
+  EUR/USD drift. Two standard searches.
+  (a) Hits were FXStreet release headlines/previews, a BabyPips watchlist, MEXC news and a TradingView ideas page; no study of
+  EUR/USD reaction or drift; none opened, none cited.
+  (b) Hits were CME Group Econoday calendar entries and an Investing.com calendar page; no study; none opened, none cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
