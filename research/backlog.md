@@ -7062,3 +7062,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   weekly EUR/USD forecast evidence; balance-sheet data not in runner data.
 - No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R545 (not an item; no item added)
+- 2026-11-30 R545 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive grep of research/, knowledge/, agent_logs/): "reverse repo" 1 hit, "German election" 1 hit (release, cross-asset and
+  method keywords already have entries). Angles: (a) Fed overnight reverse repo (ON RRP) usage changes -> EUR/USD; (b) German federal
+  election outcomes -> EUR/USD. Two standard searches.
+  (a) Opened: Deutsche Bundesbank Monthly Report January 2026, "What determines the exchange rate movements of the euro against the US
+  dollar?" (https://publikationen.bundesbank.de/content/972880): in-sample daily proxy-VAR 2002-2025 plus 5/10-minute FOMC/ECB event
+  windows; Fed policy news dominates EUR/USD moves; no lagged/out-of-sample forecast test, no costs. Opened: Goldberg-Ravazzolo CEPR
+  DP17233 abstract page (https://cepr.org/publications/dp17233): Fed swap lines/FIMA repo narrow FX swap basis; no spot EUR/USD,
+  no forecast test (full paper not read, details UNVERIFIED). Other hits TradingView/FXStreet/blog commentary (not evidence, not cited).
+  RRP usage data not in runner data.
+  (b) Hits were news/broker commentary on the 2025 (and 2017) elections only (Corpay, ING, Euronews, FXStreet; not opened, not
+  cited). No study. One election every ~4 years is far below the power floor.
+- No item added: no verified EUR/USD directional, lagged, out-of-sample evidence testable with runner data in either angle. pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). Not a pipeline failure.
