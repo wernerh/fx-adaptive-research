@@ -7323,3 +7323,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   drift study; none newly opened, none cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R563 (not an item; no item added)
+- 2026-12-01 R563 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Japanese trade"/"Japan trade" 0, "New Zealand GDP" 0. Angles: (a) Japanese
+  MoF trade balance release (08:50 JST) -> later Asian-session EUR/USD drift; (b) Stats NZ quarterly GDP release -> later Asian-
+  session EUR/USD drift. Two standard searches.
+  (a) Hits were FXStreet release headlines/EUR/JPY flash notes and Hashimoto-Ito NBER w15020 (already logged: USD/JPY only,
+  contemporaneous/volatility); no EUR/USD drift study; none newly opened, none cited.
+  (b) Hits were RBNZ discussion papers and university PDFs on NZD/news effects (titles only, not opened, not cited; NZD not in runner
+  data); no EUR/USD drift study.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
