@@ -7335,3 +7335,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   data); no EUR/USD drift study.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R564 (not an item; no item added)
+- 2026-12-01 R564 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Mexican" 0, "Indian rupee" 0. Angles: (a) lagged USD/MXN (Mexican peso)
+  return as a risk/carry proxy -> next-day EUR/USD; (b) RBI USD/INR intervention during the Asian session -> later EUR/USD drift.
+  Two standard searches.
+  (a) Hits were Monex daily FX opening/EUR/MXN commentary PDFs and one Brazilian economics-journal download (titles only, not opened,
+  not cited); no EUR/USD predictability study. MXN also not in runner data.
+  (b) Hits were RBI Bulletin pages, an IMF working paper (wpiea2024236) and FXStreet INR headlines (titles only, not opened, not
+  cited); all about USD/INR itself; no EUR/USD drift study.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
