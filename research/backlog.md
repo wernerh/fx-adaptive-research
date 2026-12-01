@@ -7369,3 +7369,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (titles only, not opened, not cited); no EUR/USD drift study; small-country releases also unlikely to move EUR/USD.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R567 (not an item; no item added)
+- 2026-12-01 R567 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Austria" 0, "Croatia" 0. Angles: (a) Statistik Austria / OeNB / WIFO
+  releases -> later EUR/USD drift; (b) Croatia euro-adoption decision -> EUR/USD. Two standard searches.
+  (a) Hits were FRED/CEIC/Trading Economics exchange-rate data pages and WIFO/WKO statistical tables (titles only, not opened,
+  not cited); no study of EUR/USD reaction or drift.
+  (b) Hits were an ECB Economic Bulletin box (2023, issue 8) on Croatia's changeover, a SUERF policy brief and an EC convergence
+  report (titles only, not opened, not cited); about Croatian prices/convergence, not EUR/USD; a single event is also below the
+  power floor.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
