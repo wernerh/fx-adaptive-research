@@ -7591,3 +7591,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R581 (not an item; no item added)
+- 2026-12-02 R581 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Sri Lanka" 0, "Kenya" 0. Angles: (a) Central Bank of Sri Lanka
+  monetary-policy announcements -> later EUR/USD; (b) Central Bank of Kenya MPC decisions / FX operations -> later EUR/USD.
+  Two standard searches.
+  (a) Opened Perera & De Silva, "Evaluating the impact of central bank communications on exchange rates: the case of Sri Lanka",
+  ICBR 2025, University of Moratuwa (https://dl.lib.uom.lk/items/dd7e9d40-556d-4e17-9088-d8c2e674d081/full): abstract page only;
+  dictionary sentiment of CBSL press releases vs daily/monthly LKR/USD, 2012-2024, in-sample; no EUR/USD, no OOS, no costs.
+  Other hits (CBSL press releases, market operations reports, BIS speeches) not studies, not cited.
+  (b) Opened Kamau & Ngugi, "Exchange rate response to policy news in Kenya", CBK research paper (undated; data 2000-2012)
+  (https://www.centralbank.go.ke/images/docs/Research/Exchange_Rate_Response_to_Policy_News_in_Kenya.pdf): daily KES vs USD/GBP/EUR
+  event study (Fratzscher-style sign tests), mixed results, in-sample; EUR/USD not analysed, no OOS, no costs. CBK MPC meets
+  ~6-8/yr, below the power floor in any case. Other hits (MPC reports, press releases, background data) not studies, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
