@@ -7439,3 +7439,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   calendar items, Taiwan News) titles only, not opened, not cited. ~4 meetings a year would sit below the power floor.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R572 (not an item; no item added)
+- 2026-12-02 R572 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Iceland" 0, "Estonia" 0, "Latvia" 0, "Slovenia" 0. Angles: (a) Central
+  Bank of Iceland (Sedlabanki) MPC rate decisions -> later EUR/USD drift; (b) Baltic statistics-office releases (Estonia, Latvia,
+  Lithuania) -> later EUR/USD. Two standard searches.
+  (a) Hits were an Efnahagsmal/ejournals.is article (fetch not permitted in this run: NOT opened, not cited), an MDPI Economies
+  10(12):294 page, Islandsbanki/Landsbankinn ISK commentary, a cb.is MPC statement, an FXBlue calendar item and the Bundesbank
+  Monthly Report Jan 2026 (already logged R545); titles only apart from the last, none about Icelandic decisions moving EUR/USD.
+  ~8 MPC meetings a year (~48 on dev) would also sit below the R090 power floor.
+  (b) Opened Comunale, "An Investigation of the Exchange Rate Pass-Through in the Baltic States", CAMA WP 60/2019
+  (https://crawford.anu.edu.au/sites/default/files/2025-01/60_2019_comunale.pdf): NEER pass-through to Baltic import/consumer
+  prices (reduced form, BVAR, local projections); no release event study, no EUR/USD return-predictability test, no OOS, no costs.
+  Other hits (FRED/ECB/bank.lv data pages, Statista, Baltic Times calendar, CESifo Forum, Luminor outlook) titles only, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
