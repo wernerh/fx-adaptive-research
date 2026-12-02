@@ -7490,3 +7490,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   titles only, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R575 (not an item; no item added)
+- 2026-12-02 R575 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "BSP" 0, "STATEC" 0, "Luxembourg" 0, "Malta" 0, "Cyprus" 0. Angles:
+  (a) Bangko Sentral ng Pilipinas Monetary Board rate decisions -> later Asian-session EUR/USD; (b) small euro-area statistics
+  releases (Luxembourg STATEC, Malta, Cyprus) -> later EUR/USD. Two standard searches.
+  (a) Opened Maran, "Reaction of the Philippine stock market to domestic monetary policy surprises: an event study approach",
+  MPRA Paper 114855, Oct 2022 (https://mpra.ub.uni-muenchen.de/114855/1/MPRA_paper_114855.pdf): daily PSEi returns on 47 meeting
+  dates 2017-2022, contemporaneous, no exchange rate at all, no lagged test, no OOS, no costs. Other hits (MPRA 115874/115025/115884,
+  UOB/ING/The Edge commentary) titles only, not cited. ~8 decisions/yr gives ~48 dev events, below the power floor.
+  (b) Opened OAR@UM record, Stivala, "Understanding the fluctuations in the foreign exchange market", University of Malta B.Com
+  dissertation, 2019 (https://www.um.edu.mt/library/oar/handle/123456789/82842): abstract only (full text restricted, UNVERIFIED
+  beyond abstract); major EU/US announcement surprises vs EUR/USD 1-minute data, efficiency framing, no lagged/OOS/costs stated;
+  not about small-country releases. Other hits (STATEC Conjoncture Flash PDFs, Myfxbook/Trading Economics/FRED data pages) are
+  data/calendar pages, not studies, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
