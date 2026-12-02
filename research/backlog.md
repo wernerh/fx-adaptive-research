@@ -7646,3 +7646,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   far below the power floor in any case.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R585 (not an item; no item added)
+- 2026-12-02 R585 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Uruguay" 0, "Mongolia" 0. Angles: (a) Banco Central del Uruguay FX
+  interventions / policy announcements -> later EUR/USD; (b) Bank of Mongolia FX interventions -> later EUR/USD. Two standard searches.
+  (a) Opened Bucacos, Garcia-Cicco, Mello, "Foreign Exchange Interventions and Foreign Shocks: The case of Uruguay", BCU WP 2023008
+  (https://ideas.repec.org/p/bku/doctra/2023008.html), abstract page only: constrained IRFs / local projections on the Uruguayan
+  exchange rate; no EUR/USD, no OOS trading test, no costs mentioned. Other hits (IMF country reports, MercoPress/Ambito news, BCRA
+  presentation) not studies or not opened, not cited.
+  (b) Opened Pontines, Luvsannyam, Atarbaatar, Munkhtsetseg, "The Effectiveness of Currency Intervention in a Commodity-Exporter:
+  Evidence from Mongolia", CAMA WP 31/2020 (https://crawford.anu.edu.au/cama/content-centre/research/effectiveness-currency-intervention-commodity-exporter-evidence),
+  abstract page only: daily MNT/USD interventions; no EUR/USD, no OOS trading test, no costs mentioned. Other hits (Mongolbank copies,
+  SEACEN/RePEc listings of the same paper) not cited separately.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
