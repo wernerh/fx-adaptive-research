@@ -7408,3 +7408,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   no study of CNB decisions moving EUR/USD.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R570 (not an item; no item added)
+- 2026-12-02 R570 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "OAT auction" 0, "Agence France Tr" 0, "Tesoro" 0, "Spanish bono" 0.
+  Angles: (a) French AFT long-term OAT auctions (first Thursday of the month) -> later EUR/USD drift; (b) Spanish Tesoro bono/
+  obligaciones auctions -> later EUR/USD. Two standard searches.
+  (a) Hits were Newsquawk auction-result headlines, Euronext/Finimize/FXStreet/BabyPips news and explainer pages on the OAT-Bund
+  spread and a Professional Adviser news item (titles only, not opened, not cited); no study of OAT auctions moving EUR/USD. ~12
+  long-term auctions a year (~72 on dev) would also sit below the R090 power floor.
+  (b) Hits were FXStreet/FXBlue calendar items, Newsquawk headlines and an RTTNews news item (titles only, not opened, not cited);
+  no study.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
