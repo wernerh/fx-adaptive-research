@@ -7393,3 +7393,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   no study.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R569 (not an item; no item added)
+- 2026-12-02 R569 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Statistics Norway" 0, "Norway CPI" 0, "Czech" 4. Angles: (a) Statistics
+  Norway CPI release -> later EUR/USD drift; (b) Czech National Bank rate decisions -> later EUR/USD. Two standard searches.
+  (a) Opened Flatner-Xu, "Which key figures move the foreign exchange market?", Norges Bank Staff Memo 3/2015
+  (https://www.norges-bank.no/contentassets/5b705406836c413c8a961be199b8df24/staff_memo_eng_3_15.pdf): EUR/NOK (plus SEK, GBP,
+  AUD, NZD, CAD) 15-min windows 2002-2014, post-release volatility/reaction only; EUR/USD not analysed, no lagged predictive test,
+  no OOS, no costs. Other hits (Norges Bank Staff Memo 5/2026 already logged; Continuum/FXStreet/XTB EUR/NOK headlines, not
+  opened, not cited).
+  (b) Hits were the Charles University IES EUR/USD CB-communication event study and FAU WP 2025/23 (both already logged), CNB WP
+  5/2026 (title only: euro-area spillovers to Czech firm investment, not EUR/USD), CESifo WP 7239 (already logged, UNVERIFIED);
+  no study of CNB decisions moving EUR/USD.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
