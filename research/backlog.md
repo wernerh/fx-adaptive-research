@@ -7541,3 +7541,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   no OOS, no costs. Other hits (NBS annual reports, dinarisation analyses, FX swap auction pages) not studies, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R578 (not an item; no item added)
+- 2026-12-02 R578 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Tunisia" 0, "Kazakh" 0. Angles: (a) Central Bank of Tunisia dinar
+  basket (EUR/USD-weighted) management -> later EUR/USD; (b) National Bank of Kazakhstan FX interventions -> later EUR/USD.
+  Two standard searches.
+  (a) Opened IMF WP page, End, El Hamiani Khatat & Kolsi, "Tunisia Monetary Policy Since the Arab Spring: The Fall of the
+  Exchange Rate Anchor and Rise of Inflation Targeting", Aug 2020, DOI 10.5089/9781513555027.001
+  (https://www.imf.org/en/publications/wp/issues/2020/08/21/tunisia-monetary-policy-since-the-arab-spring-the-fall-of-the-exchange-rate-anchor-and-rise-49701):
+  abstract only; dinar policy regime and pass-through, no EUR/USD test, no OOS, no costs. Other hits (Oxford Business Group,
+  World Bank feature, AllAfrica dinar news, OFCE PDF) not opened, not cited.
+  (b) Opened NBK "Data on interventions ... (on monthly basis)" page
+  (https://nationalbank.kz/en/news/foreign-exchange-market-interventions/rubrics/2208): monthly USD purchase/sale volumes
+  (USD/KZT market), no euro/EUR/USD content; monthly frequency gives far too few events for an intraday EUR/USD test and the
+  flows are tenge-market only. Other hits (ING snaps, BCC review, NBK file downloads) not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
