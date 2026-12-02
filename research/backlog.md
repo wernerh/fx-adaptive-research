@@ -7633,3 +7633,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   studies, not cited. Interventions move JMD/USD; no mechanism links them to EUR/USD.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R584 (not an item; no item added)
+- 2026-12-02 R584 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Uganda" 0, "Tanzania" 0. Angles: (a) Bank of Uganda FX interventions ->
+  later EUR/USD; (b) Bank of Tanzania MPC announcements -> later EUR/USD. Two standard searches.
+  (a) Opened Katusiime, "COVID-19 and the effect of central bank intervention on exchange rate volatility in developing countries:
+  The case of Uganda", National Accounting Review 5(1) 2023 (https://aimspress.com/article/doi/10.3934/NAR.2023002): daily
+  UGX/USD, GARCH intervention model, Dec 2016-Dec 2021; abstract page only; no EUR/USD, no OOS trading test, no costs mentioned.
+  Other hits (IMF Uganda country reports, Strathmore thesis, Monitor/Central Banking news) not opened, not cited.
+  (b) Hits were BoT MPC press releases and Monetary Policy Statements only; no study, none opened, not cited. MPC meets ~4/yr,
+  far below the power floor in any case.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
