@@ -7421,3 +7421,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   no study.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R571 (not an item; no item added)
+- 2026-12-02 R571 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Hong Kong" 1 (unrelated equity-holiday study), "HKMA" 4 (only HKMA WP
+  11/2009, already logged), "Taiwan" 2 (Chung-Li superstition study; life-insurer hedging angle R492). Angles: (a) HKMA weak-side
+  Convertibility Undertaking triggers / interventions -> later EUR/USD (USD-liquidity channel); (b) Taiwan CBC quarterly policy
+  meetings -> later Asian-session EUR/USD. Two standard searches.
+  (a) Opened HKMA Research Memorandum 11/2018, "Linked Exchange Rate System Operations - Mechanism and Theory"
+  (https://www.hkma.gov.hk/media/eng/publication-and-research/research/research-memorandums/2018/RM11-2018.pdf): daily one-day
+  event windows around three 2018 weak-side CU operations, HIBOR and HKD/USD only; EUR/USD and broad USD not studied, in-sample,
+  no OOS, no costs. Other hits (HKMA quarterly bulletins, Insight articles, press releases, Ming Pao editorial) titles only, not
+  opened, not cited. Weak-side trigger episodes (a few clusters per decade) would also sit far below the R090 power floor.
+  (b) Opened Chou, KIER DP 1107 (Aug 2024), "Taiwanese Foreign Exchange Intervention 2001-2020"
+  (https://www.kier.kyoto-u.ac.jp/wp/wp-content/uploads/2024/08/DP1107.pdf): monthly TWD/USD intervention reaction function,
+  no announcement events, no EUR/USD, no return-predictability test, no OOS/costs. Other hits (CBC press releases, CME/Econoday
+  calendar items, Taiwan News) titles only, not opened, not cited. ~4 meetings a year would sit below the power floor.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
