@@ -7524,3 +7524,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   ~4 disclosures/yr, below the power floor. Other hits (Reuters/Bloomberg/Yahoo commentary) titles only, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R577 (not an item; no item added)
+- 2026-12-02 R577 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Morocco" 0, "Bank Al-Maghrib" 0, "Serbia" 0, "NBS" 0. Angles:
+  (a) Bank Al-Maghrib dirham basket (EUR/USD-weighted peg) band changes -> later EUR/USD; (b) National Bank of Serbia EUR/RSD
+  interventions -> later EUR/USD. Two standard searches.
+  (a) Opened Bank Al-Maghrib "Implementation of the reform" page
+  (https://www.bkam.ma/en/Find-information-about/Reform-of-the-exchange-rate-regime/Implementation-of-the-reform): basket 60% EUR /
+  40% USD; band widened 15 Jan 2018 (+/-0.3% -> +/-2.5%) and 9 Mar 2020 (-> +/-5%). Policy description only, no market-reaction
+  study, no EUR/USD test. Two events in total, far below the power floor. Other hits (other language versions of the same BAM pages,
+  Morocco World News) not cited.
+  (b) Opened EconPapers record, Marinkovic, "Non-parametric sign test and paired samples test of effectiveness of official FX
+  intervention", Economic Annals 59(202), 2014, pp. 107-130 (https://econpapers.repec.org/RePEc:beo:journl:v:59:y:2014:i:202:p:107-130):
+  abstract only (full PDF not opened): NBS interventions smooth daily RSD/EUR returns briefly, fail to reverse trends; no EUR/USD,
+  no OOS, no costs. Other hits (NBS annual reports, dinarisation analyses, FX swap auction pages) not studies, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
