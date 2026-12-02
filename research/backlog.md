@@ -7575,3 +7575,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed (3 markov_switch tests
   needed statsmodels from `pip install -e ".[dev]"` in this workspace; environment issue, not a code change). 0 trials used
   (dev 262, val 9, total 271). Not a pipeline failure.
+
+### Refill note R580 (not an item; no item added)
+- 2026-12-02 R580 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Nigeria" 0, "Bulgarian" 0 ("Bulgaria" 1). Angles: (a) Bulgaria
+  euro-adoption / currency-board milestone announcements -> later EUR/USD; (b) Central Bank of Nigeria naira unification
+  announcements -> later EUR/USD. Two standard searches.
+  (a) Opened ECB Economic Bulletin 8/2025 box, Falagiarda, Gartner & Osterloh, "Bulgaria adopts the euro", 15 Jan 2026
+  (https://ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202508_01~b4379b735b.en.html): descriptive, no market
+  reaction test of any kind, no EUR/USD, no OOS, no quantified costs. A handful of milestone dates in total, far below the power
+  floor. Other hits (EC trade news, IMF F&D article, Wikipedia, other language versions) not cited.
+  (b) Opened Ozili, "Exchange Rate Unification in Nigeria: Benefits and Implications", MPRA 120441, Mar 2024
+  (https://mpra.ub.uni-muenchen.de/120441/1/MPRA_paper_120441.pdf): qualitative policy analysis of official/I&E/parallel naira
+  rates; no estimation, no EUR/USD, no OOS, no costs. Other hits (IMF SIP 2026, Guardian NG opinion, OMEE/AJOL articles) not
+  opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
