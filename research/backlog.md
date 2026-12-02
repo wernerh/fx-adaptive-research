@@ -7558,3 +7558,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   flows are tenge-market only. Other hits (ING snaps, BCC review, NBK file downloads) not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R579 (not an item; no item added)
+- 2026-12-02 R579 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Vietnam" 0, "Egypt" 0. Angles: (a) State Bank of Vietnam central-rate
+  setting / FX interventions -> later EUR/USD; (b) Central Bank of Egypt rate decisions / devaluation announcements -> later
+  EUR/USD. Two standard searches.
+  (a) Opened Katagiri, "Systematic Foreign Exchange Intervention and Macroeconomic Stability: A Bayesian DSGE Approach", Keio IES
+  WP, Dec 2021 (https://ies.keio.ac.jp/upload/20211221macro_katagiri_WP.pdf): quarterly VND/USD DSGE estimation 2005Q1-2018Q3,
+  no EUR/USD, no forecasting test, no OOS, no costs. Other hits (SBV portal, Vietnam News, IMF Article IV, Vietstock) news or
+  policy pages, not opened, not cited.
+  (b) Opened Elgharib, Elmarzouky & Shohaieb, "How Do Stock Returns Respond to a Currency Devaluation Announcement?", JRFM
+  18(12) 663, 2025, DOI 10.3390/jrfm18120663 (https://publications.aston.ac.uk/id/eprint/48433/1/jrfm-18-00663.pdf): daily
+  EGX30 stocks around the 6 Mar 2024 devaluation, single event, no FX series modelled, no EUR/USD, no OOS, no costs. Other hits
+  (UAB working papers, news on CBE hikes) not opened, not cited. CBE decisions are ~8/yr, below the power floor in any case.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed (3 markov_switch tests
+  needed statsmodels from `pip install -e ".[dev]"` in this workspace; environment issue, not a code change). 0 trials used
+  (dev 262, val 9, total 271). Not a pipeline failure.
