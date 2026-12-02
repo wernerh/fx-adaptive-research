@@ -7455,3 +7455,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Other hits (FRED/ECB/bank.lv data pages, Statista, Baltic Times calendar, CESifo Forum, Luminor outlook) titles only, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R573 (not an item; no item added)
+- 2026-12-02 R573 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Saudi" 0, "Kuwait" 0, "Qatar" 0. Angles: (a) Saudi Central Bank (SAMA)
+  repo/reverse-repo rate decisions -> later EUR/USD; (b) Kuwaiti dinar basket peg / CBK basket operations -> later EUR/USD. Two
+  standard searches.
+  (a) Hits were SAMA press releases, Argaam news items, an Ajel article on the riyal peg, a LinkedIn profile and an Arab News macro
+  snapshot; titles only, none opened, not cited. No study found. SAMA decisions follow FOMC under the USD peg, so they land on FOMC
+  dates already covered by the FOMC line; no separable event.
+  (b) Opened Marzovilla & Mele, "From dollar peg to basket peg: the experience of Kuwait in view of the GCC monetary unification",
+  MPRA Paper 22484, 2010 (https://mpra.ub.uni-muenchen.de/22484/3/MPRA_paper_22484.pdf): Kalman-filter ARMA estimate of dinar
+  basket weights (monthly 2000-03, daily 2007-10), descriptive USD/EUR vs USD/KWD correlation only; no EUR/USD return-predictability
+  test, no OOS, no costs. Other hits (CBK exchange-rate policy page, Central Banking news, Wikipedia, XE chart) titles only, not cited.
+  Basket weights are undisclosed, so there is no observable rebalancing event to test.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
