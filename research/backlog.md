@@ -7507,3 +7507,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   data/calendar pages, not studies, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R576 (not an item; no item added)
+- 2026-12-02 R576 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "foreign exchange purchases" 0, "Norges Bank FX purchases" 0, "Swiss
+  National Bank FX" 0. Angles: (a) Norges Bank monthly announcement of daily FX transactions for the government -> later EUR/USD;
+  (b) SNB quarterly FX-intervention disclosures -> later EUR/USD. Two standard searches.
+  (a) Opened BSIC (Bocconi Students Investment Club) article "NB FX Article" (https://bsic.it/wp-content/uploads/2026/10/NB-FX-Article.pdf),
+  no named authors, data to 30 Sep 2026: EUR/NOK only (143 announcements 2015-2026); announcement-day EUR/NOK reaction
+  significant in-sample, no significant post-announcement days, expanding-window OOS fails (OOS R2 -4.46% / -10.74%, Clark-West
+  p 0.36 / 0.28), no costs, no EUR/USD. Also opened Norges Bank press release 30 Oct 2026
+  (https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-10-30-fx/): NOK amounts only, no currency named.
+  ~12 announcements/yr gives well under the power floor on dev. Norges Bank Staff Memo 5/2026 already logged (R536).
+  (b) Opened swissinfo 31 Dec 2025 (https://www.swissinfo.ch/eng/snb-refrained-from-currency-interventions-in-third-quarter/90709916):
+  news report; SNB publishes intervention totals quarterly with a three-month lag; no market-reaction evidence, no EUR/USD.
+  ~4 disclosures/yr, below the power floor. Other hits (Reuters/Bloomberg/Yahoo commentary) titles only, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
