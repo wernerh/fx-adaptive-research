@@ -7619,3 +7619,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   the power floor. Other hits (BIS speeches, Central Banking/Mmegi news, BoB news items) not studies, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R583 (not an item; no item added)
+- 2026-12-02 R583 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Mauritius" 0, "Jamaica" 0. Angles: (a) Bank of Mauritius FX
+  interventions -> later EUR/USD; (b) Bank of Jamaica B-FXITT intervention auctions -> later EUR/USD. Two standard searches.
+  (a) Opened IMF WP/2025/215, "Mauritius QPM: A Quarterly Projection Model for the Bank of Mauritius"
+  (https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025215-source-pdf.pdf.md): quarterly calibrated NK model,
+  MUR/USD only, EUR used only for the REER; no EUR/USD forecast test, no OOS trading test, no costs. Other hits (BoM intervention
+  notices, statistical bulletin pages) not studies, not cited.
+  (b) Opened Wynter, BIS central bankers' speech, 18 Oct 2017 (https://www.bis.org/review/r230208j.htm): descriptive B-FXITT
+  figures for JMD/USD; no formal study, EUR/USD not mentioned. Other hits (BoJ B-FXITT notices/rules, Jamaica Observer news) not
+  studies, not cited. Interventions move JMD/USD; no mechanism links them to EUR/USD.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
