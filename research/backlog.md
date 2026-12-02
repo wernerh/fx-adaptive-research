@@ -7607,3 +7607,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   ~6-8/yr, below the power floor in any case. Other hits (MPC reports, press releases, background data) not studies, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R582 (not an item; no item added)
+- 2026-12-02 R582 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Ghana" 0, "Botswana" 0. Angles: (a) Bank of Ghana MPC decisions -> later
+  EUR/USD; (b) Bank of Botswana pula basket / crawl-rate revisions -> later EUR/USD. Two standard searches.
+  (a) Hits were BoG MPC press releases/decision statements and broker MPC updates (ic.africa, Semafor news); no study, none opened,
+  not cited. MPC meets ~6/yr, below the power floor in any case.
+  (b) Opened Bank of Botswana, "Current exchange rate framework" (https://www.bankofbotswana.bw/content/current-exchange-rate-framework):
+  descriptive; crawl on the NEER revised annually, weights/crawl reviewed semi-annually; no euro/USD mention, no study, far below
+  the power floor. Other hits (BIS speeches, Central Banking/Mmegi news, BoB news items) not studies, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
