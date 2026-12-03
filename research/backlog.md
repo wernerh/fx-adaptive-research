@@ -7929,3 +7929,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   on dev. Other hits not opened, not cited.
 - No item added (rule 3 + R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice
   already sent at R601; not resent (protocol: once).
+
+### Refill note R606 (not an item; no item added)
+- 2026-12-03 R606 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "French OAT" 3, "European Council" 1, "EU summit" 8, "BTP-Bund" 28 (sovereign
+  spread line already covered via BTP-Bund). Angles: (a) OAT-Bund spread daily change -> next-day EUR/USD; (b) European Council /
+  EU summit dates -> EUR/USD. Two standard searches.
+  (a) Opened BabyPips explainer (12 Oct 2026, https://www.babypips.com/news/explainer-why-the-oat-bund-spread-matters-for-the-euro-2026-10-12):
+  asserted mechanism and one episode (spread ~147 bp on 5 Oct 2026), no study, no lead-lag test, no OOS/costs; watch levels are
+  unbacked rules of thumb. Other hits are FX news/broker commentary, not opened, not evidence. Also needs daily OAT/Bund yields the
+  repo lacks. (b) Opened Smeets LSE blog summary (5 Dec 2013,
+  https://researchonline.lse.ac.uk/id/eprint/72262/1/blogs.lse.ac.uk-EU%20summit%20meetings%20have%20had%20little%20effect%20on%20financial%20markets%20during%20the%20Eurozone%20crisis.pdf;
+  underlying JCMS article DOI 10.1111/jcms.12062, not opened, UNVERIFIED): daily event study 2008-2012, **no significant EUR/USD
+  effect** of summits; ~4-6 summits/yr is below the R090 power floor anyway. Other hits (BdE dt2431e, BdF WP859, Konstanz) not
+  opened, not cited.
+- No item added (rule 3 + R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice
+  already sent at R601; not resent (protocol: once).
