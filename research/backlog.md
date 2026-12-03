@@ -7762,3 +7762,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   the wind, asymmetric), exchange-rate management index; no EUR/USD, no OOS, no costs. Other hits (news, NBKR PDFs) not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R594 (not an item; no item added)
+- 2026-12-03 R594 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Belarus" 0, "Tajikistan" 0. Angles: (a) National Bank of the Republic of
+  Belarus FX policy / interventions -> later EUR/USD; (b) National Bank of Tajikistan FX intervention auctions -> later EUR/USD. Two
+  standard searches.
+  (a) Opened IMF WP 2015/281 page, Miksjuk-Ouliaris-Pranovich, "The Game of Anchors: Studying the Causes of Currency Crises in Belarus"
+  (https://www.imf.org/external/pubs/cat/longres.aspx?sk=43499.0), abstract only: structural model of BYR crises 2009-2014; no EUR/USD,
+  no OOS, no costs.
+  (b) Opened NBT news "Results of foreign exchange interventions" (22 Apr 2026) (https://nbt.tj/en/news/626832/): auction outcome
+  only (USD/TJS purchase auction), no empirical test, no EUR/USD, no OOS, no costs. Other hits not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
