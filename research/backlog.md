@@ -7816,3 +7816,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   significant, BRH intervention not; single episode; no EUR/USD, no OOS, no costs. Other hits not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R598 (not an item; no item added)
+- 2026-12-03 R598 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Suriname" 0, "Bahamas" 0. Angles: (a) Centrale Bank van Suriname FX
+  interventions / SRD jumps -> later EUR/USD; (b) Central Bank of The Bahamas USD peg / capital controls -> later EUR/USD. Two standard searches.
+  (a) Opened vLex record of Ooft, Franses & Bhaghoe, "Autoregressive conditional durations: An application to the Surinamese dollar
+  versus the US dollar exchange rate" (Review of Development Economics 27(4) 2023, doi:10.1111/rode.13018;
+  https://law-journals-books.vlex.com/vid/autoregressive-conditional-durations-an-1049440493), abstract only: ACD model of parallel-market
+  USD/SRD depreciation jumps; past changes, money, reserves, commodity prices explain jumps; no EUR/USD, no OOS, no costs.
+  (b) Opened CBOB working-paper page, Titkov, "Two benefits of capital controls for macroeconomic stability in The Bahamas" (Jul 2022,
+  https://www.centralbankbahamas.com/publications/working-papers/two-benefits-of-capital-controls-for-macroeconomic-stability-in-the-bahamas),
+  abstract only: capital controls lower domestic debt rates and save reserves; no EUR/USD, no return test, no OOS, no costs. Other hits not
+  opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
