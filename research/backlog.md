@@ -7789,3 +7789,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). 0 trials used (dev 262, val 9, total 271).
   Not a pipeline failure.
+
+### Refill note R596 (not an item; no item added)
+- 2026-12-03 R596 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Papua" 0, "Barbados" 0. Angles: (a) Bank of Papua New Guinea FX
+  rationing/interventions -> later EUR/USD; (b) Central Bank of Barbados USD peg / FX market flows -> later EUR/USD. Two standard searches.
+  (a) Opened Leng & Mathew, "Evaluating the Bank of PNG's views on foreign exchange" (Devpolicy Blog, 19 Jul 2023,
+  https://devpolicy.org/evaluating-the-bank-of-pngs-views-on-foreign-exchange-20230719/): descriptive kina/USD, reserves, debt;
+  no statistical test, no EUR/USD, no OOS, no costs.
+  (b) Opened Mitchell, Craigwell & Worrell, "A Small Foreign Exchange Market with a Long-Term Peg: Barbados" (IMF WP 06/245,
+  https://www.imf.org/en/Publications/WP/Issues/2016/12/31/A-Small-Foreign-Exchange-Market-with-a-Long-Term-Peg-Barbados-19989)
+  abstract page: daily BBD/USD transaction flows vs US-Barbados rate differential / UIP; no EUR/USD, no OOS, no costs. Other hits not
+  opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). 0 trials used (dev 262, val 9, total 271).
+  Not a pipeline failure.
