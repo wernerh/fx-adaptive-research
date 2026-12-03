@@ -7726,3 +7726,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   test, no OOS, no costs; devaluations are a handful of events, far below the power floor. Other hits not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+- 2026-12-03 R591 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Albania" 0, "Macedonia" 0. Angles: (a) Bank of Albania FX interventions ->
+  later EUR/USD; (b) National Bank of North Macedonia policy under the denar-euro peg -> later EUR/USD. Two standard searches.
+  (a) Opened Bank of Albania DP 25(64) 2016, Vika, "Motives and Effectiveness of Forex Interventions in Albania"
+  (https://www.bankofalbania.org/rc/doc/Motives_and_Effectiveness_of_Forex_interventions_in_Albania_11752.pdf): daily 2000-2014 lek
+  NEER (90% EUR / 10% USD basket), probit/GARCH/event study, in-sample; no EUR/USD test, no OOS, no costs.
+  (b) Opened NBRM WP 1/2023, Petrovska-Tonovska-Nikolov-Sulejmani, "Evaluating monetary policy effectiveness in North Macedonia:
+  Evidence from a Bayesian FAVAR Framework" (https://www.nbrm.mk/content/Evaluating-monetary-policy-effectiveness-inNM_Evidence-from-
+  aBayesian-FAVAR-Framework_WP1-2023.pdf): monthly 2010-2019 domestic macro FAVAR, exchange rate as fixed anchor; no EUR/USD return
+  test, no OOS, no costs. Other hits not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
