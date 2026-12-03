@@ -7661,3 +7661,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   SEACEN/RePEc listings of the same paper) not cited separately.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R586 (not an item; no item added)
+- 2026-12-03 R586 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Armenia" 0, "Moldova" 0. Angles: (a) Central Bank of Armenia FX
+  interventions -> later EUR/USD; (b) National Bank of Moldova FX interventions -> later EUR/USD. Two standard searches.
+  (a) Opened Aslanyan, "Implementation of currency interventions of the Central Bank of Armenia with financial derivatives",
+  Ekonomski Vjesnik 36(1) 2023, DOI 10.51680/ev.36.1.12 (https://doaj.org/article/4b2e6de814ed473185baa86035c0fa8c), abstract page
+  only: causal-comparative analysis of CBA swap interventions, proposal for forward CFDs; no currency pair/frequency stated, no
+  EUR/USD, no OOS trading test, no costs mentioned. Other hits (IMF DP, CBA policy page, Armenian news, panel slides) not opened,
+  not cited.
+  (b) Opened NBM FAQ "How and why does the National Bank of Moldova intervene on the foreign exchange market"
+  (https://www.bnm.md/en/print/content/how-and-why-does-national-bank-moldova-intervene-foreign-exchange-market): explainer only,
+  MDL vs "other currencies", no empirical test, EUR/USD not mentioned. Other hits (IMF selected issues/country reports, NBM data
+  pages) not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
