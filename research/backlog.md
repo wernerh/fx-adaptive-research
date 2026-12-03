@@ -7749,3 +7749,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Other hits not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R593 (not an item; no item added)
+- 2026-12-03 R593 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Uzbekistan" 0, "Kyrgyz" 0. Angles: (a) Central Bank of Uzbekistan FX
+  interventions -> later EUR/USD; (b) National Bank of the Kyrgyz Republic FX interventions -> later EUR/USD. Two standard searches.
+  (a) Opened CBU "Strategy for Foreign Exchange Operations and Interventions ... 2026-2030"
+  (https://cbu.uz/upload/medialibrary/5bf/ioi1c1igcn6qk6gefnvcvmq1ng00yev8/Foreign_Exchange_Operations_and_Intervention_Strategy_EN_v2.pdf):
+  qualitative policy document, no empirical test, no EUR/USD, no OOS, no costs.
+  (b) Opened IDEAS record, Poghosyan, "Unveiling the Effects of Foreign Exchange Interventions: Evidence from the Kyrgyz Republic",
+  IMF WP 2020/219 (https://ideas.repec.org/p/imf/imfwpa/2020-219.html), abstract only: intervention reaction function (leaning against
+  the wind, asymmetric), exchange-rate management index; no EUR/USD, no OOS, no costs. Other hits (news, NBKR PDFs) not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
