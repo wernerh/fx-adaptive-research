@@ -7775,3 +7775,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   only (USD/TJS purchase auction), no empirical test, no EUR/USD, no OOS, no costs. Other hits not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+
+### Refill note R595 (not an item; no item added)
+- 2026-12-03 R595 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Trinidad" 0, "Fiji" 0. Angles: (a) Central Bank of Trinidad and Tobago FX
+  interventions -> later EUR/USD; (b) Reserve Bank of Fiji basket peg / devaluation -> later EUR/USD. Two standard searches.
+  (a) Opened Seerattan & Spagnolo, "Central bank intervention and foreign exchange markets" (CERT conference 2009,
+  https://cert-net.com/files/publications/conference/2009/papers/8_2-Seerattan_Spagnolo-p.pdf): daily JMD/USD and TTD/USD
+  BEKK-GARCH, in-sample; intervention moves TTD/USD as intended; no EUR/USD, no OOS, no costs.
+  (b) Opened Australian Treasury WP 2010-05 ch. 4 "Exchange Rates"
+  (https://treasury.gov.au/publication/monetary-and-exchange-rate-policy-issues-in-pacific-island-countries/working-paper-2010-05-monetary-and-exchange-rate-policy-issues-in-pacific-island-countries/4-exchange-rates):
+  qualitative; Fiji basket peg, 20% devaluation April 2009; no EUR/USD, no test, no OOS, no costs; single event. Other hits not opened,
+  not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). 0 trials used (dev 262, val 9, total 271).
+  Not a pipeline failure.
