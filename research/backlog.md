@@ -7704,3 +7704,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+- 2026-12-03 R589 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Zambia" 0, "Namibia" 0. Angles: (a) Bank of Zambia FX interventions -> later
+  EUR/USD; (b) Bank of Namibia repo-rate announcements (CMA peg to ZAR) -> later EUR/USD. Two standard searches.
+  (a) Opened IDEAS record, Chipili, "Foreign Exchange Intervention and Exchange Rate Volatility in Zambia", Journal of African Business
+  15(2) (2014) 114-121, doi:10.1080/15228916.2014.921062 (https://ideas.repec.org/a/taf/wjabxx/v15y2014i2p114-121.html), abstract only:
+  1996-2013 Zambian exchange rate volatility, statistically weak negative effect; no EUR/USD, no OOS, no costs.
+  (b) Opened IMF Selected Issues Paper SIP/2026/060, Gu, "Policy Transmission Through Banking: Evidence from Namibia"
+  (https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026060.pdf): bank-rate pass-through under
+  the peg, no exchange-rate reaction test, no EUR/USD, no OOS, no costs. Other hits not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
