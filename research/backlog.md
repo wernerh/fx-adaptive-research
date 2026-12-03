@@ -7978,3 +7978,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Other hits (KC Fed 2018 exports, NY Fed SR 778, Nature HSSC) not opened, not cited.
 - No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R609 (not an item; no item added)
+- 2026-12-03 R609 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~85 candidates (option expiry, NY cut, flash PMI, CLS, Ramadan, quarter-end,
+  risk reversal, COT, HICP, H.4.1, €STR, Riksbank, ISM, economic surprise, tariff, World Cup, Jackson Hole, debt ceiling, Brexit,
+  stablecoin, EURC, NGEU, NBIM, pension rebalancing, last look, etc.) already have entries; "digital euro" 0, "CBDC" 0, "midterm" 0.
+  Angles: (a) ECB digital-euro / CBDC announcements -> EUR/USD; (b) US midterm elections -> EUR/USD. Two standard searches.
+  (a) Opened Berg, Keil, Martini & Puri, "CBDCs, Payment Firms, and Geopolitics" (AEA 2025 programme page,
+  https://www.aeaweb.org/conference/2025/program/paper/s63f39DD; first ~100k of ~167k characters read): daily event study of 136 central
+  bank speeches 2016-2022 on payment-firm and bank **stock** returns; no exchange-rate/EUR/USD test, no OOS, no trading costs. ~20
+  speeches/yr with mostly neutral stance is also below the R090 power floor. Other hits (State Street, Morningstar, AFA, SBFC) not
+  opened, not cited.
+  (b) Opened OANDA education page "US midterm elections forex dollar impact"
+  (https://www.oanda.com/us-en/skills-and-insights/education/fundamental-analysis/news-and-geopolitics/us-midterm-elections-forex-dollar-impact/;
+  undated, references Oct/Nov 2026): DXY ATR chart and two narrative cases (2018, 2022), no study, no EUR/USD numbers, no costs. One
+  event every two years: unusable for a test. Other hits (ING Think, kurs.com.ua) not opened, not cited.
+- No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
