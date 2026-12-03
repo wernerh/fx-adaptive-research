@@ -7960,3 +7960,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited.
 - No item added (rule 3: no verified directional EUR/USD basis). pytest 464 passed. 0 trials used (dev 262, val 9, total 271).
   PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R608 (not an item; no item added)
+- 2026-12-03 R608 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: Wikipedia 4, Google Trends 4, Polymarket 2, Kalshi 2, Baltic Dry 3, TTF 3,
+  EUA 3, carbon price 4, electricity 4, Sentix 3, Ifo 4, VSTOXX 4, MOVE index 2, SKEW 7 (all covered); "satellite" 0, "AIS " 0,
+  "night light" 0. Angles: (a) satellite/AIS vessel-tracking trade nowcasts -> EUR/USD; (b) satellite night-time lights -> EUR/USD.
+  Two standard searches.
+  (a) Opened Arslanalp et al., "Nowcasting Global Trade from Space", IMF WP 2025/093
+  (https://www.imf.org/en/publications/wp/issues/2025/05/16/nowcasting-global-trade-from-space-566957): monthly global/regional
+  trade-volume nowcasts from IMF PortWatch port data; no exchange-rate/asset-return test, no OOS trading test, no costs. Monthly
+  frequency is far below the R090 power floor and the repo has no PortWatch history. Other hits (ECB EB box 2026/08, IMF WP
+  2019/275 and 2020/057, BoE Komaromi, IfW KWP 2179) not opened, not cited.
+  (b) Opened Galimberti, "Forecasting GDP growth from outer space", AUT Economics WP 2020/02
+  (https://www.aut.ac.nz/__data/assets/pdf_file/0006/334518/working_paper_20_02.pdf): annual night-lights -> annual GDP growth,
+  167 countries, recursive OOS improves GDP forecasts; no exchange rates, no costs. Annual frequency, unusable for a trading test.
+  Other hits (KC Fed 2018 exports, NY Fed SR 778, Nature HSSC) not opened, not cited.
+- No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
