@@ -7715,3 +7715,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   the peg, no exchange-rate reaction test, no EUR/USD, no OOS, no costs. Other hits not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+- 2026-12-03 R590 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Mozambique" 0, "Malawi" 0. Angles: (a) Banco de Mocambique FX interventions /
+  FX stabilisation -> later EUR/USD; (b) Reserve Bank of Malawi kwacha devaluations -> later EUR/USD. Two standard searches.
+  (a) Opened IMF WP page, Mann and Meyer-Cirkel, "Identifying Determinants of FX Stability in Mozambique" (Nov 2024)
+  (https://www.imf.org/en/publications/wp/issues/2024/11/08/identifying-determinants-of-fx-stability-in-mozambique-557175), abstract
+  page only: metical vs USD stabilisation, no EUR/USD, no OOS, no costs.
+  (b) Opened MPRA 114341, Kampanje (2022), "Considerations for devaluation and depreciation of Malawi Kwacha ..."
+  (https://mpra.ub.uni-muenchen.de/114341/1/MPRA_paper_114341.pdf): descriptive annual/monthly MWK/USD review, no EUR/USD, no forecast
+  test, no OOS, no costs; devaluations are a handful of events, far below the power floor. Other hits not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
