@@ -7886,3 +7886,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601;
   not resent (protocol: once).
 
+
+### Refill note R603 (not an item; no item added)
+- 2026-12-03 R603 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "TIC release" 1, "Bund futures roll" 1, "refunding" 4, "IMM date" 3,
+  "futures roll" 3 (others already covered). Angles: (a) US Treasury TIC monthly release (16:00 NY since 2014-09-16) -> later
+  EUR/USD; (b) Eurex Bund futures quarterly roll -> EUR/USD. Two standard searches.
+  (a) Opened US Treasury "Release Dates of TIC Data" (https://home.treasury.gov/data/treasury-international-capital-tic-system/release-dates-of-tic-data):
+  monthly release at 4 p.m. ET since 16 Sep 2014 (9 a.m. before); 12 monthly events/yr, far below the R090 power floor on dev; no
+  market-reaction evidence on the page. Fed IFDP 823 (search hit) is already logged. (b) Opened Dopp, "Hedging Bond Futures with FX
+  Futures" (Eurex research paper, Sep 2026, https://www.eurex.com/resource/blob/5590074/105138da99caa25d06a59c2e1ea0228a/data/researchpaper_hedging-bond-futures-with-FX-futures.pdf):
+  FX-overlay hedging framework with one illustrative 2025 case; no roll-period EUR/USD spot test, no predictability, OOS or costs.
+  Eurex roll-analysis news pages not opened, not cited.
+- No item added (rule 3). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601;
+  not resent (protocol: once).
