@@ -7738,3 +7738,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   test, no OOS, no costs. Other hits not opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). Not a pipeline failure.
+- 2026-12-03 R592 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Azerbaijan" 0, "Bosnia" 0. Angles: (a) Central Bank of Azerbaijan (CBAR)
+  FX interventions / manat policy -> later EUR/USD; (b) Central Bank of Bosnia and Herzegovina currency board (KM-euro peg) -> later
+  EUR/USD. Two standard searches.
+  (a) Opened CBAR Monetary Policy Report 2023 (https://uploads.cbar.az/assets/MPR_2023.pdf): descriptive annual/monthly USD/AZN
+  and NEER/REER, purchase-side interventions reported; no EUR/USD return test, no lagged/signed effect, no OOS, no costs.
+  (b) Opened CBBH press release "20 years of KM peg to the euro" (https://cbbh.ba/press/ShowNews/1385?lang=en): qualitative
+  currency-board description, fixed 1 EUR = 1.95583 KM, no study, no EUR/USD, no OOS, no costs; the peg has no events to test.
+  Other hits not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
