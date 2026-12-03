@@ -7803,3 +7803,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened, not cited.
 - No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). 0 trials used (dev 262, val 9, total 271).
   Not a pipeline failure.
+
+### Refill note R597 (not an item; no item added)
+- 2026-12-03 R597 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Guyana" 0, "Haiti" 0. Angles: (a) Bank of Guyana FX management /
+  interventions -> later EUR/USD; (b) Banque de la Republique d'Haiti FX interventions -> later EUR/USD. Two standard searches.
+  (a) Opened MPRA record 38187, Khemraj & Pasha, "Analysis of an unannounced foreign exchange regime change" (Economic Systems
+  36(1) 2012; https://mpra.ub.uni-muenchen.de/38187), abstract only: G$/USD stability post-2004, trader market power and moral
+  suasion reduce volatility; no EUR/USD, no lagged/signed return test, no OOS, no costs.
+  (b) Opened IDEAS record, Bhattacharya & Shenai, "Lessons from Haiti's Recent Exchange Rate Developments", IMF WP 2022/225
+  (https://ideas.repec.org/p/imf/imfwpa/2022-225.html), abstract only: HTG/USD 2020 appreciation episode, surrender requirements
+  significant, BRH intervention not; single episode; no EUR/USD, no OOS, no costs. Other hits not opened, not cited.
+- No item added: no verified signed, lagged EUR/USD effect for either angle (rule 3). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). Not a pipeline failure.
