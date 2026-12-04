@@ -8143,3 +8143,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   logged or RMB-only; not opened, not cited. CNH data not in runner data.
 - No item added (rule 3: no verified directional EUR/USD basis; (a) no dev-period data). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R618 (not an item; no item added)
+- 2026-12-04 R618 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "National Pension" 0, "Treasury volatility" 0, "MOVE index" 2,
+  "sight deposit" 2, "Swiss National Bank" 1 (SNB angle already closed R273/R290). Angles: (a) Korea National Pension Service FX
+  trading/hedging -> EUR/USD; (b) US Treasury implied volatility (MOVE) -> next-day EUR/USD. Two standard searches.
+  (a) Opened Im, Kang & Jun, "The Effect of NPS's FX Trading on Exchange Rate", JDQS 24(3) 2016, 399-421
+  (https://www.emerald.com/insight/content/doi/10.1108/JDQS-03-2016-B0002/full/html; abstract only): Korean domestic FX market
+  2010-01..2014-06, NPS volume vs spot **volatility** (sign flips between halves), no direction, no EUR/USD, no OOS/costs; NPS
+  trade data not public at daily frequency. Asia Business Daily / Korea Times / KuCoin news hits not opened, not cited.
+  (b) Only research hit, Babiak & Baruník arXiv:2101.09738 (HTML v3 re-opened): cross-sectional monthly currency portfolios from FX
+  option implied vols, no MOVE, no next-day EUR/USD test, no costs; already logged R161. Other hits (NYUSH thesis .docx, UCP
+  repository PDF, Continuum/BNY/Schwab/CXO commentary) not opened, not cited. MOVE data not in runner data.
+- No item added (rule 3: no verified directional EUR/USD basis). pytest 464 passed. 0 trials used (dev 262, val 9, total 271).
+  PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
