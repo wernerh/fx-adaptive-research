@@ -8034,3 +8034,22 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not cited.
 - No item added (rule 3: no verified directional EUR/USD basis at a testable horizon; R090 power floor; duplicate of R316/R405).
   pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent.
+
+### Refill note R612 (not an item; no item added)
+- 2026-12-04 R612 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "IORB" 0, "Bank Term Funding" 0, "standing repo" 1, "repo rate" 2; SOFR,
+  ESTR, TGA, H.4.1, quarter-end repo (R-note ~line 6304) already have entries. Angles: (a) US repo-rate pressure (SOFR-IORB spread,
+  standing repo facility use) -> later EUR/USD; (b) US bank-stock stress (regional bank index returns) -> next-day EUR/USD.
+  Two standard searches.
+  (a) Opened Fed FEDS Note "Repo Markets and the Fed's Balance Sheet: Implications for Monetary Policy Implementation" (2026-08-26,
+  https://www.federalreserve.gov/econres/notes/feds-notes/repo-markets-and-the-feds-balance-sheet-implications-for-monetary-policy-implementation-20260826.html):
+  daily repo-rate regressions Sep 2014-Mar 2026; no exchange-rate/EUR/USD result, no OOS, no costs. Repo has no SOFR/IORB series.
+  Other hits (Du-Strasser-Verdelhan Wharton 2025, already logged ~line 6304; NBER f178044/f212016, IMF WP 2026/145, NY Fed SR1189,
+  ECB Hermes slides, KC Fed RWP 22-08, ING) not opened, not cited.
+  (b) Opened Fed FEDS Note "Modeling Bank Stock Returns: A Factor-Based Approach" (2025-06-06,
+  https://www.federalreserve.gov/econres/notes/feds-notes/modeling-bank-stock-returns-a-factor-based-approach-20250606.html):
+  monthly bank-index factor exposures 2012-2024 plus SVB/NYCB event windows; no FX variable, no predictive test. Single stress
+  episodes (SVB 2023 is in val) are below the R090 power floor. Other hits (investing.com commentary, Morningstar, NY Fed SR361,
+  BIS symposium, IMF WPs) not opened, not cited.
+- No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
