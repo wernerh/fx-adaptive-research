@@ -8158,3 +8158,20 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   repository PDF, Continuum/BNY/Schwab/CXO commentary) not opened, not cited. MOVE data not in runner data.
 - No item added (rule 3: no verified directional EUR/USD basis). pytest 464 passed. 0 trials used (dev 262, val 9, total 271).
   PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R619 (not an item; no item added)
+- 2026-12-04 R619 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  sensitive) over research/, knowledge/, agent_logs/: "Kospi" 0, "LDI" 0, "gilt" 3, "Nikkei" 4, "credit default" 1 (most macro-
+  release, rates, sentiment and cross-asset keywords already logged). Angles: (a) KOSPI / Asian equity overnight move ->
+  European-session EUR/USD; (b) UK LDI / gilt-market stress -> EUR/USD. Two standard searches.
+  (a) Only research hit opened: Xu, Li, Singh, Chen & Li, "Cross-market overnight time-series momentum", JIFMIM 105 (2025)
+  102239 (https://research-repository.griffith.edu.au/items/77d29c70-c6f9-426e-a28a-fca4c540dedd): US last-half-hour return ->
+  next-day first-half-hour international **stock** returns, OOS and after costs, but no currencies; already logged R602. Other hits
+  (Continuum Economics/Asia Economy/Euronext Morning Bid news, Korea Science, IDEAS, Brunel, Durham records) not opened, not cited.
+  (b) Opened Pinter, "An anatomy of the 2022 gilt market crisis", BoE Staff WP 1,019 (Mar 2023)
+  (https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2023/an-anatomy-of-the-2022-gilt-market-crisis.pdf; first 100k
+  characters read): gilt/repo/sterling-swap transaction data 30 Aug-28 Oct 2022, no exchange-rate analysis, in-sample only. Single
+  episode in 2022 lies outside dev (2015-2020) and val; below power floor. Other hits (BIS WP 1233, BoE fire-sales WP, ING Think,
+  LSE/Princeton/FMG papers) not opened, not cited.
+- No item added (rule 3: no verified directional EUR/USD basis; (b) single post-dev episode). pytest 464 passed. 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
