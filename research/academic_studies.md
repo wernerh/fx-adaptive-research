@@ -2875,3 +2875,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [arXiv PDF](https://arxiv.org/pdf/2607.09426) (opened 2026-12-04 R623 via web-fetch; first ~100k of ~122k characters read as a model-extracted summary with verbatim quotes).
 - **Design/finding:** six Binance USDT perpetuals, 2021-01-01..2024-10-31; volatility/volume bursts at 1-, 5- and 15-minute marks; negative lag-1 one-minute autocorrelation at quarter-hour marks; rolling LASSO OOS forecasts of quarter-hour opening returns (~0.5 bp gross, hit rate ~56.6%, roughly one-tenth of a 5 bp taker fee); no net-of-cost strategy. Verbatim: "Opening returns are predictable out of sample". No FX test.
 - **Relevance:** **None** for an item (crypto only; gross edge far below EUR/USD SPEC 4 costs at that horizon). **Status:** VERIFIED (partial read).
+
+### Nittur Anantha, Jain & Maiti, "Order-Flow Filtration and Directional Association with Short-Horizon Returns", arXiv 2507.22712 (v2; date not shown on fetched page) (added 2026-12-04 R624)
+- **Link:** [arXiv HTML v2](https://arxiv.org/html/2507.22712v2) (opened 2026-12-04 R624 via web-fetch; model-extracted summary).
+- **Design/finding:** NSE BANKNIFTY index futures tick/LOB data, three trading days in January 2023; order-book imbalance over a 10-second window vs 1-second forward returns (robustness 1-100 s); LOB-based OBI Pearson correlation ~0.010-0.011, filter effects "small and inconsistent"; no out-of-sample test; no transaction costs; no FX.
+- **Relevance:** **None** for an item (equity-index futures, sub-minute, in-sample only). **Status:** VERIFIED.
+
+### Fornaro, "A Novel Optimal Execution Strategy: Using data-driven methods and stochastic modeling, with application in the FX Spot Market", MSc thesis, TU Delft, 2024 (added 2026-12-04 R624)
+- **Link:** [TU Delft repository file](https://repository.tudelft.nl/file/File_86f90b81-c139-4680-a0d0-848dcd4e3994) (opened 2026-12-04 R624 via web-fetch; first ~100k of ~176k characters read as a model-extracted summary).
+- **Design/finding:** EUR/USD spot limit-order-book data from two venues, five sampled days in 2024 (after val start); multi-level volume imbalance and order-flow imbalance predict 50 ms mid-price moves (best linear out-of-sample R^2 ~0.063); used for optimal execution, not a stand-alone strategy; fee/spread assumptions not described in the part read.
+- **Relevance:** **None** for an item (50 ms execution horizon, needs multi-level venue depth the project does not have; Dukascopy top-of-book ticks cannot reproduce it; any such edge is far below SPEC 4 costs at bar horizons). **Status:** VERIFIED (partial read).
