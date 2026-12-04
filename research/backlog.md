@@ -8053,3 +8053,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   BIS symposium, IMF WPs) not opened, not cited.
 - No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R613 (not an item; no item added)
+- 2026-12-04 R613 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Norges Bank Investment" 0, "PMI flash" 1, "Eurostat flash" 2,
+  "sovereign wealth" 1 (R-note, decision log); Norges Bank FX transactions covered R576. Angles: (a) NBIM (Norwegian oil fund)
+  rebalancing / currency flows -> EUR/USD; (b) euro-area flash PMI release -> post-release EUR/USD drift. Two standard searches.
+  (a) Opened Macrobond "Norway and Switzerland's exorbitant privilege" chart page
+  (https://www.macrobond.com/insights/charts-of-the-week/norway-and-switzerlands-exorbitant-privilege): the fetched page has
+  no NBIM or EUR/USD content (it showed a 2026-12-01 Nasdaq drawdown note); no study, no test. Other hits (Ruf 2025 HWR PDF,
+  ECB OP 91, UiO course PDF, Norges Bank slides, NBIM discussion-note index, CORE PDF, Saxo guide) not opened, not cited.
+  NBIM rebalancing dates are not public at daily resolution (UNVERIFIED) and would be a few events per year, below the R090
+  power floor.
+  (b) Opened Dukascopy "EUR/USD: European PMIs" (c. 2020-11-23,
+  https://www.dukascopy.com/swiss/cz/marketwatch/market-news/Fundamental-Analysis/134257/): single-day commentary, moves of a
+  few pips, no sample/test/OOS/costs. Other hits (BabyPips, FXStreet, XTB, MEXC, cryptorank, bitcoinworld) are commentary, not
+  opened, not cited. Release-time drift windows are already covered by the release-time lines (E009 hour cells; lesson R067).
+- No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
