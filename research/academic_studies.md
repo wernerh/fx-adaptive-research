@@ -2936,3 +2936,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Duke PDF](https://public.econ.duke.edu/~boller/Papers/MS_2025.pdf) (opened 2026-12-04 R630 via web-fetch; model-extracted summary, first ~100k of ~109k chars).
 - **Design/finding:** 15-minute US equity market (SPY) returns predicted from HAR-style lags (last 15 min, trailing hour, prior day) of 272 high-frequency equity factor/industry portfolios, ML ensemble, expanding-window OOS 2004-2020; best OOS R^2 0.212%, cost-adjusted intraday Sharpe 1.37 (half quoted spread per trade), gains concentrated in high-VIX periods and liquidity/"Low Risk" factors. No FX or EUR/USD result.
 - **Relevance:** **None** for an item (needs a cross-section of equity factor returns not in the repo; the single-asset analogue, lagged own-return ML at intraday horizons, is already covered by E009/E051). **Status:** VERIFIED (paper).
+
+### Sparavigna, "Recurrence plots of exchange rates of currencies", arXiv:1408.4746, 2014 (added 2026-12-04 R631)
+- **Link:** [arXiv](https://arxiv.org/pdf/1408.4746) (opened 2026-12-04 R631 via web-fetch; model-extracted summary).
+- **Design/finding:** visual recurrence plots of daily EUR/USD, EUR/GBP and EUR/JPY (Jul 2010-Jul 2014) to label oscillating vs random-walk-like periods and reactions to news (e.g. Apr 2013 yen move). Descriptive only: no forecasting or trading test, no OOS, no costs.
+- **Relevance:** **None** for an item (no predictive evidence to pre-register against). **Status:** VERIFIED (paper).
+
