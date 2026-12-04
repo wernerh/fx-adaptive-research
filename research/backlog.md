@@ -7996,3 +7996,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   event every two years: unusable for a test. Other hits (ING Think, kurs.com.ua) not opened, not cited.
 - No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R610 (not an item; no item added)
+- 2026-12-04 R610 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "heating degree" 0, "container freight" 1 (BDTI/DXY entry in
+  academic_studies.md), "Drewry"/"Freightos"/"SCFI" 0; TTF, natural gas, weather, copper, Baltic Dry, gold, VIX, MOVE, TARGET2, BTP
+  already have entries. Angles: (a) European temperature / heating-degree-day shocks -> EUR/USD (via gas import bill);
+  (b) container freight indices (Drewry WCI, Freightos, SCFI) -> EUR/USD. Two standard searches.
+  (a) Opened Lucidi, Pisa & Tancioni, "The effects of temperature shocks on energy prices and inflation in the Euro Area", European
+  Economic Review 166 (2024), doi:10.1016/j.euroecorev.2024.104771 (IDEAS page,
+  https://ideas.repec.org/a/eee/eecrev/v166y2024ics0014292124001004.html; abstract only): local projections of temperature shocks on
+  energy prices and inflation; no exchange-rate/EUR/USD result, no OOS, no costs. Repo has no temperature series. Other hits (LEM WP
+  2025-20, EUR thesis, arXiv 2510.03792, EBRD WP 284, PMC4122141 gas futures, Bocconi) not opened, not cited.
+  (b) Opened Offshore Energy, "Drewry: Strong US Dollar Cuts Both Ways" (2015-04-13,
+  https://offshore-energy.biz/2015/04/13/drewry-strong-us-dollar-cuts-both-ways): narrative on dollar strength -> container trade
+  volumes; no freight-rate figures, no study, no EUR/USD forecast. Weekly index frequency is also below the R090 power floor and the
+  repo has no freight history. Other hits (City SSRN 4910365, CBS Schramm forecasting papers, GUPEA, TU Delft) not opened, not cited.
+- No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
