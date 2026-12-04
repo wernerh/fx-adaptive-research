@@ -8210,3 +8210,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   volatility-forecast / connectedness papers; not opened this run, not cited.
 - No item added (rule 3: no verified directional EUR/USD basis). pytest 464 passed. 0 trials used (dev 262, val 9, total 271).
   PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R622 (not an item; no item added)
+- 2026-12-04 R622 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "RSI divergence" 0, "MACD histogram" 0 ("stochastic oscillator" 4, "pivot
+  point" 4, "Donchian" 3; most indicator/pattern keywords already logged). Angles: (a) RSI price/oscillator divergence -> EUR/USD
+  reversal; (b) MACD histogram sign change -> EUR/USD direction. Two standard searches.
+  (a) Opened Thien (supervisor Rossiter), "Analysis and Optimization of RSI Related Trading Strategies in the Foreign Exchange
+  Market", HKUST COMP 4971C independent study
+  (https://cse.hkust.edu.hk/~rossiter/independent_studies_projects/rsi_macd_stochastic_forex/rsi_macd_stochastic_forex.pdf): EUR/USD
+  among six pairs, daily 2012-2022 and hourly 2020-2022; RSI divergence tested, but look-backs optimised on the reported sample, no
+  holdout, no significance tests, no transaction costs; student report. MACD tested only as line/signal cross, not histogram.
+  (b) Opened the Springer article at https://link.springer.com/10.1007/s11408-023-00433-2 (title/authors not shown on the fetched page,
+  UNVERIFIED): 6,406 technical rules on 41 stock indices with StepM-SPA data-snooping correction; in-sample gains vanish at low costs
+  and OOS performance is "mostly insignificant or negative"; no currencies, no MACD. Other hits (Essex/HKU/Cardiff/USC/NYU/MPRA PDFs,
+  TradingView/Benzinga pages) not opened, not cited.
+- No item added (rule 3: no verified directional EUR/USD basis; the only EUR/USD source is an un-held-out, cost-free student
+  optimisation, and the snooping-corrected evidence points the other way). pytest 464 passed. 0 trials used (dev 262, val 9, total
+  271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
