@@ -2920,3 +2920,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [CME Group](https://www.cmegroup.com/news/2024/macro-hive-will-dollar-strength-continue.html) (opened 2026-12-04 R628 via web-fetch; model-extracted summary).
 - **Design/finding:** descriptive commentary on leveraged-fund / asset-manager EUR futures positioning (lev. funds net short ~55.9K contracts) and option strikes; discretionary downside view. No backtest, sample, hit rate, OOS or costs.
 - **Relevance:** **None** for an item (no test; COT/positioning family already logged). **Status:** VERIFIED (page).
+
+### de Oliveira Souza, "Dollar carry timing", SDU Discussion Papers on Business and Economics 10/2020 (added 2026-12-04 R629)
+- **Link:** [SDU dpbe10_2020](https://www.sdu.dk/-/media/files/om_sdu/institutter/ivoe/disc_papers/disc_2020/dpbe10_2020.pdf) (opened 2026-12-04 R629 via web-fetch; model-extracted summary, first ~100k chars).
+- **Design/finding:** predicts annual (12-month summed) returns of the G10 dollar-carry basket from US firm-dispersion and interest-rate variables, 1976-2020, recursive OOS from 1992 (ENC-NEW, OOS R^2); monthly results "substantially less significant". No EUR/USD-specific results; transaction costs not discussed in the text read.
+- **Relevance:** **None** for an item (annual basket horizon, far below the R090 power floor at daily level; no EUR/USD result). **Status:** VERIFIED (paper).
+
+### Ulrych-Vasiljevic, "Global Currency Hedging with Ambiguity", Nov 2022 working paper (added 2026-12-04 R629)
+- **Link:** [EPFL memento PDF](https://memento.epfl.ch/public/upload/files/PaperUlrychVasiljevic.pdf) (opened 2026-12-04 R629 via web-fetch; model-extracted summary).
+- **Design/finding:** robust mean-variance currency overlay for multi-asset portfolios, daily data 1999-2019, quarterly rebalancing, 10 bp forward costs; EUR- and USD-based investors reported separately (e.g. EUR-based Sharpe 0.67 risk-only vs 0.70 ambiguity-adjusted). About hedge ratios/volatility reduction, not volatility-managed directional EUR/USD timing.
+- **Relevance:** **None** for an item (hedging overlay, quarterly, no directional EUR/USD signal). **Status:** VERIFIED (paper).
+
