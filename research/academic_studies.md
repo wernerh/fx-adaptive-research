@@ -2942,3 +2942,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** visual recurrence plots of daily EUR/USD, EUR/GBP and EUR/JPY (Jul 2010-Jul 2014) to label oscillating vs random-walk-like periods and reactions to news (e.g. Apr 2013 yen move). Descriptive only: no forecasting or trading test, no OOS, no costs.
 - **Relevance:** **None** for an item (no predictive evidence to pre-register against). **Status:** VERIFIED (paper).
 
+
+### Della Corte & Fu, "Presidential Cycles and Exchange Rates" (Imperial Business School summary article) (added 2026-12-04 R633)
+- **Link:** [Imperial Business School article](https://imperial.ac.uk/business-school/ib-knowledge/finance/how-can-us-presidential-cycles-help-predict-exchange-rates) (opened 2026-12-04 R633 via web-fetch; model-extracted summary of a summary article, not the paper).
+- **Design/finding:** USD vs a broad cross-section of currencies, Oct 1983-Jan 2024; verbatim: "the US dollar appreciates by 4.15 per cent a year during Democratic presidential cycles"; about -1.25% a year under Republican cycles; attributed to trade policy, not rate/inflation differentials. Reported as annual average returns; no EUR/USD-specific result, no OOS, no costs in the article.
+- **Relevance:** **None** for an item (regime changes once per 4-8 years: dev 2015-2020 contains two cycles, far below the R090 power floor; not testable on dev/val). **Status:** VERIFIED (summary article only; paper not opened).
+
+### Bogousslavsky & Muravyev, "Who Trades at the Close? Implications for Price Discovery, Liquidity, and Disagreement" (AEA 2021 preliminary programme paper) (added 2026-12-04 R633)
+- **Link:** [AEA paper page](https://aeaweb.org/conference/2021/preliminary/paper/H9T4hef7) (opened 2026-12-04 R633 via web-fetch; model-extracted summary, first 100k of ~170k chars).
+- **Design/finding:** US equity closing auction share rose from 3.1% (2010) to 7.5% (2018) of volume; closing-price deviations from quote midpoints largely revert overnight; TAQ/CRSP US stocks only. No FX or EUR/USD test, no true OOS, no net-of-cost returns.
+- **Relevance:** **None** for an item (no evidence that equity market-on-close flows move EUR/USD; the 16:00 London fix and NY-hour drifts are already tested in E007/E009). **Status:** VERIFIED (paper page).
