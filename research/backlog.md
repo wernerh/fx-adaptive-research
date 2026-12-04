@@ -8228,3 +8228,22 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified directional EUR/USD basis; the only EUR/USD source is an un-held-out, cost-free student
   optimisation, and the snooping-corrected evidence points the other way). pytest 464 passed. 0 trials used (dev 262, val 9, total
   271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R623 (not an item; no item added)
+- 2026-12-04 R623 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~70 candidate keywords (H.4.1, TLTRO, Bollinger, Ichimoku, EIA, GDP advance,
+  debt ceiling, G-SIB, GBP/USD lead-lag, minute-of-hour, etc.) all already logged; "fams.2026.1888767" 0, "quarter-hour" 0 (arXiv
+  2607.09426 listed R~4613 as crypto-only but not opened). Angles: (a) 2026 ML intraday FX strategy selection under costs;
+  (b) quarter-hour / clock-time periodic algorithmic trading -> short-horizon reversal (revisits R257 minute-of-hour angle). One standard
+  and one extended search (plus two standard searches on GDP-advance and GBP/USD lead-lag, all hits already logged R331/R140).
+  (a) Opened Gaona, Rangel-Madariaga & Uribe, "Intraday trading strategy selection under transaction costs with machine learning",
+  Frontiers in Applied Mathematics and Statistics 12 (2026), DOI 10.3389/fams.2026.1888767
+  (https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2026.1888767/full): 1-min data
+  2022-2023 incl. EUR/USD, walk-forward OOS, ~1 pip one-way cost; "none of the analyzed currency pairs generated positive economic
+  returns after transaction costs" (EUR/USD best config return/trade -0.0082%). Negative evidence.
+  (b) Opened Kim & Hansen, "The Quarter-Hour Effect: Periodic Algorithmic Trading and Return Predictability in Cryptocurrency
+  Futures", arXiv 2607.09426 (20 Jul 2026, https://arxiv.org/pdf/2607.09426): Binance perpetuals only, 2021-2024; OOS-predictable
+  quarter-hour opening returns ~0.5 bp gross, about one-tenth of one taker fee; no FX test.
+- No item added (rule 3: no verified directional EUR/USD basis that survives costs; (a) is negative for EUR/USD intraday ML after
+  costs, (b) is crypto-only with a gross edge far below SPEC 4 EUR/USD costs; R257 judgement on minute-of-hour stands). pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
