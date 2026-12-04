@@ -2900,3 +2900,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [CME Group](https://www.cmegroup.com/news/2026/month-end-fx-flows-how-to-prepare.html) (opened 2026-12-04 R626 via web-fetch; model-extracted summary).
 - **Design/finding:** educational overview of month-end hedge/portfolio rebalancing flows around the WM/R 4pm London fix; no data, sample, test, OOS or costs; cites unnamed "studies of the benchmark" for a run-up into the fix and partial reversal; pullback sizes ("half a percent to one percent") unsourced; worked example is hypothetical.
 - **Relevance:** **None** for an item (no testable statistic; fix pre/post reversal incl. a pre-registered month-end subset already tested as B1/E007, NONE). **Status:** VERIFIED (article; its empirical claims UNVERIFIED).
+
+### Anderegg, Sornette, Ulmann, "Quantification of feedback effects in FX options markets", SNB Working Paper 2019-03 (added 2026-12-04 R627)
+- **Link:** [SNB](https://www.snb.ch/en/publications/research/working-papers/2019/working_paper_2019_03) (abstract page opened 2026-12-04 R627 via web-fetch; model-extracted summary; full PDF not read).
+- **Design/finding:** reconstructs aggregate option-market-maker gamma exposure for EUR/USD and USD/JPY from DTCC trade-repository data; in-sample regressions: spot volatility rises as dealer short gamma grows (~0.7 vol points for EUR/USD at about -USD 1tn gamma). Sample period/frequency not stated on the page. No predictive/OOS test, no direction result, no trading costs.
+- **Relevance:** **None** for an item (volatility, not direction; dealer gamma needs DTCC option positions we do not have; option pinning/NY-cut family already logged). **Status:** VERIFIED (abstract page).
+
+### Correa, DeMarco, "Dealer Leverage and Exchange Rates: Heterogeneity Across Intermediaries", Fed IFDP 1262, Nov 2019 (added 2026-12-04 R627)
+- **Link:** [Federal Reserve](https://www.federalreserve.gov/econres/ifdp/files/ifdp1262.pdf) (opened 2026-12-04 R627 via web-fetch; model-extracted summary of first 100k chars).
+- **Design/finding:** weekly FR 2004 primary-dealer financing (2001-2018Q3) split foreign vs US dealers; predicts monthly changes in 23 USD pairs; expanding-window OOS R^2 0.14 vs 0.09 controls-only (panel). EUR/USD is in the panel with a negative coefficient, not reported separately. Fed reserve balances / weekly balance-sheet changes are not tested (QE only a control). No trading costs.
+- **Relevance:** **None** for an item (monthly horizon below the R090 power floor on dev; EUR/USD-specific effect UNVERIFIED; no costs). **Status:** VERIFIED (paper).

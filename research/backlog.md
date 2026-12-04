@@ -8297,3 +8297,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no verified test, and the month-end fix reversal was already tested as B1/E007 NONE; (b) no new source,
   monthly cross-sectional evidence below the R090 power floor at a daily-event level). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R627 (not an item; no item added)
+- 2026-12-04 R627 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "gamma exposure", "reserve balances", "intraday seasonality of
+  volatility"; others (Hurst, VPIN, Amihud, H.4.1, TGA, CFTC, Google Trends, SNB, Lunar New Year, ...) already logged. Angles: (a) FX
+  option dealer gamma exposure -> EUR/USD; (b) Fed reserve balances / weekly balance-sheet changes -> EUR/USD. Two standard searches.
+  (a) Opened Anderegg-Sornette-Ulmann SNB WP 2019-03 abstract page: in-sample volatility effect only, DTCC gamma data not available
+  to us, no direction/OOS/costs. (b) Opened Correa-DeMarco Fed IFDP 1262: monthly dealer-leverage panel with OOS R^2, reserve
+  balances not tested, EUR/USD not reported separately, no costs. Entries in research/academic_studies.md. Other hits (risk.net
+  paywalled, FlashAlpha 6E page, BoC SWP 2021-48, NBER w29457 and NY Fed SR361 already logged) not opened/not cited.
+- No item added (rule 3: (a) volatility not direction and unavailable data; (b) monthly horizon below the R090 power floor, no
+  EUR/USD-specific verified effect). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already
+  sent at R601; not resent (protocol: once).
