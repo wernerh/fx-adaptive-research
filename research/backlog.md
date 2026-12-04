@@ -8090,3 +8090,22 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   logged (Zheng 2023, needs a dividend calendar not in the repo).
 - No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). 0 trials used (dev 262, val 9, total 271).
   PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R615 (not an item; no item added)
+- 2026-12-04 R615 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Nvidia" 1 (R529, earnings -> Asian-session EUR/USD, no study found),
+  "AI capex" 0, "gold ETF" 0, "central bank gold" 0, "FX reserves" 0; "ETF flow" 2 (currency-ETF flows R~3663), "gold" 7.
+  Angles: (a) Nvidia / mega-cap AI earnings releases -> next-session EUR/USD (re-check of R529 for new evidence);
+  (b) gold-ETF flows -> later EUR/USD. Two standard searches.
+  (a) Opened ING Think "FX Daily: Nvidia earnings could be big for FX" (2026-02-25, F. Pesole et al.,
+  https://think.ing.com/downloads/pdf/article/fx-daily-nvidia-earnings-can-be-big-for-fx): qualitative commentary (a miss is a
+  bigger risk to sentiment than a beat is upside); no EUR/USD-Nvidia link, no sample/test/OOS/costs. Other hits (investing.com,
+  MEXC, bitcoinworld, OANDA, Convera, Myfxbook, Pound Sterling Live, FXStreet) are commentary, not opened, not cited. Quarterly
+  releases give ~14 events on dev, far below the R090 power floor.
+  (b) Opened World Gold Council "Gold ETF Flows: January 2025" (2025-02-10,
+  https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2025/02): monthly flow commentary, no FX predictive analysis,
+  no test/OOS/costs. Other hits (WealthManagement / FA-Mag currency-ETF articles: currency-ETF family already logged R~3663;
+  WisdomTree, LMAX/Macro Hive, FXStreet) not opened, not cited. Flow data monthly (weekly dataset exists, history/licence
+  UNVERIFIED), not in runner data; monthly horizon below the R090 power floor.
+- No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
