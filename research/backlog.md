@@ -8014,3 +8014,23 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   repo has no freight history. Other hits (City SSRN 4910365, CBS Schramm forecasting papers, GUPEA, TU Delft) not opened, not cited.
 - No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R611 (not an item; no item added)
+- 2026-12-04 R611 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "CVOL" 0, "implied-realized" 0, "crash risk" 0; "risk reversal", "options
+  skew", "implied vol", "variance risk premium", "realized skew", "Hambuckers" already have entries. Angles: (a) CME Euro FX CVOL /
+  CVOL skew -> later EUR/USD direction; (b) FX option skew / crash-risk measures -> next-day EUR/USD direction. Two standard searches.
+  (a) Opened Norland (CME Group), "Is CVOL skew a leading indicator of price trends in commodities, bonds and currency markets?"
+  (2023-05-02, https://www.cmegroup.com/insights/economic-research/2023/is-cvol-skew-a-leading-indicator-of-price-trends-in-commodities-bonds-and-currency-markets.html):
+  3-month forward horizon, EUR/USD only "to a lesser extent" in a list, no EUR statistic, no OOS, no costs. Also opened Sarno (CME
+  Group), "Predicting large currency moves from the FX options market" (2026-01-21,
+  https://www.cmegroup.com/articles/2026/predicting-large-currency-moves-from-the-fx-options-market.html): implied-vol term structure
+  predicts the size of large moves, explicitly "not a view on whether the currency will rise or fall"; underlying paper (Kostakis,
+  McBride, Sarno & Wang 2025) already logged. Repo has no CVOL/implied-vol history; 3-month horizon is below the R090 power floor.
+  (b) Opened Hambuckers & Ulm, "Interest rate differentials and the dynamic asymmetry of exchange rates" (ORBi PDF Feb 2021,
+  https://orbi.uliege.be/bitstream/2268/257214/1/directional%20forecast%20with%20time%20varying%20skewness_february2021.pdf; first
+  100k of ~127k characters): already logged at R316/R405 (daily rate differential not in the pipeline; gross only). Not re-added.
+  Other hits (ORBi dynamic_skewness.pdf, risk.net, AEA 2020, NBER w15518, BSIC skew article, IJF 2010, arXiv 2604.07870) not opened,
+  not cited.
+- No item added (rule 3: no verified directional EUR/USD basis at a testable horizon; R090 power floor; duplicate of R316/R405).
+  pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent.
