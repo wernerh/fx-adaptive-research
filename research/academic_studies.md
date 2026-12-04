@@ -2931,3 +2931,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** robust mean-variance currency overlay for multi-asset portfolios, daily data 1999-2019, quarterly rebalancing, 10 bp forward costs; EUR- and USD-based investors reported separately (e.g. EUR-based Sharpe 0.67 risk-only vs 0.70 ambiguity-adjusted). About hedge ratios/volatility reduction, not volatility-managed directional EUR/USD timing.
 - **Relevance:** **None** for an item (hedging overlay, quarterly, no directional EUR/USD signal). **Status:** VERIFIED (paper).
 
+
+### Aleti-Bollerslev-Siggaard, "Intraday Market Return Predictability Culled from the Factor Zoo", Management Science 71(9), 2025, 7731-7751 (added 2026-12-04 R630)
+- **Link:** [Duke PDF](https://public.econ.duke.edu/~boller/Papers/MS_2025.pdf) (opened 2026-12-04 R630 via web-fetch; model-extracted summary, first ~100k of ~109k chars).
+- **Design/finding:** 15-minute US equity market (SPY) returns predicted from HAR-style lags (last 15 min, trailing hour, prior day) of 272 high-frequency equity factor/industry portfolios, ML ensemble, expanding-window OOS 2004-2020; best OOS R^2 0.212%, cost-adjusted intraday Sharpe 1.37 (half quoted spread per trade), gains concentrated in high-VIX periods and liquidity/"Low Risk" factors. No FX or EUR/USD result.
+- **Relevance:** **None** for an item (needs a cross-section of equity factor returns not in the repo; the single-asset analogue, lagged own-return ML at intraday horizons, is already covered by E009/E051). **Status:** VERIFIED (paper).
