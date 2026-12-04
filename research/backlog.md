@@ -8125,3 +8125,21 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   remaining hits not opened, not cited.
 - No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R617 (not an item; no item added)
+- 2026-12-04 R617 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Bitcoin ETF" 0, "USD/CNH" 2, "Tether" 1, "prediction market" 1,
+  "weekend gap" 4, "Kalman" 3 (most candidate angles already logged). Angles: (a) US spot-Bitcoin-ETF net flows -> next-day
+  EUR/USD (follow-on to E052 BTC lag, closed NONE); (b) offshore USD/CNH Asian-session move -> European-session EUR/USD. Two
+  standard searches.
+  (a) Opened Guliyev & Ahmadova, "From Flows to Value: Cointegration Between Bitcoin Spot ETF Assets and Bitcoin Price", Ledger 10
+  (2025-12-16) (https://ledger.pitt.edu/ojs/ledger/article/view/393): daily 2024-01-11..2025-05-16, ETF assets vs BTC price only,
+  no exchange rate, no OOS/costs. Data start 2024 lies entirely after dev (2015-2020); cannot be tested on dev. Other hits
+  (DWF Labs/Cointelegraph/CryptoSlate/The Block commentary, ZU Scholars record) not opened, not cited.
+  (b) Opened Cheung, Lin & Qian, "High frequency Offshore RMB Exchange Rate, Macroeconomic Surprises, and Global Financial
+  Conditions" (Apr 2026 draft, https://faculty.buffalostate.edu/qianx/index_files/GFC%20and%20RMB%20macro%20news_Apr2026.pdf;
+  first 100k characters read): 5-minute USD/CNH 2012-2022, contemporaneous announcement responses, EUR/USD not studied, no
+  lead-lag/OOS/costs. Onshore-offshore RMB lead-lag (arXiv 1803.09432) and Krohn-Mueller-Whelan around-the-clock premia already
+  logged or RMB-only; not opened, not cited. CNH data not in runner data.
+- No item added (rule 3: no verified directional EUR/USD basis; (a) no dev-period data). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
