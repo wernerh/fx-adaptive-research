@@ -2910,3 +2910,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Federal Reserve](https://www.federalreserve.gov/econres/ifdp/files/ifdp1262.pdf) (opened 2026-12-04 R627 via web-fetch; model-extracted summary of first 100k chars).
 - **Design/finding:** weekly FR 2004 primary-dealer financing (2001-2018Q3) split foreign vs US dealers; predicts monthly changes in 23 USD pairs; expanding-window OOS R^2 0.14 vs 0.09 controls-only (panel). EUR/USD is in the panel with a negative coefficient, not reported separately. Fed reserve balances / weekly balance-sheet changes are not tested (QE only a control). No trading costs.
 - **Relevance:** **None** for an item (monthly horizon below the R090 power floor on dev; EUR/USD-specific effect UNVERIFIED; no costs). **Status:** VERIFIED (paper).
+
+### Boermans, Burger, "Fickle Emerging Market Flows, Stable Euros, and the Dollar Risk Factor", DNB WP 676, Mar 2020 (rev. Dec 2021) (added 2026-12-04 R628)
+- **Link:** [DNB](https://www.dnb.nl/media/copdkqht/working-paper-no-676.pdf) (opened 2026-12-04 R628 via web-fetch; model-extracted summary).
+- **Design/finding:** quarterly ECB security-level holdings (2013Q4-2020Q1) of euro area investors in 19 EME bond markets; contemporaneous panel FE regressions: 5% quarterly broad-USD appreciation ~ 2.5% outflows from USD/local-currency bonds; bilateral USD/EUR loses significance once the broad dollar is included. No coupon/redemption flows, no predictive/OOS test, no trading costs.
+- **Relevance:** **None** for an item (quarterly, contemporaneous, flows not available to us, below the R090 power floor). **Status:** VERIFIED (paper).
+
+### Macro Hive for CME Group, "Will Dollar Strength Continue?", 29 Apr 2024 (added 2026-12-04 R628)
+- **Link:** [CME Group](https://www.cmegroup.com/news/2024/macro-hive-will-dollar-strength-continue.html) (opened 2026-12-04 R628 via web-fetch; model-extracted summary).
+- **Design/finding:** descriptive commentary on leveraged-fund / asset-manager EUR futures positioning (lev. funds net short ~55.9K contracts) and option strikes; discretionary downside view. No backtest, sample, hit rate, OOS or costs.
+- **Relevance:** **None** for an item (no test; COT/positioning family already logged). **Status:** VERIFIED (page).

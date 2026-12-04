@@ -8310,3 +8310,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) volatility not direction and unavailable data; (b) monthly horizon below the R090 power floor, no
   EUR/USD-specific verified effect). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already
   sent at R601; not resent (protocol: once).
+
+### Refill note R628 (not an item; no item added)
+- 2026-12-04 R628 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "Bund redemption", "bond coupon", "leveraged funds", "hedge
+  fund", "real money", "options volume", "Trump post"; ~80 others (Treasury/Bund auctions, ZEW/Ifo/Sentix, FOMC minutes, ECB
+  accounts, Fed speak, CNY fixing, VWAP, pivot/Fibonacci/Ichimoku/Bollinger/Donchian, COT, put-call, EPU, Polymarket) already logged.
+  Angles: (a) euro area government bond redemption/coupon reinvestment flows -> EUR/USD; (b) CFTC TFF leveraged-fund positioning ->
+  EUR/USD. Two standard searches.
+  (a) Opened Boermans-Burger DNB WP 676: quarterly EME bond flows, contemporaneous, no coupon/redemption analysis, EUR/USD
+  insignificant given the broad dollar, no OOS/costs. (b) Opened Macro Hive/CME 29 Apr 2024: descriptive positioning commentary, no
+  test. Entries in research/academic_studies.md. Other hits (BIS WP 1210, ECB WP 3017, Bundesbank MR Jan 2026, Bundesbank DP 41/2015,
+  Sigaux already logged; EC eb055, BIS r171106c, Euromoney, FOREX.com, TradingView, other Macro Hive pages) not opened, not cited.
+- No item added (rule 3: no verified test; (a) quarterly horizon below the R090 power floor and flow data unavailable; (b) COT
+  positioning family already logged and no new evidence). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
