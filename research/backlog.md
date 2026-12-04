@@ -8369,3 +8369,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified EUR/USD predictive test; (a) sentiment data proprietary and family already logged; (b) purely
   descriptive). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not
   resent (protocol: once).
+
+### Refill note R632 (not an item; no item added)
+- 2026-12-04 R632 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "Eurostat GDP flash", "German GDP", "German regional",
+  "French flash", "intraday volatility seasonality"; ~45 others (PPP, EPU, Taylor rule, TLTRO, state CPI, INSEE, Istat, sight
+  deposits, ADP, JOLTS, ISM, NFP, Juneteenth, quad witching, stablecoins, ...) already logged. Angles: (a) Eurostat preliminary flash
+  GDP release -> post-release EUR/USD drift; (b) Destatis German GDP flash -> EUR/USD. Two standard searches.
+  (a) Opened FXStreet preview 2026-04-30 (https://www.fxstreet.com/news/when-are-eurozone-prelim-hicp-inflation-q1-gdp-data-and-how-could-they-affect-eur-usd-202604300722):
+  09:00 GMT release time, speculative commentary, no event sample/reaction statistics/OOS/costs (not evidence). (b) Opened Destatis
+  press release No. 381 of 30 Oct 2026 (https://www.destatis.de/EN/Press/2026/10/PE26_381_811.html): GDP statistics only (+0.2% q/q),
+  no market analysis. Other hits (FXStreet/XTB/Newsquawk headline pages) not opened, not cited.
+- No item added (rule 3: no verified EUR/USD reaction study; both releases are quarterly, ~24 events on dev, below the power floor of
+  lesson R090; Eurostat flash often shares the day with the flash HICP release, already logged). pytest 464 passed. 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
