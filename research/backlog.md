@@ -8071,3 +8071,22 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened, not cited. Release-time drift windows are already covered by the release-time lines (E009 hour cells; lesson R067).
 - No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R614 (not an item; no item added)
+- 2026-12-04 R614 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "government shutdown" 1, "dividend season" 0, "dividend" (Zheng 2023 JMP,
+  logged R060), "month-of-year" (R135, Halloween/Sell in May). Angles: (a) US federal government shutdowns -> EUR/USD;
+  (b) May / euro-area dividend-season seasonality -> EUR/USD. Two standard searches.
+  (a) Opened ING Think "FX Daily: Shutdown and slowdown weigh on the dollar" (2025-10-01,
+  https://think.ing.com/articles/fx-daily-shutdown-and-slowdown-weigh-on-the-dollar/): qualitative commentary (past shutdowns
+  "slightly softer dollar"), a 1.1800-1.1820 forecast, no sample/test/OOS/costs. Other hits (FXStreet, Convera, LiteFinance,
+  Hellenic Shipping News) are commentary, not opened, not cited. Shutdowns are a handful of events per decade (UNVERIFIED count),
+  far below the R090 power floor.
+  (b) Opened City Index "Forex seasonality May 2024" (undated, c. early May 2024,
+  https://www.cityindex.com/en-au/news-and-analysis/forex-seasonality-may-2024-pullback-potential-in-eurusd-and-gbpusd/):
+  EUR/USD May average -0.62% "over the last 50+ years", no hit rate, no test, no costs, no dividend mechanism. Other hits
+  (Seasonax, FXStreet/Nordea EUR/DKK, TradingView, investing.com, investinglive/SocGen, Blueberry) not opened, not cited.
+  Month-of-year seasonality already closed at R135 (dev has ~5 Mays, below the R090 power floor); dividend-flow mechanism already
+  logged (Zheng 2023, needs a dividend calendar not in the repo).
+- No item added (rule 3: no verified directional EUR/USD basis; R090 power floor). 0 trials used (dev 262, val 9, total 271).
+  PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
