@@ -8489,3 +8489,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no FX evidence; ~40 FOMC meetings on dev, below the R090 power floor; (b) commentary only; a USD/JPY ->
   EUR/USD cross-pair lead is a variant of already-logged cross-pair lead-lag angles and needs USD/JPY data not on the runner).
   pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R640 (not an item; no item added)
+- 2026-12-05 R640 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~150 candidates (holidays, central-bank events, technical indicators, option
+  expiry/pinning, balance-sheet/QT, reserve managers, realized-moment measures) already logged; "variance ratio" 1 hit (incidental),
+  "Lo-MacKinlay" 0. Angles: (a) rolling variance-ratio regime (trending vs mean-reverting) as a conditioner for next-day EUR/USD
+  direction; (b) German Bund auction outcome (tail / bid-to-cover) -> EUR/USD. Two standard searches.
+  (a) Opened GlobalCapital "Predicting Foreign Exchange Trading Regimes": paywalled, page returned title and teaser only; no method or
+  numbers; not cited. Other hits (Quantpedia equity regimes, FEDS 2025-089, NYU PLP1, Kos City thesis already logged; ULiege skewness
+  paper, Bayreuth and UCL theses) not opened, not cited. (b) Opened Hanson UvA thesis ch. 5: in-sample bid-to-cover determinants, no FX.
+  Entry in research/academic_studies.md. ECB WP 2056 already logged; MNI/Newsquawk headlines are data snippets, not evidence.
+- No item added (rule 3: (a) no verified evidence; a variance-ratio conditioner is a variant of the already-tested return-autocorrelation /
+  lag family (E051) and would only inflate the trial count; (b) no FX evidence; auction-shock line already tested (B40/B41, E039 NONE)
+  and auction results data not on the runner). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice
+  already sent at R601; not resent (protocol: once).

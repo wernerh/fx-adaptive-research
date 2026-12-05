@@ -3012,3 +3012,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [CME newsletter 2024-08-13](https://www.cmegroup.com/newsletters/fresh-from-the-trading-room/2024-08-13.html) (opened 2026-12-05 R639 via web-fetch; model-extracted summary).
 - **Design/finding:** qualitative reflexivity argument and chart patterns for a long EUR/USD idea after the Aug 2024 yen carry unwind; no statistical test that USD/JPY moves predict EUR/USD, no backtest, no OOS, no costs.
 - **Relevance:** **None** for an item (commentary, single episode outside dev). **Status:** VERIFIED (page).
+
+### Hanson, "Determinants of the bid-to-cover ratio in euro area public debt auctions", Chapter 5 of *Sovereign bond auctions in the euro area* (UvA thesis, 2018) (added 2026-12-05 R640)
+- **Link:** [UvA PDF](https://pure.uva.nl/ws/files/29098957/Chapter_5.pdf) (opened 2026-12-05 R640 via web-fetch; model-extracted summary).
+- **Design/finding:** Belgian, French, German and Italian auctions 1999-2017 (2/5/10/30y); in-sample OLS/panel regressions: "higher secondary market yields and lower secondary market volatility are associated with more successful auctions"; strong persistence in bid-to-cover. No exchange rates, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX evidence; auction-shock line already tested as B40/B41, E039 NONE; auction results data not on the runner). **Status:** VERIFIED (paper).
