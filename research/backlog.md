@@ -8670,3 +8670,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no evidence for developed/EUR at any frequency, monthly horizon below the R090 power floor; (b) evidence
   points to no purchase-flow effect, announcement dates already in the ECB-event family). pytest 464 passed. 0 trials used (dev 262,
   val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-05 R653 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~30 further candidates (Bund/Schatz, TARGET2, CHF/SNB, DST, quarter-end,
+  Euribor/ESTR, calendar/festival effects, triple witching, GPIF, COFER, Tankan, ZEW/Sentix) already logged; "reserve manager" 1 hit
+  (backlog only), "Norway fund" 0 hits. Angles: (a) official reserve-manager rebalancing -> EUR/USD; (b) Norges Bank monthly FX-
+  transaction announcements / daily purchases -> EUR/USD. Two standard searches. (a) Opened ECB IRE June 2023 box: quarterly COFER,
+  partial rebalancing elasticity, no price test. (b) Opened BSIC Oct 2026 article: EUR/NOK only, fragile day-0 effect, no OOS gain, no
+  costs. Entries in research/academic_studies.md. Other hits (NBER w29190, CityU Ito paper/slides, Chinn CIM_rebalancing, EC ecp431,
+  Springer s11079-022-09681-7, BIS WP 828, Norges Bank press releases/staff memo 5/2026, MQL5 calendar, NHH thesis) not opened, not cited.
+- No item added (rule 3: (a) quarterly data, no EUR/USD price effect; (b) NOK-specific, no EUR/USD effect, ~12 events/yr below the
+  R090 power floor). pytest 464 passed (statsmodels re-installed). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice
+  already sent at R601; not resent (protocol: once).

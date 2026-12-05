@@ -3124,3 +3124,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ecb.europa.eu](https://www.ecb.europa.eu/press/key/date/2017/html/ecb.sp170711.en.html) (opened 2026-12-05 R652 via web-fetch; model-extracted summary).
 - **Design/finding:** policy speech. Exchange rate responds mainly to expected rate differentials (signalling), portfolio rebalancing smaller; capital flows follow exchange-rate moves; portfolio outflows at most ~0.2% of daily EUR/USD turnover; cites a Bundesbank study finding actual APP purchases had no statistically significant effect on the euro. Announcement effects only quantified; no daily/weekly purchase-flow test, no OOS, no costs.
 - **Relevance:** **None** for an item (purchase flows not significant; announcement dates already in the ECB-event family). **Status:** VERIFIED (page opened; speech, not a study).
+
+### ECB, "Valuation effects and rebalancing of official foreign exchange reserves" (Box, The international role of the euro, June 2023) (added 2026-12-05 R653)
+- **Link:** [ecb.europa.eu](https://www.ecb.europa.eu/pub/ire/focus/html/ecb.irebox202306_03~bc9d9d7ec8.en.html) (opened 2026-12-05 R653 via web-fetch; model-extracted summary).
+- **Design/finding:** quarterly IMF COFER 1999Q1-2022Q4; regresses changes in reserve currency shares on valuation effects; elasticity ~0.6-0.7, i.e. reserve managers offset ~30-40% of valuation-driven share changes; no significant difference across USD/EUR/GBP/JPY. No EUR/USD return prediction, no daily data, no OOS, no costs.
+- **Relevance:** **None** for an item (quarterly, no price test; COFER already logged). **Status:** VERIFIED.
+
+### BSIC, "Do Norges Bank's Announced FX Transactions Contain Incremental Information About NOK Exchange Rate Dynamics?" (Bocconi Students Investment Club, Oct 2026) (added 2026-12-05 R653)
+- **Link:** [bsic.it PDF](https://bsic.it/wp-content/uploads/2026/10/NB-FX-Article.pdf) (opened 2026-12-05 R653 via web-fetch; model-extracted summary).
+- **Design/finding:** student article, EUR/NOK only, daily 2015-2026, 143 monthly announcements. Announcement-day reaction ~0.41% per NOK1bn/day (p=0.004) but fragile (p=0.186 excluding 2020/2022); daily execution flows not significant; announced amount fails to beat a random walk OOS (negative OOS R2). No EUR/USD, no costs.
+- **Relevance:** **None** for an item (NOK event, monthly, no EUR/USD effect, below the R090 power floor). **Status:** VERIFIED (non-peer-reviewed).
