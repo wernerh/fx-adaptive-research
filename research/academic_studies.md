@@ -3084,3 +3084,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** commentary calling Korea a bellwether for global trade; 20-day September exports -8.7% y/y (partly Chuseok). No test, no lead-lag analysis, no EUR/USD, no OOS, no costs.
 - **Relevance:** **None** for an item. **Status:** VERIFIED (commentary, not evidence).
 
+### Zhang, Dufour & Galbraith, "Exchange rates and commodity prices: Measuring causality at multiple horizons" (J. Empirical Finance 2015; McGill working-paper PDF) (added 2026-12-05 R648)
+- **Link:** [McGill PDF](https://www.jeanmariedufour.research.mcgill.ca/Zhang_Dufour_Galbraith_2014_CommoditypriceXRateCausality_W.pdf) (opened 2026-12-05 R648 via web-fetch; model-extracted summary).
+- **Design/finding:** daily 1986-2015 (start dates vary), CAD/USD-WTI, AUD/USD-gold, NOK/USD-Brent, CLP/USD-copper; multi-horizon Granger-causality measures, horizons 1-10 days, plus a 5-minute CAD/USD-WTI sample 2005-2009. Causality runs mainly from commodity prices to commodity currencies, largest at horizon one. No EUR/USD, no FX-to-FX prediction, in-sample only (OOS listed as future work), no trading rule, no costs.
+- **Relevance:** **None** for an item (no EUR/USD; in-sample; commodity -> commodity-currency channel, not cross-currency -> EUR/USD). **Status:** VERIFIED.
+
+### Chen, Rogoff & Rossi, "Can Exchange Rates Forecast Commodity Prices?" (NBER WP 13901, 2008; RBA workshop version) (added 2026-12-05 R648)
+- **Link:** [RBA PDF](https://www.rba.gov.au/publications/workshops/research/2008/rossi.pdf) (opened 2026-12-05 R648 via web-fetch; model-extracted summary).
+- **Design/finding:** quarterly, AUD/CAD/NZD/ZAR/CLP vs USD, 1973-2008 (start varies); commodity-currency exchange rates forecast commodity prices OOS (one quarter ahead) vs random walk/AR(1); reverse direction weak. No EUR/USD, no daily horizon, no trading rule, no costs.
+- **Relevance:** **None** for an item (quarterly; no EUR/USD; target is commodity prices). **Status:** VERIFIED.
+
