@@ -8504,3 +8504,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   lag family (E051) and would only inflate the trial count; (b) no FX evidence; auction-shock line already tested (B40/B41, E039 NONE)
   and auction results data not on the runner). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice
   already sent at R601; not resent (protocol: once).
+
+### Refill note R641 (not an item; no item added)
+- 2026-12-05 R641 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~60 candidates (technical indicators, holidays, sentiment surveys, central-bank
+  events, rollover/spread, price clustering) already logged; "arrival rate", "BoE rate", "liquidity hole" 0 hits. Angles: (a) quote-
+  arrival intensity bursts -> subsequent EUR/USD direction; (b) Bank of England MPC decisions -> EUR/USD spillover. Two standard searches.
+  (a) Opened arXiv 1610.05383: EBS 2012, Hawkes intensity bursts vs absolute jumps, no direction test/OOS/costs. (b) Opened Braun-
+  Miranda-Agrippino-Saha BoE SWP 1,050: GBP/EUR, GBP/USD contemporaneous only, no EUR/USD/drift/OOS/costs. Entries in research/
+  academic_studies.md. Other hits (Fed IFDP 862, ECB WP 2300, arXiv 2408.06519; math/0412344, NBER w12682, MPRA 57673, Durham 1394665
+  already logged; FXStreet/Convera EUR/GBP headlines) not opened, not cited.
+- No item added (rule 3: (a) volatility/activity only, no directional evidence, and Dukascopy tick counts are quote updates; (b) no
+  EUR/USD evidence, ~48 MPC events on dev near the R090 power floor). pytest 464 passed (after re-installing missing statsmodels).
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+

@@ -3017,3 +3017,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [UvA PDF](https://pure.uva.nl/ws/files/29098957/Chapter_5.pdf) (opened 2026-12-05 R640 via web-fetch; model-extracted summary).
 - **Design/finding:** Belgian, French, German and Italian auctions 1999-2017 (2/5/10/30y); in-sample OLS/panel regressions: "higher secondary market yields and lower secondary market volatility are associated with more successful auctions"; strong persistence in bid-to-cover. No exchange rates, no OOS, no costs.
 - **Relevance:** **None** for an item (no FX evidence; auction-shock line already tested as B40/B41, E039 NONE; auction results data not on the runner). **Status:** VERIFIED (paper).
+
+### Rambaldi, Filimonov & Lillo, "Detection of intensity bursts using Hawkes processes: an application to high frequency financial data", arXiv 1610.05383 (added 2026-12-05 R641)
+- **Link:** [arXiv PDF](https://arxiv.org/pdf/1610.05383) (opened 2026-12-05 R641 via web-fetch; model-extracted summary).
+- **Design/finding:** EBS best bid/ask changes for EUR/USD, EUR/JPY, USD/JPY, 1 Jan - 18 Dec 2012, 1-hour windows (1,551 per pair); Hawkes-process detection of intensity bursts (720 on EUR/USD); ~25-30% of bursts coincide with 5-sigma one-minute jumps, only ~16-22% match a scheduled release within 60 s. Uses absolute normalised returns only; no test of return direction after a burst, in-sample, no OOS, no costs.
+- **Relevance:** **None** for an item (activity/volatility, not direction; 2012 EBS sample outside dev; Dukascopy tick counts are quote updates, see market_microstructure.md). **Status:** VERIFIED (paper).
+
+### Braun, Miranda-Agrippino & Saha, "Measuring monetary policy in the UK: the UK Monetary Policy Event-Study Database", BoE Staff WP 1,050 (2024) (added 2026-12-05 R641)
+- **Link:** [BoE PDF](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2023/measuring-monetary-policy-in-the-uk-the-uk-mpesd.pdf) (opened 2026-12-05 R641 via web-fetch; model-extracted summary).
+- **Design/finding:** 30-minute windows (-10/+20 min) around MPC decisions and 75-minute windows around press conferences; assets are gilts, short sterling, OIS, FTSE indices and GBP/EUR, GBP/USD. No EUR/USD, no post-announcement drift test, no OOS, no costs.
+- **Relevance:** **None** for an item (contemporaneous GBP responses; ~8 MPC decisions/yr, ~48 on dev, near the R090 power floor; spillover to EUR/USD untested). **Status:** VERIFIED (paper).
+
