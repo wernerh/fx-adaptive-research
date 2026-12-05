@@ -8476,3 +8476,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no evidence found; weekly signal on dev 2016-2020 near the R090 power floor and WEI data not on the
   runner; (b) monthly/quarterly or volatility-only evidence, needs surprise/revision data not on the runner). pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R639 (not an item; no item added)
+- 2026-12-05 R639 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "dissent", "JPY carry unwind", "tail auction", "overnight index
+  swap", "Fed blackout", "gold lead"; ~80 others (technical indicators, macro releases, auctions, funding rates, sentiment/text data,
+  session ranges, calendar effects) already logged. Angles: (a) FOMC dissent votes -> EUR/USD; (b) yen carry unwind / sharp USD/JPY drop
+  -> next-day EUR/USD. Two standard searches.
+  (a) Opened Madeira-Madeira-Santos Monteiro 2019 (York PDF): quarterly in-sample dissent determinants, no FX. (b) Opened CME/ITS
+  newsletter 14 Aug 2024: qualitative, single episode, no test. Entries in research/academic_studies.md. Other hits (Fed IFDP note
+  2017-09-22, arXiv 2308.10131, White Rose eprint 135325, BabyPips 2026-07-30, forex.com/OANDA/XTB/BNY pages) not opened, not cited.
+- No item added (rule 3: (a) no FX evidence; ~40 FOMC meetings on dev, below the R090 power floor; (b) commentary only; a USD/JPY ->
+  EUR/USD cross-pair lead is a variant of already-logged cross-pair lead-lag angles and needs USD/JPY data not on the runner).
+  pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

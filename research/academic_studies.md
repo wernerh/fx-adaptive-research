@@ -3002,3 +3002,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [MPRA 23718](https://mpra.ub.uni-muenchen.de/23718/1/MPRA_paper_23718.pdf) (opened 2026-12-05 R638 via web-fetch; model-extracted summary).
 - **Design/finding:** 5-minute EUR/USD 1999-2004; surprises in 20 US announcements raise volatility more when the release is "precise" (small previous first revision). Outcome is volatility, not direction; no OOS, no costs.
 - **Relevance:** **None** for an item (volatility, not direction; needs real-time revision and survey data not on the runner; release-time family already covered). **Status:** VERIFIED (paper).
+
+### Madeira, Madeira & Santos Monteiro, "The origins of monetary policy disagreement: the role of supply and demand shocks" (13 May 2019 draft) (added 2026-12-05 R639)
+- **Link:** [York PDF](https://www-users.york.ac.uk/~psm509/FOMCdissentshocks.pdf) (opened 2026-12-05 R639 via web-fetch; model-extracted summary).
+- **Design/finding:** quarterly in-sample regressions of FOMC dissent (votes 1957-2018) on supply vs non-supply shock volatility; dissent is 6.4% of all votes. No exchange rates, no returns, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX evidence; FOMC dissents are few per year, ~40 meetings on dev 2016-2020, below the R090 power floor; FOMC-day family already covered). **Status:** VERIFIED (paper).
+
+### ITS / CME Group "Fresh from the Trading Room", yen carry-unwind note (14 Aug 2024) (added 2026-12-05 R639)
+- **Link:** [CME newsletter 2024-08-13](https://www.cmegroup.com/newsletters/fresh-from-the-trading-room/2024-08-13.html) (opened 2026-12-05 R639 via web-fetch; model-extracted summary).
+- **Design/finding:** qualitative reflexivity argument and chart patterns for a long EUR/USD idea after the Aug 2024 yen carry unwind; no statistical test that USD/JPY moves predict EUR/USD, no backtest, no OOS, no costs.
+- **Relevance:** **None** for an item (commentary, single episode outside dev). **Status:** VERIFIED (page).
