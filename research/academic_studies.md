@@ -3068,3 +3068,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IMF](https://www.imf.org/en/news/articles/2015/09/28/04/54/tr092815) (opened 2026-12-05 R645 via web-fetch; model-extracted summary).
 - **Design/finding:** press-conference transcript; exchange-rate content is about depreciation and trade (10% REER depreciation -> ~1.5% of GDP net exports). No analysis of market reaction to WEO releases or IMF meetings, no test, no OOS, no costs.
 - **Relevance:** **None** for an item (no evidence; WEO releases/IMF meetings ~2-4 a year, far below the R090 power floor). **Status:** VERIFIED (primary transcript, not evidence).
+
+### Fatum & Yetman, "Accumulation of foreign currency reserves and risk-taking" (CityU GRU WP 2019-019) (added 2026-12-05 R646)
+- **Link:** [CityU GRU PDF](https://www.cb.cityu.edu.hk/ef/doc/GRU/WPS/GRU%232019-019%20Fatum.pdf) (opened 2026-12-05 R646 via web-fetch; model-extracted summary).
+- **Design/finding:** daily event study (sign tests) of official FX-reserve level announcements in 10 Asia-Pacific economies (China one of ten), 1999-Jan 2017; outcomes are currency-option implied volatility, USD sovereign CDS and equity indices. Reserve accumulation "exerts no systematic influence on risk-taking"; implied-volatility rejections about Type I rate. No EUR/USD, no spot direction, no OOS, no costs.
+- **Relevance:** **None** for an item (null result on volatility; no EUR/USD direction evidence; China's reserve release is monthly, ~72 events in dev, below the R090 power floor). **Status:** VERIFIED.
