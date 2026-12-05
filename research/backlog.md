@@ -8531,3 +8531,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no predictive evidence and the suggested link is contemporaneous/reverse-causal; ~310 weekly obs on dev with
   no published effect would only inflate the trial count; (b) no EUR/USD evidence; semiannual plans far below the R090 power floor).
   pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+
+### Refill note R643 (not an item; no item added)
+- 2026-12-05 R643 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~80 candidates (US/EZ macro releases, money-market facilities, holidays,
+  sovereign spreads, auctions, alternative data, entropy/fractal methods) already logged; "settlement holiday", "bond market closed",
+  "KfW", "EIB", "Samurai" 0 hits. Angles: (a) supranational/agency and reverse-Yankee bond issuance swapped across EUR/USD -> EUR/USD;
+  (b) US bond-market-only holidays / SIFMA early closes -> EUR/USD behaviour. Two standard searches.
+  (a) Opened Borio-McCauley-McGuire-Sushko BIS QR Sept 2016: issuance hedging widens the basis; in-sample JPY/USD basis regressions, no
+  spot EUR/USD test/OOS/costs. (b) Opened City Index "Veterans Day Moves tend to be tight": one chart, no test. Entries in research/
+  academic_studies.md. Other hits (ECB OP 228 and WP 3017 already logged; Sigaux paper, NBER f212208, IMF WP 2021/185, ESM WP 25, ECB IRE
+  box, Yahoo/FXStreet/investinglive/TradingView/Investing.com pages) not opened, not cited.
+- No item added (rule 3: (a) basis effect only, no spot-direction evidence, issuance data not available on the runner; (b) single
+  observation, few events per year, far below the R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9, total 271).
+  PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

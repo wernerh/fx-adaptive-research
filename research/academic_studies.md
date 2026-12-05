@@ -3038,3 +3038,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Zawya](https://www.zawya.com/en/news/insights/fed-custody-holdings-ring-de-dollarization-alarm-mcgeever-vw4so8ov) (opened 2026-12-05 R642 via web-fetch; model-extracted summary).
 - **Design/finding:** commentary. Treasuries held in custody at the NY Fed for foreign official accounts fell to $2.78 trillion (lowest since Aug 2012). A quoted strategist says rapid custody drops usually *coincide* with dollar surges (central banks selling Treasuries to fund FX intervention), i.e. contemporaneous and reverse-causal. No statistical test, no EUR/USD returns, no OOS, no costs.
 - **Relevance:** **None** for an item (no predictive evidence; weekly H.4.1 release already scanned as an event in R141). **Status:** VERIFIED (commentary, not evidence).
+
+### Borio, McCauley, McGuire & Sushko, "Covered interest parity lost: understanding the cross-currency basis", BIS Quarterly Review, September 2016 (added 2026-12-05 R643)
+- **Link:** [BIS PDF](https://www.bis.org/publ/qtrpdf/r_qt1609e.pdf) (opened 2026-12-05 R643 via web-fetch; model-extracted summary).
+- **Design/finding:** explains cross-currency basis by hedging demand and limits to arbitrage; Box B argues reverse-Yankee issuance (US firms issuing in EUR and swapping to USD) widens the EUR/USD basis. Verbatim: "The hedging of currency risk by US firms issuing in the euro increases demand for cross-currency swaps." Regressions are in-sample on the JPY/USD basis (Dec 2007 - Dec 2015). No spot EUR/USD test, no direction forecast, no OOS, no trading costs.
+- **Relevance:** **None** for an item (basis/forward pricing, not spot direction; issuance data not on the runner; reverse-Yankee angle already logged). **Status:** VERIFIED (paper).
+
+### City Index (StoneX), "Veterans Day Moves tend to be tight; What should traders look for?" (undated, author not stated) (added 2026-12-05 R643)
+- **Link:** [City Index](https://www.cityindex.co.uk/market-analysis/veterans-day-moves-tend-to-be-tight-what-should-traders-look-for/) (opened 2026-12-05 R643 via web-fetch; model-extracted summary).
+- **Design/finding:** commentary; one EUR/USD chart showing a 22-pip range 06:00-11:30 ET on one Veterans Day. Verbatim: "markets will tend to move in the direction of the larger trend when the traders return". No sample, no test, no OOS, no costs.
+- **Relevance:** **None** for an item (single observation; US bond-market holidays ~2/yr beyond full holidays, far below the R090 power floor; holiday effects already logged). **Status:** VERIFIED (commentary, not evidence).
