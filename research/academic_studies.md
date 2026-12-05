@@ -3119,3 +3119,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [eurex.com](https://www.eurex.com/ex-en/find/sc/news/stoxx-dividend-futures-2250498) (opened 2026-12-05 R651 via web-fetch; model-extracted summary).
 - **Design/finding:** product marketing; mentions in passing that euro depreciation vs USD supported European equities. No data, no test, no predictive link from dividend futures to EUR/USD.
 - **Relevance:** **None** for an item. **Status:** VERIFIED (page opened; not evidence).
+
+### Cœuré, "The international dimension of the ECB's asset purchase programme" (ECB speech, Foreign Exchange Contact Group, 11 Jul 2017) (added 2026-12-05 R652)
+- **Link:** [ecb.europa.eu](https://www.ecb.europa.eu/press/key/date/2017/html/ecb.sp170711.en.html) (opened 2026-12-05 R652 via web-fetch; model-extracted summary).
+- **Design/finding:** policy speech. Exchange rate responds mainly to expected rate differentials (signalling), portfolio rebalancing smaller; capital flows follow exchange-rate moves; portfolio outflows at most ~0.2% of daily EUR/USD turnover; cites a Bundesbank study finding actual APP purchases had no statistically significant effect on the euro. Announcement effects only quantified; no daily/weekly purchase-flow test, no OOS, no costs.
+- **Relevance:** **None** for an item (purchase flows not significant; announcement dates already in the ECB-event family). **Status:** VERIFIED (page opened; speech, not a study).

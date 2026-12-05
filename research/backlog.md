@@ -8657,3 +8657,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no evidence of any EUR/USD effect for either angle; dividend-futures data not in the pipeline; buyback
   blackouts are a quarterly calendar overlapping earnings season, ~4 windows/yr, below the R090 power floor). pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-05 R652 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~110 further candidates (US/euro macro releases, technical rules, ML models,
+  calendar/holidays, option expiry/NY cut, commodities, sovereign/credit spreads, ECB balance-sheet tools) already logged; "trade war",
+  "APP purchases", "ECB purchase", "Argentina", "gas price" 0 hits. Angles: (a) emerging-market currency/equity moves -> next-day
+  EUR/USD; (b) ECB APP weekly/bimonthly purchase volumes -> EUR/USD. Two standard searches. (a) Re-opened Phylaktis-Yamani Bayes EMG
+  WP-EMG-02-2025 (already logged R279/R294): monthly, stock/bond differentials beat the random walk OOS for emerging currencies only,
+  not developed (incl. EUR). (b) Opened Cœuré ECB speech 11 Jul 2017: actual APP purchases not significant for the euro (Bundesbank
+  study cited), flows follow FX moves; announcement effects only. Entry in research/academic_studies.md. Other hits (arXiv 2512.12727,
+  Kent KAR, MSCI, ULiège, OeNB, UAlberta, RBA RDP 2025-09, AUB, Bundesbank 2017 data PDF, ECB 2026 financial statements) not opened,
+  not cited.
+- No item added (rule 3: (a) no evidence for developed/EUR at any frequency, monthly horizon below the R090 power floor; (b) evidence
+  points to no purchase-flow effect, announcement dates already in the ECB-event family). pytest 464 passed. 0 trials used (dev 262,
+  val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
