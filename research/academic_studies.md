@@ -2972,3 +2972,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [BIS WP 366](https://www.bis.org/publ/work366.pdf) (opened 2026-12-05 R635 via web-fetch; model-extracted summary). Same study as the JFE version already logged.
 - **Design/finding:** cross-sectional winner-minus-loser currency spread up to 10% p.a., partly explained by transaction costs, with "very effective limits to arbitrage". Cross-sectional portfolio result; no EUR/USD single-pair or short-horizon test.
 - **Relevance:** **None** for a new item ("currency strength" ranking across EUR crosses is a cross-sectional momentum variant; time-series momentum on EUR/USD already rejected in E019). **Status:** VERIFIED (paper).
+
+### Sarno, Cenedese, Antolin-Diaz & Han, "US Interest Rate Surprises and Currency Returns" (working paper, SSRN 4565111, Sep 2023) (added 2026-12-05 R636)
+- **Link:** [Cambridge Judge CEAM summary page](https://www.jbs.cam.ac.uk/centres/ceam/research/the-cambridge-foreign-exchange-initiative/fx-initiative-research/us-interest-rate-surprises-and-currency-returns/) (opened 2026-12-05 R636 via web-fetch; model-extracted summary; SSRN full text not opened).
+- **Design/finding:** 30-minute rate- and equity-futures windows around FOMC announcements split into pure policy vs information shocks; 16 currencies sorted on shock exposures; long-short portfolios earn excess returns, mostly on FOMC days. Contemporaneous, cross-sectional; EUR/USD not reported separately; no next-day test, OOS or costs on the page.
+- **Relevance:** **None** for an item (contemporaneous announcement-window result; needs fed-funds futures data not on the runner; FOMC-day EUR/USD already tested in E013/E014, val NONE). **Status:** VERIFIED (summary page only; paper results UNVERIFIED).
+
+### Menkveld, Saru & Yu, "Price dislocations: insights from trade repository data", ESRB WP 152 (2025) (added 2026-12-05 R636)
+- **Link:** [ESRB WP 152](https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp152.en.pdf) (opened 2026-12-05 R636 via web-fetch; model-extracted summary).
+- **Design/finding:** EuroSTOXX 50 futures, 10-second midquotes, 2,637 GARCH-scaled dislocations (Jan 2020-Dec 2023), classified by reversion within 30 minutes (transitory vs permanent) using confidential EMIR data. No FX, no next-day horizon, no trading strategy or costs.
+- **Relevance:** **None** for an item (no FX evidence; reversion horizon is minutes, below what Dukascopy bid/ask costs allow; large-move reversal families already rejected in E021/E028). **Status:** VERIFIED (paper).
