@@ -3156,3 +3156,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** daily FX swap basis for 21 currencies, Jan-Jun 2020, plus TIC/BIS LBS; verbatim "strains in dollar funding markets were reduced by access to CB swaps and later to the FIMA repo facility". No EUR/USD spot-return test, no OOS test, no costs; authors note facility effects cannot be isolated.
 - **Relevance:** **None** for an item (basis, not spot direction; single 2020 episode, outside dev; standing facility usage near zero on dev). **Status:** VERIFIED.
 - Also found but **not opened**: BCBS WP 42, ECB Macroprudential Bulletin Dec 2023 window-dressing article, SUERF PB 924, Bundesbank page, AEA 2022 paper, FXStreet/TradingView commentary. Not cited.
+
+### Humann, Kanelis, Kranzmann & Siklos, "Why do FOMC minutes move markets three weeks after the policy decision?", SUERF Policy Brief No. 1553, Aug 2026 (added 2026-12-05 R657)
+- **Link:** [suerf.org PDF](https://www.suerf.org/wp-content/uploads/2026/08/SUERF-Policy-Brief-1553_Humann-Kanelis-Kranzmann-Siklos.pdf) (opened 2026-12-05 R657 via web-fetch; model-extracted summary). Summarises Humann et al. (2026), Finance Research Letters (not opened).
+- **Design/finding:** semantic novelty of FOMC minutes vs decision-day statement/remarks; 30-minute windows around minutes releases. Novelty explains the size of moves, its staff-vs-committee tilt the direction, but reported coefficients cover fed funds futures and Treasury yields only. EUR/USD mentioned as a single example (17 Aug 2022), no EUR/USD estimate. Contemporaneous only; no lagged/predictive result, no OOS test, no costs.
+- **Relevance:** **None** for an item (no signed, lagged EUR/USD evidence; needs minutes text and NLP pipeline not in the repo; 8 events/yr, below the R090 power floor; FOMC minutes already logged). **Status:** VERIFIED (policy brief).
+
+### Handlan, "FedSpeak Matters: Statement Similarity and Monetary Policy Expectations", working paper, 2 Sep 2022 (added 2026-12-05 R657)
+- **Link:** [author PDF](https://handlanamy.github.io/MyFiles/Handlan_fedspeak.pdf) (opened 2026-12-05 R657 via web-fetch; model-extracted summary).
+- **Design/finding:** 165 FOMC statements 1999-2019; lower similarity of sequential statements correlates with larger fed funds futures moves in a 30-minute window. No exchange rates, no predictive test, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX result; unsigned volatility link; 8 events/yr). **Status:** VERIFIED.
+- Also found but **not opened**: Karnaukh "Dollar Ahead of FOMC" and Borisenko-Pozdeev (both already logged), Fed IFDP note 2017, FRBNY SR 512, Rosa EPR 2013 (already logged), Chicago Fed WP 2025-23, KC Fed RWP 20-14, LBS SSRN 3613702, EUR/Warwick/UZH theses. Not cited.

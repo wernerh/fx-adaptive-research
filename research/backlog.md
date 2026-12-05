@@ -8713,3 +8713,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) one event per year, below the R090 power floor; (b) single
   2020 episode outside dev). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
   R601; not resent (protocol: once).
+- 2026-12-05 R657 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first over
+  research/, knowledge/, agent_logs/: Ramadan, DST, Riksbank, BTP, French election, Nikkei, gold, Baltic Dry, AAII, COT, Beige Book,
+  minutes, Jackson Hole, ISM, JOLTS, pre-FOMC, auctions, weekend gap, LLM, Polymarket all already logged; "Fed blackout" only in a
+  keyword list, "FOMC statement text" 0 hits. Angles: (a) FOMC blackout-period dollar drift -> EUR/USD; (b) FOMC statement/minutes
+  text similarity -> EUR/USD. Two standard searches. (a) Hits were Karnaukh, Borisenko-Pozdeev, Rosa (all already logged); nothing
+  new opened. (b) Opened Humann-Kanelis-Kranzmann-Siklos SUERF PB 1553 (rates only, contemporaneous, no EUR/USD estimate) and Handlan
+  FedSpeak WP (fed funds futures only). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; 8 FOMC events/yr below the R090 power floor; text data not in
+  repo). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
