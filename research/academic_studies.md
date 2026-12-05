@@ -3028,3 +3028,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** 30-minute windows (-10/+20 min) around MPC decisions and 75-minute windows around press conferences; assets are gilts, short sterling, OIS, FTSE indices and GBP/EUR, GBP/USD. No EUR/USD, no post-announcement drift test, no OOS, no costs.
 - **Relevance:** **None** for an item (contemporaneous GBP responses; ~8 MPC decisions/yr, ~48 on dev, near the R090 power floor; spillover to EUR/USD untested). **Status:** VERIFIED (paper).
 
+
+### Chen, "Foreign investments of Japanese life insurance companies", Economics Letters 240 (2024), doi:10.1016/j.econlet.2024.111774 (added 2026-12-05 R642)
+- **Link:** [IDEAS/RePEc page](https://ideas.repec.org/a/eee/ecolet/v240y2024ics0165176524002581.html) (opened 2026-12-05 R642 via web-fetch; abstract only, full text paywalled; model-extracted summary).
+- **Design/finding:** relates Japanese life insurers' investment returns/volatility to their foreign-investment share and currency-hedge ratio, distinguishing a yen-funded carry-trade regime. Hedge positively related to returns under carry, negatively otherwise. No EUR/USD, no exchange-rate direction or predictability test, no OOS, no costs (per abstract).
+- **Relevance:** **None** for an item (insurer portfolio outcomes, not FX direction; insurer plans are semiannual, far below the R090 power floor). **Status:** VERIFIED (abstract).
+
+### McGeever (Reuters column via Zawya), "Fed custody holdings ring de-dollarization alarm" (undated page, internal references imply Oct 2025) (added 2026-12-05 R642)
+- **Link:** [Zawya](https://www.zawya.com/en/news/insights/fed-custody-holdings-ring-de-dollarization-alarm-mcgeever-vw4so8ov) (opened 2026-12-05 R642 via web-fetch; model-extracted summary).
+- **Design/finding:** commentary. Treasuries held in custody at the NY Fed for foreign official accounts fell to $2.78 trillion (lowest since Aug 2012). A quoted strategist says rapid custody drops usually *coincide* with dollar surges (central banks selling Treasuries to fund FX intervention), i.e. contemporaneous and reverse-causal. No statistical test, no EUR/USD returns, no OOS, no costs.
+- **Relevance:** **None** for an item (no predictive evidence; weekly H.4.1 release already scanned as an event in R141). **Status:** VERIFIED (commentary, not evidence).
