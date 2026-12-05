@@ -3058,3 +3058,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [XTB](https://www.xtb.com/en/market-analysis/breaking-eur-jumps-after-german-cpi-beat) (opened 2026-12-05 R644 via web-fetch; model-extracted summary).
 - **Design/finding:** news flash; German flash CPI 7.8% y/y vs 7.3% expected; EUR/USD rose in the first minutes, +0.4% on the day. One event, contemporaneous, no test, no sample, no OOS, no costs.
 - **Relevance:** **None** for an item (single contemporaneous reaction; needs a consensus calendar, which is the B6 blocker; German state/flash CPI already logged). **Status:** VERIFIED (commentary, not evidence).
+
+### Bi, Phillot & Zubairy, "Treasury supply shocks" (FRB Kansas City RWP 26-04, April 2026) (added 2026-12-05 R645)
+- **Link:** [KC Fed PDF](https://www.kansascityfed.org/documents/15746/rwp26-04biphillotzubairy.pdf) (opened 2026-12-05 R645 via web-fetch; first ~100k characters read; model-extracted summary).
+- **Design/finding:** Treasury supply shocks identified from 30-minute Treasury-futures moves around auction announcements (Oct 1998-Feb 2025); daily local projections for yields, term premia and credit spreads, monthly for macro. Debt-volume shocks raise yields and term premia; maturity extension steepens the curve. No exchange rates in the part read, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX result; quarterly refunding / auction-announcement dates are few per year and refunding is already logged). **Status:** VERIFIED (partially read).
+
+### IMF, "Transcript of the Press Conference on the Release of the Analytical Chapters of the October 2015 World Economic Outlook" (28 Sep 2015) (added 2026-12-05 R645)
+- **Link:** [IMF](https://www.imf.org/en/news/articles/2015/09/28/04/54/tr092815) (opened 2026-12-05 R645 via web-fetch; model-extracted summary).
+- **Design/finding:** press-conference transcript; exchange-rate content is about depreciation and trade (10% REER depreciation -> ~1.5% of GDP net exports). No analysis of market reaction to WEO releases or IMF meetings, no test, no OOS, no costs.
+- **Relevance:** **None** for an item (no evidence; WEO releases/IMF meetings ~2-4 a year, far below the R090 power floor). **Status:** VERIFIED (primary transcript, not evidence).
