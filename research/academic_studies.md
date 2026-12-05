@@ -2982,3 +2982,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ESRB WP 152](https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp152.en.pdf) (opened 2026-12-05 R636 via web-fetch; model-extracted summary).
 - **Design/finding:** EuroSTOXX 50 futures, 10-second midquotes, 2,637 GARCH-scaled dislocations (Jan 2020-Dec 2023), classified by reversion within 30 minutes (transitory vs permanent) using confidential EMIR data. No FX, no next-day horizon, no trading strategy or costs.
 - **Relevance:** **None** for an item (no FX evidence; reversion horizon is minutes, below what Dukascopy bid/ask costs allow; large-move reversal families already rejected in E021/E028). **Status:** VERIFIED (paper).
+
+### Istrefi, Odendahl & Sestieri, "ECB Communication and Its Impact on Financial Markets", Banco de España WP 2431, Oct 2024 (added 2026-12-05 R637)
+- **Link:** [BdE WP 2431](https://repositorio.bde.es/bitstream/123456789/37792/1/dt2431e.pdf) (opened 2026-12-05 R637 via web-fetch; model-extracted summary of the first third of the text).
+- **Design/finding:** intraday (minute bid/ask) windows around ECB inter-meeting communication (speeches, interviews), Jan 1999-Feb 2024; outcomes are euro-area OIS forwards, sovereign yields, inflation swaps and Eurostoxx. Significant effects "not limited to communication from the ECB's President". No EUR/USD outcome, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX evidence; event dates/direction require a hand-coded speech-tone dataset not in the repo; Fed-speech line already closed in earlier refill notes). **Status:** VERIFIED (paper).
+
+### Ahmed & Chinn, "Do Foreign Yield Curves Predict U.S. Recessions and GDP Growth?" (2 Aug 2023 draft) (added 2026-12-05 R637)
+- **Link:** [Chinn page PDF](https://users.ssc.wisc.edu/~mchinn/foreign_yieldcurves.pdf) (opened 2026-12-05 R637 via web-fetch; model-extracted summary).
+- **Design/finding:** quarterly local projections 1-12 quarters ahead, 1979-2019; a smaller US term spread is associated with significant future USD appreciation against a GDP-weighted non-US G7 basket; foreign term spread n.s. No EUR/USD, no OOS for FX, no costs.
+- **Relevance:** **None** for an item (quarterly horizon far below the R090 power floor on dev 2016-2020; broad basket, not EUR/USD; needs yield data not on the runner). **Status:** VERIFIED (paper).

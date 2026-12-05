@@ -8446,3 +8446,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) contemporaneous only and needs futures data not on the runner; FOMC-day line closed by E014; (b) no FX
   evidence, minute-scale reversion below the cost model, large-move reversal already rejected E021/E028). pytest 464 passed. 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R637 (not an item; no item added)
+- 2026-12-05 R637 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "Schnabel", "Weidmann", "Kijun", "Powell speech", "Swiss franc
+  floor", "Bavaria", "NRW"; "2s10s" 1 hit, "ECB press conference" 1 hit; German state CPI, FOMC minutes, Fed speeches, inside bar
+  already logged. Angles: (a) ECB Executive Board inter-meeting speeches -> EUR/USD; (b) US 2s10s yield-curve slope change -> next-day
+  EUR/USD. Two standard searches.
+  (a) Opened Banco de España WP 2431 (Istrefi-Odendahl-Sestieri 2024): intraday ECB communication effects on OIS, yields, inflation
+  swaps, Eurostoxx; no FX, no OOS/costs. (b) Opened Ahmed-Chinn 2023 draft: quarterly US term spread -> USD vs G7 basket, no EUR/USD,
+  no OOS for FX, no costs. Entries in research/academic_studies.md. Other hits (ECB blog 2026-09-24 language versions, ICMAIF 2018
+  paper 3_69, BoE 2020 WP, ECB WP 2131, Convera/StoneX/Seeking Alpha/TradingView/globalinvesting pages) not opened, not cited.
+- No item added (rule 3: (a) no FX evidence and needs a hand-coded speech dataset; (b) quarterly broad-basket result, below the R090
+  power floor, needs yield data). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent
+  at R601; not resent (protocol: once).
