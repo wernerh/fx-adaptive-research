@@ -3109,3 +3109,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Unibo CRIS PDF](https://cris.unibo.it/retrieve/28c766fb-2e14-4151-bb67-8613241a5cfd/Economica%20-%202024%20-%20Manasse%20-%20Exchange%20rates%20and%20political%20uncertainty%20%20the%20Brexit%20case.pdf) (opened 2026-12-05 R650 via web-fetch; first 100k characters read; model-extracted summary).
 - **Design/finding:** daily 2015-2017; GBP vs EUR, USD and eight other currencies plus baskets; UIP model with a political risk premium from Betfair/PredictIt Leave odds; DOLS/FMOLS/DSUR, in-sample fit only. No EUR/USD pair, no OOS forecast, no trading rule, no costs.
 - **Relevance:** **None** for an item (GBP event; one referendum). **Status:** VERIFIED.
+
+### Alpha Architect, "Buyback blackout periods do not negatively impact market performance" (blog, 18 Jan 2019) (added 2026-12-05 R651)
+- **Link:** [alphaarchitect.com](https://alphaarchitect.com/buyback-blackout-periods-do-not-negatively-impact-market-performance/) (opened 2026-12-05 R651 via web-fetch; model-extracted summary).
+- **Design/finding:** S&P 500 Buyback Index vs equal-weight S&P 500, monthly 1994-2018, earnings-month vs adjacent months; full-sample tests only. US equities only, no FX, no OOS, no costs.
+- **Relevance:** **None** for an item. **Status:** VERIFIED.
+
+### Eurex news page, STOXX dividend futures/index derivatives promotion (undated, mostly Chinese) (added 2026-12-05 R651)
+- **Link:** [eurex.com](https://www.eurex.com/ex-en/find/sc/news/stoxx-dividend-futures-2250498) (opened 2026-12-05 R651 via web-fetch; model-extracted summary).
+- **Design/finding:** product marketing; mentions in passing that euro depreciation vs USD supported European equities. No data, no test, no predictive link from dividend futures to EUR/USD.
+- **Relevance:** **None** for an item. **Status:** VERIFIED (page opened; not evidence).

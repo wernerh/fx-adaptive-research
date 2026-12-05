@@ -8646,3 +8646,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no evidence of any EUR/USD price effect; payday/turn-of-month flows already logged; (b) a handful of
   euro-area referendums/elections on dev, far below the R090 power floor; Brexit is a GBP event). pytest 464 passed. 0 trials used
   (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-05 R651 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~50 further candidates (holidays, weather, rating actions, policy testimony,
+  credit/rates spreads, issuance, M&A) already logged; "dividend swap", "share repurchase", "gold-silver" 0 hits.
+  Angles: (a) Euro Stoxx 50 dividend futures -> EUR/USD; (b) US buyback blackout windows (earnings season) -> USD / EUR/USD. Two
+  standard searches. (a) Opened a Eurex STOXX dividend-futures news page: product marketing, no test, no FX link. (b) Opened Alpha
+  Architect blog (18 Jan 2019): US equity buyback index, monthly, full-sample, no FX/OOS/costs. Entries in research/academic_studies.md.
+  Other hits (Eurex product pages, TradingView quotes, AEA 2023 abstract, ECGI/Tinbergen repurchase-timing PDFs, SEC comment letters)
+  not opened, not cited.
+- No item added (rule 3: no evidence of any EUR/USD effect for either angle; dividend-futures data not in the pipeline; buyback
+  blackouts are a quarterly calendar overlapping earnings season, ~4 windows/yr, below the R090 power floor). pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
