@@ -8618,3 +8618,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   lagged-return sign rule would be a variant of the rejected lagged-return family (E051/B62)). pytest 464 passed.
   0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
 
+
+
+### Refill note R649 (not an item; no item added)
+- 2026-12-05 R649 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~60 further candidates (money markets, balance sheets, credit, equity indices,
+  holidays, futures expiries, commodities/energy, uncertainty indices) already logged; "dollar index futures", "CME euro futures",
+  "ECB minimum reserve" 0 hits. Angles: (a) Bloomberg Dollar Spot Index annual reweighting -> EUR/USD around year end; (b) Fed H.4.1
+  weekly balance-sheet release (Thu 16:30 ET) -> EUR/USD. Two standard searches. (a) Opened Harper (WisdomTree blog, Jan 2014): weight
+  description only, no price test. (b) Only H.4.1/FRED/ALFRED data pages returned; no study; nothing opened or cited. Entry in
+  research/academic_studies.md. Other hits (Bloomberg press pages, IMF WP 2026/186, ECB WP 3017, BNY month-end page, NBER w33003) not
+  opened, not cited.
+- No item added (rule 3: (a) no evidence; one event a year, far below the R090 power floor; year-end/month-end flows already logged;
+  (b) no evidence of any FX reaction; Fed balance-sheet angles already logged). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

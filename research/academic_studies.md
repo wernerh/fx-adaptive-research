@@ -3094,3 +3094,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** quarterly, AUD/CAD/NZD/ZAR/CLP vs USD, 1973-2008 (start varies); commodity-currency exchange rates forecast commodity prices OOS (one quarter ahead) vs random walk/AR(1); reverse direction weak. No EUR/USD, no daily horizon, no trading rule, no costs.
 - **Relevance:** **None** for an item (quarterly; no EUR/USD; target is commodity prices). **Status:** VERIFIED.
 
+
+### Harper (WisdomTree), "Annual Rebalance: Continuing Evolution of the Bloomberg Dollar Spot Index" (blog, 2014-01-13) (added 2026-12-05 R649)
+- **Link:** [WisdomTree blog](https://www.wisdomtree.com/us/blog/annual-rebalance-continuing-evolution-of-the-bloomberg-dollar-spot-index) (opened 2026-12-05 R649 via web-fetch; model-extracted summary).
+- **Design/finding:** describes the year-end reweighting of the Bloomberg Dollar Spot Index (EUR weight 34.3% -> 31.3% for 2014); qualitative remarks on BRL carry. No price/return test around the rebalance, no EUR/USD direction, no statistics, no OOS, no costs.
+- **Relevance:** **None** for an item (index description only; one event per year). **Status:** VERIFIED.
