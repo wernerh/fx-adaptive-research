@@ -3134,3 +3134,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [bsic.it PDF](https://bsic.it/wp-content/uploads/2026/10/NB-FX-Article.pdf) (opened 2026-12-05 R653 via web-fetch; model-extracted summary).
 - **Design/finding:** student article, EUR/NOK only, daily 2015-2026, 143 monthly announcements. Announcement-day reaction ~0.41% per NOK1bn/day (p=0.004) but fragile (p=0.186 excluding 2020/2022); daily execution flows not significant; announced amount fails to beat a random walk OOS (negative OOS R2). No EUR/USD, no costs.
 - **Relevance:** **None** for an item (NOK event, monthly, no EUR/USD effect, below the R090 power floor). **Status:** VERIFIED (non-peer-reviewed).
+
+### Iadisernia & Venturi, "Let's talk about it: an NLP approach to evaluate monetary policy communication", Banca d'Italia Occasional Papers (QEF) No. 1075, Nov 2026 (added 2026-12-05 R654)
+- **Link:** [bancaditalia.it PDF](https://www.bancaditalia.it/pubblicazioni/qef/2026-1075/QEF_1075_26.pdf) (opened 2026-12-05 R654 via web-fetch; model-extracted summary).
+- **Design/finding:** RoBERTa tone score (hawkish/dovish) for 270 ECB post-decision press conferences, 2000-Sep 2026; validated against ECB projections, policy and shadow rates; Romer-Romer style inflation response. No exchange-rate or EUR/USD result, no trading strategy, no costs; "out-of-sample" refers only to classifier test sets.
+- **Relevance:** **None** for an item (no FX evidence; ECB-meeting events ~48 on dev, below the R090 power floor; ECB-day family already tested). **Status:** VERIFIED.
+- Also found but **not opened** (bot-protection "Access Denied" on both City St George's copies): Schmeling & Wagner, "Does Central Bank Tone Move Asset Prices?" (JFQA revision). Content **UNVERIFIED**, not cited for any item.

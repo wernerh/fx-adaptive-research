@@ -8681,3 +8681,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) quarterly data, no EUR/USD price effect; (b) NOK-specific, no EUR/USD effect, ~12 events/yr below the
   R090 power floor). pytest 464 passed (statsmodels re-installed). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice
   already sent at R601; not resent (protocol: once).
+- 2026-12-05 R654 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: ~70 further candidates (US/EZ macro releases incl. ADP, ISM, JOLTS, PCE, GDP
+  advance/flash, Philly/Empire, NAHB; event keywords incl. debt ceiling, ratings, OPEC, tariffs; method keywords incl. Hurst, entropy,
+  Kalman, wavelet, LSTM, variance ratio) already logged; "central bank tone" 0 hits, "QEF 1075" 0 hits. Angles: (a) new 2026 papers on
+  intraday EUR/USD predictability OOS with costs; (b) ECB press-conference tone -> EUR/USD. Two standard searches. (a) Hits (EXFormer
+  arXiv 2512.12727, "Revisiting exchange rate predictability" cfl 2026-01ua, Phylaktis papers) already logged; nothing new opened.
+  (b) Opened Iadisernia-Venturi Banca d'Italia QEF 1075 (Nov 2026): ECB tone index, no FX result. Schmeling-Wagner tone paper blocked by
+  bot protection (UNVERIFIED, not cited). Entry in research/academic_studies.md. Other hits (VU, Univie, CBS, UZH theses, Cambridge
+  supplement, Fed FEDS 2025-089, Warwick WRAP, hrcak) not opened, not cited.
+- No item added (rule 3: (a) nothing new; (b) no verified FX evidence, ECB meeting events below the R090 power floor and ECB-day family
+  already tested). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not
+  resent (protocol: once).
