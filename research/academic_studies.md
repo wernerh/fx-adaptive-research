@@ -2962,3 +2962,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [arXiv PDF](https://arxiv.org/pdf/2512.15720) (opened 2026-12-05 R634 via web-fetch; model-extracted summary).
 - **Design/finding:** SPY tick trades Oct-Nov 2025 (36 days); low order-flow entropy predicts larger 5-minute absolute returns (x2.89, t=12.41) but directional accuracy 45.0% (p=0.12, not different from chance). SPY only, no FX.
 - **Relevance:** **None** for an item (size not direction; no EUR/USD; 36-day sample; realized-volatility/size angles already logged). **Status:** VERIFIED (preprint, not peer reviewed).
+
+### Ullrich, "Exchange Rate Forecasting with Support Vector Machines" (Springer LNEMS, Forecasting and Hedging in the Foreign Exchange Markets, ch. 16, 2009) (added 2026-12-05 R635)
+- **Link:** [RePEc/IDEAS page](https://ideas.repec.org/h/spr/lnechp/978-3-642-00495-7_16.html) (opened 2026-12-05 R635 via web-fetch; model-extracted summary of the abstract page; chapter full text not opened).
+- **Design/finding:** SVM classification of daily EUR/GBP, EUR/JPY and EUR/USD return directions, framed via linear separability. The abstract reports no accuracy, trading result, sample period, OOS design or costs.
+- **Relevance:** **None** for an item (no reported result to pre-register against; an SVM on lagged daily returns would be a classifier variant of the E051 random-forest lag family, which rejected_hypotheses.md says is not re-tested with other classifiers). **Status:** VERIFIED (abstract page only; results UNVERIFIED).
+
+### Menkhoff, Sarno, Schmeling & Schrimpf, "Currency Momentum Strategies", BIS WP 366, 2011 (re-opened 2026-12-05 R635)
+- **Link:** [BIS WP 366](https://www.bis.org/publ/work366.pdf) (opened 2026-12-05 R635 via web-fetch; model-extracted summary). Same study as the JFE version already logged.
+- **Design/finding:** cross-sectional winner-minus-loser currency spread up to 10% p.a., partly explained by transaction costs, with "very effective limits to arbitrage". Cross-sectional portfolio result; no EUR/USD single-pair or short-horizon test.
+- **Relevance:** **None** for a new item ("currency strength" ranking across EUR crosses is a cross-sectional momentum variant; time-series momentum on EUR/USD already rejected in E019). **Status:** VERIFIED (paper).

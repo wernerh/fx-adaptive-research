@@ -8413,3 +8413,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no EUR/USD predictive evidence and Dukascopy has no trade records to sign; (b) no reaction study;
   country PMIs share the euro-area PMI release window already logged). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R635 (not an item; no item added)
+- 2026-12-05 R635 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "support vector", "gradient boosting", "currency strength",
+  "realized correlation", "correlation break", "Labor Day", "Memorial Day"; ~70 others (Hawkes, wavelet, Kalman, XGBoost, LSTM, k-nearest,
+  Bollinger, Keltner, Donchian, H.4.1, TGA, ESTR, term premium, variance risk premium, FX-equity correlation, US holidays, ...) already
+  logged. Angles: (a) support vector machine daily EUR/USD direction; (b) cross-sectional "currency strength" across EUR crosses ->
+  EUR/USD. Two standard searches.
+  (a) Opened IDEAS page of Ullrich (Springer LNEMS 2009): daily EUR/USD SVM direction, abstract reports no results, OOS or costs.
+  (b) Opened BIS WP 366 (Menkhoff et al., currency momentum; already logged in JFE form): cross-sectional, partly cost-explained,
+  limits to arbitrage. Entries in research/academic_studies.md. Other hits (arXiv 2409.04471 and Brunel 2438/12673 already logged;
+  Kyoto s42001, Lisbon thesis, Newcastle repository, FXStreet strength matrix, TradingView/OANDA blogs, WEF, Quantpedia) not opened,
+  not cited.
+- No item added (rule 3: (a) no verified result, and a classifier swap on the E051 lag inputs is a variant of a rejected family;
+  (b) no EUR/USD single-pair evidence, cross-sectional momentum is outside the single-instrument scope and E019 TSMOM was NONE).
+  pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
