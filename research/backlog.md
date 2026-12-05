@@ -8460,3 +8460,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) no FX evidence and needs a hand-coded speech dataset; (b) quarterly broad-basket result, below the R090
   power floor, needs yield data). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent
   at R601; not resent (protocol: once).
+
+### Refill note R638 (not an item; no item added)
+- 2026-12-05 R638 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "Weekly Economic Index", "NY Fed Staff Nowcast",
+  "Lewis-Mertens-Stock", "news count", "OECD outlook", "implied yield", "Euro Stoxx banks"; ~90 others (index rebalancing, TGA/ON RRP,
+  surprise indices, nowcasts, GDPNow, SPF, technical indicators, calendar/lunar/DST, commodity and crypto leads) already logged.
+  Angles: (a) NY Fed Weekly Economic Index changes -> next-week EUR/USD; (b) real-time macro-news / nowcast revisions -> EUR/USD.
+  Two standard searches.
+  (a) Hits were NY Fed staff reports, NBER papers and Fed notes on dollar/policy expectations, none on the WEI; none opened (no WEI-FX
+  evidence). (b) Opened Stavrakeva-Tang REStat (LBS PDF; journal version of the already-logged CEPR DP18119): monthly/quarterly, in-
+  sample, lagged news; opened Laakkonen-Lanne MPRA 23718: EUR/USD 5-min volatility, not direction. Entries in research/
+  academic_studies.md. Other hits (NBER w25714/w16427, ualberta wp2025-06 and Norges Bank staff memo 5/2026 already logged, ECB WP
+  1882, Cardiff a2006_4, AEA 2021 paper, vLex) not opened, not cited.
+- No item added (rule 3: (a) no evidence found; weekly signal on dev 2016-2020 near the R090 power floor and WEI data not on the
+  runner; (b) monthly/quarterly or volatility-only evidence, needs surprise/revision data not on the runner). pytest 464 passed.
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

@@ -2992,3 +2992,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Chinn page PDF](https://users.ssc.wisc.edu/~mchinn/foreign_yieldcurves.pdf) (opened 2026-12-05 R637 via web-fetch; model-extracted summary).
 - **Design/finding:** quarterly local projections 1-12 quarters ahead, 1979-2019; a smaller US term spread is associated with significant future USD appreciation against a GDP-weighted non-US G7 basket; foreign term spread n.s. No EUR/USD, no OOS for FX, no costs.
 - **Relevance:** **None** for an item (quarterly horizon far below the R090 power floor on dev 2016-2020; broad basket, not EUR/USD; needs yield data not on the runner). **Status:** VERIFIED (paper).
+
+### Stavrakeva & Tang, "A Fundamental Connection: Exchange Rates and Macroeconomic Expectations", REStat (in press; draft 22 Mar 2024) (re-opened 2026-12-05 R638)
+- **Link:** [LBS Research Online PDF](https://lbsresearch.london.edu/id/eprint/3970/1/A_Fundamental_Connection_Exchange_Rates_and_Macroeconomic_Expectations.pdf) (opened 2026-12-05 R638 via web-fetch; model-extracted summary of the first ~100k characters). Journal version of CEPR DP18119, already logged.
+- **Design/finding:** daily macro surprises aggregated to 30- and 91-day horizons, 9 USD crosses 2001-2020; news explains ~50% of monthly and ~65% of quarterly variation (73% quarterly for EUR/USD); most of it from lagged news. Predictive regressions are explicitly in-sample; no OOS, no costs.
+- **Relevance:** **None** for a new item (monthly/quarterly horizon below the R090 power floor on dev; needs a macro-surprise dataset not on the runner; already declined for the DP version). **Status:** VERIFIED (paper).
+
+### Laakkonen & Lanne, "The Relevance of Accuracy for the Impact of Macroeconomic News on Volatility", HECER DP 262 / MPRA 23718, 2009 (added 2026-12-05 R638)
+- **Link:** [MPRA 23718](https://mpra.ub.uni-muenchen.de/23718/1/MPRA_paper_23718.pdf) (opened 2026-12-05 R638 via web-fetch; model-extracted summary).
+- **Design/finding:** 5-minute EUR/USD 1999-2004; surprises in 20 US announcements raise volatility more when the release is "precise" (small previous first revision). Outcome is volatility, not direction; no OOS, no costs.
+- **Relevance:** **None** for an item (volatility, not direction; needs real-time revision and survey data not on the runner; release-time family already covered). **Status:** VERIFIED (paper).
