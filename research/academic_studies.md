@@ -3073,3 +3073,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [CityU GRU PDF](https://www.cb.cityu.edu.hk/ef/doc/GRU/WPS/GRU%232019-019%20Fatum.pdf) (opened 2026-12-05 R646 via web-fetch; model-extracted summary).
 - **Design/finding:** daily event study (sign tests) of official FX-reserve level announcements in 10 Asia-Pacific economies (China one of ten), 1999-Jan 2017; outcomes are currency-option implied volatility, USD sovereign CDS and equity indices. Reserve accumulation "exerts no systematic influence on risk-taking"; implied-volatility rejections about Type I rate. No EUR/USD, no spot direction, no OOS, no costs.
 - **Relevance:** **None** for an item (null result on volatility; no EUR/USD direction evidence; China's reserve release is monthly, ~72 events in dev, below the R090 power floor). **Status:** VERIFIED.
+
+### Behera, Kim & Kim, "Asymmetric Roles of Macroeconomic Variables in the Real Exchange Rate: Insights from U.S.-Korea Data" (Auburn WP 2026-01, Dec 2025) (added 2026-12-05 R647)
+- **Link:** [Auburn PDF](https://cla.auburn.edu/econwp/Archives/2026/2026-01.pdf) (opened 2026-12-05 R647 via web-fetch; model-extracted summary).
+- **Design/finding:** monthly dollar/won real exchange rate, Oct 2000-Aug 2023 (main results pre-COVID); factors from 126 FRED-MD and 192 Bank of Korea series (PC, PLS, LASSO) in factor-augmented AR models, recursive OOS (50% split) vs random walk/AR, DMW tests. Only US-derived factors beat both benchmarks; Korean factors generally underperform AR. Export data not tested as a standalone predictor; no EUR/USD; no costs.
+- **Relevance:** **None** for an item (no EUR/USD; evidence is negative for Korean data even on USD/KRW). **Status:** VERIFIED.
+
+### Saxo (C. Dembik), "Chart of the week: S. Korea trade data are on a free fall" (~26 Sep 2022) (added 2026-12-05 R647)
+- **Link:** [Saxo](https://www.home.saxo/en-gb/content/articles/macro/chart-of-the-week--s-korea-trade-data-are-on-a-free-fall-26092022) (opened 2026-12-05 R647 via web-fetch; model-extracted summary; date inferred from URL).
+- **Design/finding:** commentary calling Korea a bellwether for global trade; 20-day September exports -8.7% y/y (partly Chuseok). No test, no lead-lag analysis, no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for an item. **Status:** VERIFIED (commentary, not evidence).
+
