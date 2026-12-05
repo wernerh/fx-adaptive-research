@@ -3099,3 +3099,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [WisdomTree blog](https://www.wisdomtree.com/us/blog/annual-rebalance-continuing-evolution-of-the-bloomberg-dollar-spot-index) (opened 2026-12-05 R649 via web-fetch; model-extracted summary).
 - **Design/finding:** describes the year-end reweighting of the Bloomberg Dollar Spot Index (EUR weight 34.3% -> 31.3% for 2014); qualitative remarks on BRL carry. No price/return test around the rebalance, no EUR/USD direction, no statistics, no OOS, no costs.
 - **Relevance:** **None** for an item (index description only; one event per year). **Status:** VERIFIED.
+
+### Borraz, Gonzalez Pampillon & Pozo, "Exchange-rate pass-through and the currency of denomination of workers' remittances" (Review of World Economics, 2025) (added 2026-12-05 R650)
+- **Link:** [DIW page](https://www.diw.de/de/diw_01.c.1007312.de/s_15995.html) (opened 2026-12-05 R650 via web-fetch; model-extracted summary).
+- **Design/finding:** German SOEP survey of migrants, eight remittance corridors; how exchange-rate changes pass through to remittances by denomination currency. No EUR/USD, no FX price/return test, no OOS, no costs.
+- **Relevance:** **None** for an item (remittance volumes, not FX direction). **Status:** VERIFIED.
+
+### Manasse, Moramarco & Trigilia, "Exchange rates and political uncertainty: the Brexit case" (Economica 91, 2024, pp. 621-652) (added 2026-12-05 R650)
+- **Link:** [Unibo CRIS PDF](https://cris.unibo.it/retrieve/28c766fb-2e14-4151-bb67-8613241a5cfd/Economica%20-%202024%20-%20Manasse%20-%20Exchange%20rates%20and%20political%20uncertainty%20%20the%20Brexit%20case.pdf) (opened 2026-12-05 R650 via web-fetch; first 100k characters read; model-extracted summary).
+- **Design/finding:** daily 2015-2017; GBP vs EUR, USD and eight other currencies plus baskets; UIP model with a political risk premium from Betfair/PredictIt Leave odds; DOLS/FMOLS/DSUR, in-sample fit only. No EUR/USD pair, no OOS forecast, no trading rule, no costs.
+- **Relevance:** **None** for an item (GBP event; one referendum). **Status:** VERIFIED.
