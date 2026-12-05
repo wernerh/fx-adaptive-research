@@ -3048,3 +3048,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [City Index](https://www.cityindex.co.uk/market-analysis/veterans-day-moves-tend-to-be-tight-what-should-traders-look-for/) (opened 2026-12-05 R643 via web-fetch; model-extracted summary).
 - **Design/finding:** commentary; one EUR/USD chart showing a 22-pip range 06:00-11:30 ET on one Veterans Day. Verbatim: "markets will tend to move in the direction of the larger trend when the traders return". No sample, no test, no OOS, no costs.
 - **Relevance:** **None** for an item (single observation; US bond-market holidays ~2/yr beyond full holidays, far below the R090 power floor; holiday effects already logged). **Status:** VERIFIED (commentary, not evidence).
+
+### ECB, "Survey of Monetary Analysts (SMA), October 2026: aggregate results" (added 2026-12-05 R644)
+- **Link:** [ECB PDF](https://www.ecb.europa.eu/stats/ecb_surveys/sma/shared/pdf/ecb.smar261030_october.en.pdf) (opened 2026-12-05 R644 via web-fetch; model-extracted summary).
+- **Design/finding:** aggregate survey results (69 respondents, survey run 12-14 Oct 2026) on expected ECB policy rates, market rates, balance sheet and macro variables. No exchange-rate expectations, no analysis of market reaction to publication, no test, no OOS, no costs.
+- **Relevance:** **None** for an item (no evidence that SMA publication moves EUR/USD; ~8 releases a year, and the survey only started in 2021, so it does not cover dev). **Status:** VERIFIED (primary data release, not evidence).
+
+### XTB, "BREAKING: EUR jumps after German CPI beat" (March 2023 German flash CPI) (added 2026-12-05 R644)
+- **Link:** [XTB](https://www.xtb.com/en/market-analysis/breaking-eur-jumps-after-german-cpi-beat) (opened 2026-12-05 R644 via web-fetch; model-extracted summary).
+- **Design/finding:** news flash; German flash CPI 7.8% y/y vs 7.3% expected; EUR/USD rose in the first minutes, +0.4% on the day. One event, contemporaneous, no test, no sample, no OOS, no costs.
+- **Relevance:** **None** for an item (single contemporaneous reaction; needs a consensus calendar, which is the B6 blocker; German state/flash CPI already logged). **Status:** VERIFIED (commentary, not evidence).
