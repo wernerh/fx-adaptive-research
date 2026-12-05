@@ -8703,3 +8703,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   MQ WP 16-07, Fed FEDS 2025-046, UCP, EUR theses, JYU thesis, IntechOpen, Irish Times) not opened, not cited.
 - No item added (rule 3: (a) nothing new, licensed data; (b) rare unscheduled events below the R090 power floor, no tradable rule).
   pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-05 R656 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first over
+  research/, knowledge/, agent_logs/: CLS, SNB sight deposits, option expiry, holidays, TARGET2, TLTRO, VIX term, ZEW/Ifo/Sentix,
+  jobless claims, IMM/futures roll, SLOOS, refunding, quarter-end, window dressing all already logged; "G-SIB" only as keyword lists.
+  Angles: (a) G-SIB year-end window dressing -> December EUR/USD; (b) Fed standing repo / FIMA repo usage -> EUR/USD. Two standard
+  searches. (a) Opened Garcia-Lewrick-Sečnik BIS WP 960 abstract: EU G-SIB scores contract at year-end, no FX/OOS/costs. (b) Opened
+  Choi-Goldberg-Lerman-Ravazzolo FRBNY SR 983: FX swap basis 2020 only, no spot EUR/USD/OOS/costs (CEPR DP17233 already logged).
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) one event per year, below the R090 power floor; (b) single
+  2020 episode outside dev). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
+  R601; not resent (protocol: once).

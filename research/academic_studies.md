@@ -3145,3 +3145,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS/RePEc record](https://ideas.repec.org/a/gam/jjrfmx/v14y2021i8p349-d604978.html) (abstract page opened 2026-12-05 R655 via web-fetch; model-extracted summary; full text not opened).
 - **Design/finding:** event study of euro vs other major currencies around 21st-century Eurozone terror attacks, plus regressions. Euro decline "seldom over 0.5%"; some flow to safe havens (CHF); number/type of attacks matter, casualties do not. No EUR/USD-specific estimate, no test statistics in the abstract, no OOS test, no costs.
 - **Relevance:** **None** for an item (rare, unscheduled events, below the R090 power floor; small, short-lived effect; no tradable rule). **Status:** VERIFIED (abstract only).
+
+### Garcia, Lewrick & Sečnik, "Is window dressing by banks systemically important?", BIS Working Papers No. 960, Aug 2021 (added 2026-12-05 R656)
+- **Link:** [bis.org abstract page](https://www.bis.org/publ/work960.htm) (opened 2026-12-05 R656 via web-fetch; model-extracted summary; full PDF not opened).
+- **Design/finding:** quarterly approximated G-SIB scores of EU banks from supervisory data; verbatim "Our analysis uncovers a large and systematic contraction in the score of EU G-SIBs at year-end." No exchange-rate or EUR/USD result, no OOS test, no trading rule, no costs.
+- **Relevance:** **None** for an item (balance-sheet evidence only; year-end is one event per year, 6 on dev, far below the R090 power floor; turn-of-year/quarter-end already logged). **Status:** VERIFIED (abstract page).
+
+### Choi, Goldberg, Lerman & Ravazzolo, "The Fed's Central Bank Swap Lines and FIMA Repo Facility", FRBNY Staff Report No. 983, Sep 2021 (added 2026-12-05 R656)
+- **Link:** [newyorkfed.org PDF](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr983.pdf) (opened 2026-12-05 R656 via web-fetch; model-extracted summary).
+- **Design/finding:** daily FX swap basis for 21 currencies, Jan-Jun 2020, plus TIC/BIS LBS; verbatim "strains in dollar funding markets were reduced by access to CB swaps and later to the FIMA repo facility". No EUR/USD spot-return test, no OOS test, no costs; authors note facility effects cannot be isolated.
+- **Relevance:** **None** for an item (basis, not spot direction; single 2020 episode, outside dev; standing facility usage near zero on dev). **Status:** VERIFIED.
+- Also found but **not opened**: BCBS WP 42, ECB Macroprudential Bulletin Dec 2023 window-dressing article, SUERF PB 924, Bundesbank page, AEA 2022 paper, FXStreet/TradingView commentary. Not cited.
