@@ -8693,3 +8693,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) nothing new; (b) no verified FX evidence, ECB meeting events below the R090 power floor and ECB-day family
   already tested). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not
   resent (protocol: once).
+- 2026-12-05 R655 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  sensitive) over research/, knowledge/, agent_logs/: ~50 further candidates (weather, geomagnetic, lunar, sports, holidays, Google
+  Trends, GDELT, TGA, SOFR, CDS, iTraxx, TTF, copper, Brent) already logged; "terror" 0 hits, "high yield" 1 hit. Angles: (a) US
+  high-yield credit-spread changes -> next-day EUR/USD; (b) terror attacks -> EUR/USD. Two standard searches. (a) Hits led back to
+  Della Corte-Jeanneret-Patelli AEA 2020 draft (re-opened: sovereign quanto CDS, licensed data, weekly+ horizon; already logged R201)
+  and HY spread already logged (R-entry near backlog line 3395); nothing new. (b) Opened Markoulis JRFM 14(8) 2021 IDEAS page: euro
+  decline seldom >0.5%, no EUR/USD estimate/OOS/costs. Entry in research/academic_studies.md. Other hits (Imperial JFE PDF, ULiège,
+  MQ WP 16-07, Fed FEDS 2025-046, UCP, EUR theses, JYU thesis, IntechOpen, Irish Times) not opened, not cited.
+- No item added (rule 3: (a) nothing new, licensed data; (b) rare unscheduled events below the R090 power floor, no tradable rule).
+  pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

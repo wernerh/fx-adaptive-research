@@ -3140,3 +3140,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** RoBERTa tone score (hawkish/dovish) for 270 ECB post-decision press conferences, 2000-Sep 2026; validated against ECB projections, policy and shadow rates; Romer-Romer style inflation response. No exchange-rate or EUR/USD result, no trading strategy, no costs; "out-of-sample" refers only to classifier test sets.
 - **Relevance:** **None** for an item (no FX evidence; ECB-meeting events ~48 on dev, below the R090 power floor; ECB-day family already tested). **Status:** VERIFIED.
 - Also found but **not opened** (bot-protection "Access Denied" on both City St George's copies): Schmeling & Wagner, "Does Central Bank Tone Move Asset Prices?" (JFQA revision). Content **UNVERIFIED**, not cited for any item.
+
+### Markoulis, "Do Terror Attacks Affect the Euro? Evidence from the 21st Century", JRFM 14(8), 349, 2021 (added 2026-12-05 R655)
+- **Link:** [IDEAS/RePEc record](https://ideas.repec.org/a/gam/jjrfmx/v14y2021i8p349-d604978.html) (abstract page opened 2026-12-05 R655 via web-fetch; model-extracted summary; full text not opened).
+- **Design/finding:** event study of euro vs other major currencies around 21st-century Eurozone terror attacks, plus regressions. Euro decline "seldom over 0.5%"; some flow to safe havens (CHF); number/type of attacks matter, casualties do not. No EUR/USD-specific estimate, no test statistics in the abstract, no OOS test, no costs.
+- **Relevance:** **None** for an item (rare, unscheduled events, below the R090 power floor; small, short-lived effect; no tradable rule). **Status:** VERIFIED (abstract only).
