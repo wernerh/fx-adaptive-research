@@ -8399,3 +8399,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) regime changes every 4-8 years, two cycles in dev, below the R090 power floor; (b) no FX evidence).
   pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
   (protocol: once).
+
+### Refill note R634 (not an item; no item added)
+- 2026-12-05 R634 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: zero-hit terms "tick rule", "Spanish PMI", "CNH fixing"; ~40 others (Caixin,
+  lunar, daylight saving, KRW, PBoC fixing, Philly Fed, Empire State, Ifo, ZEW, jobless claims, Michigan, Chicago PMI, Beige Book,
+  BTP, OAT, Brexit, Gotobi, Amihud, semivariance, weekend gap, ...) already logged. Angles: (a) tick-rule signed order flow ->
+  next-interval EUR/USD; (b) Spanish/Italian services PMI surprise -> EUR/USD. Two standard searches.
+  (a) Opened Ben Omrane-Welch EFMA 2014 (tick test ~66% accurate on USD/EUR ECN trades; classification only, no predictive test) and
+  Singha arXiv 2512.15720 (SPY only; entropy predicts move size, not direction, 45.0% accuracy). Entries in
+  research/academic_studies.md. epchan blog, KleinTank thesis, arXiv 1609.04640, NBER f121921, Durham 1394665 already logged.
+  (b) Only broker headline pages (XTB, Yahoo, investingLive) returned; not opened, not cited.
+- No item added (rule 3: (a) no EUR/USD predictive evidence and Dukascopy has no trade records to sign; (b) no reaction study;
+  country PMIs share the euro-area PMI release window already logged). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

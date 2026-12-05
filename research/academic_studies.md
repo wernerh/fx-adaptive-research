@@ -2952,3 +2952,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [AEA paper page](https://aeaweb.org/conference/2021/preliminary/paper/H9T4hef7) (opened 2026-12-04 R633 via web-fetch; model-extracted summary, first 100k of ~170k chars).
 - **Design/finding:** US equity closing auction share rose from 3.1% (2010) to 7.5% (2018) of volume; closing-price deviations from quote midpoints largely revert overnight; TAQ/CRSP US stocks only. No FX or EUR/USD test, no true OOS, no net-of-cost returns.
 - **Relevance:** **None** for an item (no evidence that equity market-on-close flows move EUR/USD; the 16:00 London fix and NY-hour drifts are already tested in E007/E009). **Status:** VERIFIED (paper page).
+
+### Ben Omrane & Welch, "Tick Test Accuracy in Foreign Exchange ECN Markets" (EFMA 2014 Rome) (added 2026-12-05 R634)
+- **Link:** [EFMA 2014 full paper](https://www.efmaefm.org/0efmameetings/efma%20annual%20meetings/2014-Rome/papers/EFMA2014_0302_fullpaper.pdf) (opened 2026-12-05 R634 via web-fetch; model-extracted summary).
+- **Design/finding:** Hotspot FX ECN USD/EUR trades 2005-2006 (679,162 trades) with platform-recorded initiator signs; the tick test classifies trades correctly ~66% on average (zero-tick trades ~61%). Classification accuracy only: no lagged-return predictability test, no OOS, no net-of-cost returns.
+- **Relevance:** **None** for an item (no predictive evidence; our Dukascopy data are quote ticks without trades, so tick-rule signing would be a quote-change proxy of ~coin-flip quality). **Status:** VERIFIED (full paper).
+
+### Singha, "Hidden Order in Trades Predicts the Size of Price Moves" (arXiv 2512.15720, 2025) (added 2026-12-05 R634)
+- **Link:** [arXiv PDF](https://arxiv.org/pdf/2512.15720) (opened 2026-12-05 R634 via web-fetch; model-extracted summary).
+- **Design/finding:** SPY tick trades Oct-Nov 2025 (36 days); low order-flow entropy predicts larger 5-minute absolute returns (x2.89, t=12.41) but directional accuracy 45.0% (p=0.12, not different from chance). SPY only, no FX.
+- **Relevance:** **None** for an item (size not direction; no EUR/USD; 36-day sample; realized-volatility/size angles already logged). **Status:** VERIFIED (preprint, not peer reviewed).
