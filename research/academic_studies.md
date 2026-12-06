@@ -3246,3 +3246,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** estimates how bilateral and USD exchange rates affect tourism flows and pricing; dollar effect stronger where dollar borrowing is higher. Direction is FX -> tourism, not tourism -> FX; no EUR/USD return test, no OOS, no costs.
 - **Relevance:** **None** for an item (wrong causal direction; tourism data monthly/quarterly, below the R090 power floor; summer seasonality is a month-of-year calendar cell). **Status:** VERIFIED (abstract only).
 - Also found but **not opened**: hrcak 312863 (Vojtko et al.), Fed IFDP 1378, Eurostat seasonality pages, CESifo WP 9743, IDEAS rcitxx 18(5), Redalyc 576272098005, Bundesbank DKP 16 data. Not cited.
+
+### MarketPulse, "Dollar dips after SLOOS signals tightening lending standards across all categories" (31 Jul 2023) (added 2026-12-06 R665)
+- **Link:** [MarketPulse article](https://www.marketpulse.com/markets/dollar-dips-after-sloos-signals-tightening-lending-standards-across-all-categories/) (opened 2026-12-06 R665 via web-fetch; model-extracted summary).
+- **Design/finding:** single-release market commentary (dollar softened after the July 2023 Fed Senior Loan Officer Opinion Survey). No sample of releases, no sign statistics, no EUR/USD named, no costs.
+- **Relevance:** **None** for an item (anecdote, not evidence; SLOOS is quarterly, ~12 releases in dev, below the R090 power floor). **Status:** VERIFIED (commentary only).
+- Also found but **not opened**: Kitco/Reuters May 2023 wires, CESifo WP 7288, Fed SLOOS PDFs, Bank of Canada SLOS release, Investing.com calendar. Not cited.
+
+### ECB, "What are TARGET balances?" explainer (page dated 24 Jul 2025) (added 2026-12-06 R665)
+- **Link:** [ECB explainer](https://www.ecb.europa.eu/explainers/tell-me-more/html/target2_balances.en.html) (opened 2026-12-06 R665 via web-fetch; stored copy retrieved 2026-11-01; model-extracted summary).
+- **Design/finding:** explains TARGET balance accounting and sign convention; end-of-period figures (~EUR 1.6 tn end-2024). No exchange-rate analysis, no forecast, no sign for EUR/USD.
+- **Relevance:** **None** for an item (no verified TARGET -> EUR/USD evidence; data monthly, below the R090 power floor). **Status:** VERIFIED (explainer only).
+- Also found but **not opened**: PMC9652603 (Target2 and poverty), ECB explainer translations. Not cited.
