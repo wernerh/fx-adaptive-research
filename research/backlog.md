@@ -8786,3 +8786,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; both data series monthly/semi-annual, below the R090 power
   floor). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
   (protocol: once).
+- 2026-12-06 R664 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/backlog.md and research/academic_studies.md: "AGSI" 0, "tourism" 0, "air travel" 0, "gas storage" 2 (no
+  study). Angles: (a) EU weekly gas-storage data/surprises -> EUR/USD; (b) tourism seasonal flows -> EUR/USD. Two standard searches.
+  (a) Opened Fed FEDS Notes accessible-data page (20 Nov 2026): storage tables only, no FX analysis; other hits broker headlines, not
+  opened. (b) Opened Ding-Timmer IMF WP 2022/024 page: FX -> tourism elasticities, wrong direction, no EUR/USD return test. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; tourism data monthly/quarterly, below the R090 power floor).
+  pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

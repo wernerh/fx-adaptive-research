@@ -3235,3 +3235,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** contemporaneous comovement of nominal and Big Mac-based real exchange rates, 14 advanced economies; six-month slope 0.97 (corr 0.79), four-year slope 0.78. Verbatim: "relative Big Mac prices adjust nearly one-for-one with nominal exchange rate changes". No forecasting regression, euro not named, no trading/OOS/cost test.
 - **Relevance:** **None** for an item (contemporaneous, semi-annual index; PPP-valuation -> later EUR/USD already considered at R200 and below the power floor). **Status:** VERIFIED.
 - Also found but **not opened**: Lancaster BMI.pdf (Ong), EUR thesis 11450 (Schans), core.ac.uk 268107862/76960284, Central Banking news copies, PBS, Wikipedia. Not cited.
+
+### Federal Reserve Board, "Europe's Natural Gas Outlook for the Upcoming Winter 2026/2027, Accessible Data", FEDS Notes (URL dated 20 Nov 2026) (added 2026-12-06 R664)
+- **Link:** [FEDS Notes accessible data](https://www.federalreserve.gov/econres/notes/feds-notes/europes-natural-gas-outlook-for-the-upcoming-winter-2026-2027-accessible-20261120.htm) (opened 2026-12-06 R664 via web-fetch; first 100,000 of ~132,000 characters read; model-extracted summary).
+- **Design/finding:** accessible-data companion only: daily EU and German gas storage (% of working capacity), 2011-2021 ranges and 2022-2026 values. No narrative, no exchange-rate analysis, no predictive test, no OOS, no costs. Authors not shown on the page.
+- **Relevance:** **None** for an item (no verified gas-storage -> EUR/USD evidence; other hits were FXStreet/Mitrade broker headlines, not opened, not cited). **Status:** VERIFIED (data page only).
+
+### Ding & Timmer, "Exchange Rate Elasticities of International Tourism and the Role of Dominant Currency Pricing", IMF WP 2022/024 (4 Feb 2022), DOI 10.5089/9781616358563.001 (added 2026-12-06 R664)
+- **Link:** [IMF WP page](https://www.imf.org/en/Publications/WP/Issues/2022/02/04/Exchange-Rate-Elasticities-of-International-Tourism-and-the-Role-of-Dominant-Currency-511835) (opened 2026-12-06 R664 via web-fetch; abstract page only, PDF not opened).
+- **Design/finding:** estimates how bilateral and USD exchange rates affect tourism flows and pricing; dollar effect stronger where dollar borrowing is higher. Direction is FX -> tourism, not tourism -> FX; no EUR/USD return test, no OOS, no costs.
+- **Relevance:** **None** for an item (wrong causal direction; tourism data monthly/quarterly, below the R090 power floor; summer seasonality is a month-of-year calendar cell). **Status:** VERIFIED (abstract only).
+- Also found but **not opened**: hrcak 312863 (Vojtko et al.), Fed IFDP 1378, Eurostat seasonality pages, CESifo WP 9743, IDEAS rcitxx 18(5), Redalyc 576272098005, Bundesbank DKP 16 data. Not cited.
