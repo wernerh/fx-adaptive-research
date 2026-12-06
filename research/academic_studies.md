@@ -3189,3 +3189,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Content:** Sept 15 quarterly estimated-tax date drains reserves into the TGA; cites a Sept 2019 Fed staff note (~$120bn reserve drain over two days, UNVERIFIED, not opened) and Brookings. No FX or EUR/USD data.
 - **Relevance:** **None** for an item (no FX result; 4 tax dates/yr, below the R090 power floor; TGA already logged). **Status:** VERIFIED (as commentary only).
 - Also found but **not opened**: Melbourne paper_128, BIS WP 1210 and 1109, ECB WP 3017, AEA 2025 session paper, Krohn (FRBSF), Sigaux (ECB conference), IMF WP 19/235, IRS/PwC/Tennessee tax pages, Fortune 2016 Apple tax piece. Not cited.
+
+### Lallouache & Abergel, "Tick size reduction and price clustering in a FX order book", arXiv:1307.5440 (v3 Sep 2014) (added 2026-12-06 R660)
+- **Link:** [arXiv 1307.5440](https://arxiv.org/pdf/1307.5440) (opened 2026-12-06 R660 via web-fetch; model-extracted summary).
+- **Design/finding:** EBS EUR/USD and USD/JPY order-book data, Aug 2010-Jul 2011 and Q1 2012, London hours; EBS cut tick size tenfold in Mar 2011. After decimalization ~50% of trades and ~20% of limit orders sit at integer (old-pip) prices; best quotes linger on round prices ("price barriers"); EUR/USD spread bimodal. Descriptive only: no directional return test, no OOS, no costs.
+- **Relevance:** **None** for a new item: supports the round-number clustering mechanism already in the backlog (round-number item, Osler entries above); one structural event (2011), not a repeated signal. **Status:** VERIFIED.
+
+### Derksen, Kleijn & de Vilder, "Effects of MiFID II on stock price formation", arXiv:2003.10353 (2020) (added 2026-12-06 R660)
+- **Link:** [arXiv 2003.10353](https://arxiv.org/abs/2003.10353v1) (opened 2026-12-06 R660 via web-fetch; abstract page, model-extracted summary).
+- **Design/finding:** European equities; MiFID II tick-size regime; larger ticks -> lower intraday liquidity but more stable markets; closing-auction volumes rose after Jan 2018. No FX, no return predictability, no OOS, no costs.
+- **Relevance:** **None** for an item (equities only; single regulatory event, not a repeatable EUR/USD signal). **Status:** VERIFIED.
+- Also found but **not opened**: Deutsche Bank post-MiFID2 order-book note, LMU JMS article, MDPI Laws 10(3) 55, HSBC MiFID page, FMG Tick Size PDF and DP467, Southampton AF04-21, SFU thesis, CAIA page, Physica A 416 record. Not cited.

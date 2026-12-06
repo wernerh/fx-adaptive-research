@@ -8743,3 +8743,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; (b) 4 dates/yr below the R090 power floor and TGA already
   logged). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
   (protocol: once).
+- 2026-12-06 R660 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: TLTRO, Tokyo fix, fixing, sight deposits, PBOC, Kalman, Hurst, entropy,
+  wavelet, transformer/LLM, dealer gamma, Christmas, Golden Week, Lunar New Year, ECB accounts, Beige Book, SLOOS, stress tests,
+  quarter-end, repatriation, EBS, last look already logged; "MiFID" 0, "decimal" 0, "tick size" 1 hits. Angles: (a) MiFID II
+  (Jan 2018) regime change -> EUR/USD intraday structure; (b) EBS tick-size decimalization -> EUR/USD price clustering/return
+  predictability. Two standard searches. (a) Opened Derksen-Kleijn-de Vilder arXiv 2003.10353 (equities only, no FX). (b) Opened
+  Lallouache-Abergel arXiv 1307.5440 (EBS EUR/USD clustering at old-pip/round prices, descriptive, no return test).
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; both are single structural events; round-number clustering
+  mechanism already tested as B15 -> E018, NONE on dev). pytest 464 passed. 0 trials used (dev 262, val 9, total 271).
+  PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
