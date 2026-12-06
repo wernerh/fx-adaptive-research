@@ -3258,3 +3258,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** explains TARGET balance accounting and sign convention; end-of-period figures (~EUR 1.6 tn end-2024). No exchange-rate analysis, no forecast, no sign for EUR/USD.
 - **Relevance:** **None** for an item (no verified TARGET -> EUR/USD evidence; data monthly, below the R090 power floor). **Status:** VERIFIED (explainer only).
 - Also found but **not opened**: PMC9652603 (Target2 and poverty), ECB explainer translations. Not cited.
+
+### Anbil, Anderson, Cordes & Ruprecht, "Repo Markets and the Fed's Balance Sheet: Implications for Monetary Policy Implementation", FEDS Notes, 26 Aug 2026 (added 2026-12-06 R666)
+- **Link:** [FEDS Notes](https://www.federalreserve.gov/econres/notes/feds-notes/repo-markets-and-the-feds-balance-sheet-implications-for-monetary-policy-implementation-20260826.html) (opened 2026-12-06 R666 via web-fetch; stored copy retrieved 2026-12-05; model-extracted summary).
+- **Design/finding:** daily data Sep 2014 - Mar 2026; Treasury issuance and dealer holdings raise repo spreads, more so when Fed liquidity is low; standing repo operations described only qualitatively. No exchange-rate test, no sign or lag for EUR/USD.
+- **Relevance:** **None** for an item (no verified repo-stress -> EUR/USD direction evidence). **Status:** VERIFIED.
+- Also found but **not opened**: MNI SRF articles, TFTC/Medium posts, FRB FEDS 2025-052, NBER w29090, NBER conf paper f212016. Not cited.
+
+### Goldberg & Ravazzolo, "The Fed's International Dollar Liquidity Facilities: New Evidence on Effects", CEPR DP17233, 2022 (added 2026-12-06 R666)
+- **Link:** [CEPR DP17233](https://cepr.org/publications/dp17233) (opened 2026-12-06 R666 via web-fetch; abstract page; model-extracted summary). Related to Choi-Goldberg-Lerman-Ravazzolo (R656 entry).
+- **Design/finding:** swap lines and FIMA repo facility narrow FX swap basis spreads and damp funding-strain sensitivity to risk sentiment. Basis/funding only; no spot EUR/USD direction, no horizon.
+- **Relevance:** **None** for an item (basis, not spot direction; facility events are rare, below the R090 power floor). **Status:** VERIFIED (abstract only).
+- Search for Fed discount-rate minutes -> EUR/USD returned only FX broker/news pages on FOMC minutes (XTB, FXStreet, Dukascopy marketwatch; not evidence, not opened).
