@@ -8722,3 +8722,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   FedSpeak WP (fed funds futures only). Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; 8 FOMC events/yr below the R090 power floor; text data not in
   repo). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-06 R658 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: PBOC/CNY fix, Bund futures, lead-lag, EUR/GBP, DXY, order imbalance, ESTR,
+  flash PMI, seasonality, intervention, Reverse Yankee, M&A, Toshin, Powell, TIC, MSCI/index rebalancing, quad witching, VIX expiry,
+  variance risk premium, risk reversals, holidays, swap spreads, funding liquidity, Bund/BTP auctions, NGEU, SX7E/bank stocks,
+  volatility targeting, SVB, shutdown, sanctions already logged; "banking stress", "Credit Suisse", "Italian bank", "heatwave" 0 hits.
+  Angles: (a) euro-area bank-equity stress -> next-day EUR/USD; (b) euro-area labour strikes -> EUR/USD. Two standard searches.
+  (a) Opened ECB FSR June 2006 Special Feature C (EU bank return decomposition, no FX); Bundesbank Jan 2026 article already logged.
+  (b) Opened Budrys-Porqueddu-Sokol ECB Research Bulletin 98 (German wage-bargaining SVAR, no FX). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; strike events far below the R090 power floor; bank-stress
+  episodes rare and SVB already in val). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already
+  sent at R601; not resent (protocol: once).

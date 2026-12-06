@@ -3167,3 +3167,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** 165 FOMC statements 1999-2019; lower similarity of sequential statements correlates with larger fed funds futures moves in a 30-minute window. No exchange rates, no predictive test, no OOS, no costs.
 - **Relevance:** **None** for an item (no FX result; unsigned volatility link; 8 events/yr). **Status:** VERIFIED.
 - Also found but **not opened**: Karnaukh "Dollar Ahead of FOMC" and Borisenko-Pozdeev (both already logged), Fed IFDP note 2017, FRBNY SR 512, Rosa EPR 2013 (already logged), Chicago Fed WP 2025-23, KC Fed RWP 20-14, LBS SSRN 3613702, EUR/Warwick/UZH theses. Not cited.
+
+### Budrys, Porqueddu & Sokol, "Striking a bargain: narrative identification of wage bargaining shocks", ECB Research Bulletin No. 98, 27 Jul 2022 (added 2026-12-06 R658)
+- **Link:** [ECB Research Bulletin](https://www.ecb.europa.eu/press/research-publications/resbull/2022/html/ecb.rb220727~bca493cdf3.en.html) (opened 2026-12-06 R658 via web-fetch; model-extracted summary).
+- **Design/finding:** Bayesian SVAR for Germany with sign and narrative restrictions (IG Metall strikes 1995, 1999, 2002, 2018; 2015 minimum wage); quarterly macro variables; wage pass-through to prices "close to total". Pre-event stock check only (IG Metall firms fall ~0.7-0.95% over four days up to a strike). No exchange rates, no predictive test, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX result; four strike events in ~25 years, far below the R090 power floor). **Status:** VERIFIED.
+
+### ECB Financial Stability Review June 2006, Special Feature C, "What drives EU banks' stock returns? An analysis based on the return decomposition technique" (added 2026-12-06 R658)
+- **Link:** [ECB PDF](https://www.ecb.europa.eu/pub/pdf/fsr/art/ecb.fsrart200606_03.en.pdf) (opened 2026-12-06 R658 via web-fetch; model-extracted summary).
+- **Design/finding:** return decomposition (cash-flow vs expected-return news) for 53 listed EU banks, 1991-2004, annual accounting VAR. Exchange rates appear only as a currency-conversion note. No EUR/USD result, no predictive test, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX variable; annual horizon). **Status:** VERIFIED.
+- Also found but **not opened**: econbiz record on deep-learning direction prediction for Eurozone bank stocks, Unicatt DEF059, Bayreuth dissertation, arXiv 2411.07560 (EUR/USD text mining), core.ac.uk 157630763, forex.com/FXStreet/kurs.com.ua/Morningstar/fx-markets commentary. Bundesbank Monthly Report Jan 2026 article already logged. Not cited.
