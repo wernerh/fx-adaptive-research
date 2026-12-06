@@ -8775,3 +8775,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) effect sits outside dev and B64/E052 already covers the
   lagged-BTC line; (b) hedge data quarterly, below the R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9, total
   271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-06 R663 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: BTP, Bund spread, EUR/CHF, TTF, Brent, copper, PPP, lunar, Ramadan, Golden
+  Week, Google Trends, GDELT, EPU, realized skew, tug of war, VPIN, risk reversal, Polymarket/Kalshi, LLM/FinBERT, NR7, IMM, CLS,
+  triple witching, PCE, JOLTS, ISM, Jackson Hole, repatriation, Uridashi, balance of payments, current account already logged; "Big
+  Mac" 0 and "Mrs. Watanabe" 0 hits. Angles: (a) Japanese retail margin-trader positioning -> EUR/USD; (b) Big Mac index / PPP
+  valuation -> later EUR/USD. Two standard searches. (a) Opened Koga Econ Bulletin 36(1) 2016 (IDEAS abstract: retail traders follow
+  momentum; no predictive test); other hits (Iwatsubo, BoJ rev18e03) already logged. (b) Opened Davis-Kim-Zlate Dallas Fed 15 Oct
+  2026 (contemporaneous Big Mac vs nominal FX comovement; no forecast). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; both data series monthly/semi-annual, below the R090 power
+  floor). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
+  (protocol: once).

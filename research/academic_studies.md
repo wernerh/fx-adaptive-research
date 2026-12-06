@@ -3224,3 +3224,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Content:** Taiwan life-insurer hedge-ratio changes as USD/TWD flows ("A 20% swing in the life insurers hedge ratio is functionally equivalent to around $100 billion"). Back-of-envelope estimates; no EUR/USD, no broad-dollar series, no lagged/signed test.
 - **Relevance:** **None** for an item (USD/TWD only; hedge-ratio data are quarterly/annual disclosures, below the R090 power floor; TWD intraday data not in the repo). **Status:** VERIFIED (as commentary only).
 - Also found but **not opened**: Risk.net 7961705/7961501/7962995 (paywalled), Bloomberg 2026-01-06/-18/-29 (paywalled), CFR hidden-forward-book and shadow-FX posts, FXStreet TWD supernova note, Insurance Business Mag. Not cited.
+
+### Koga, "Momentum trading behavior in the FX market: Evidence from Japanese retail investors", Economics Bulletin 36(1) (2016) 92-96 (added 2026-12-06 R663)
+- **Link:** [IDEAS RePEc eb-15-00435](https://ideas.repec.org/a/ebl/ecbull/eb-15-00435.html) (opened 2026-12-06 R663 via web-fetch; abstract page only, stored copy; full text not opened).
+- **Design/finding:** Japanese retail FX margin positions respond to past spot returns, not rate differentials. Verbatim: "We find that they are momentum traders, implying that their actions could have a destabilizing effect in the markets." Frequency and pairs not stated on the page; no test of whether positioning predicts later returns; no OOS, no costs.
+- **Relevance:** **None** for an item (positioning follows returns, not the reverse; Japanese retail positioning line already covered via Iwatsubo DP 1909 / BoJ rev18e03; position data monthly/weekly, below the R090 power floor). **Status:** VERIFIED (abstract only).
+
+### Davis, Kim & Zlate, "What Big Macs tell us about the disconnect between prices and exchange rates", Dallas Fed Economics, 15 Oct 2026 (added 2026-12-06 R663)
+- **Link:** [Dallas Fed Economics 2026/1015](https://www.dallasfed.org/research/economics/2026/1015) (opened 2026-12-06 R663 via web-fetch; model-extracted summary).
+- **Design/finding:** contemporaneous comovement of nominal and Big Mac-based real exchange rates, 14 advanced economies; six-month slope 0.97 (corr 0.79), four-year slope 0.78. Verbatim: "relative Big Mac prices adjust nearly one-for-one with nominal exchange rate changes". No forecasting regression, euro not named, no trading/OOS/cost test.
+- **Relevance:** **None** for an item (contemporaneous, semi-annual index; PPP-valuation -> later EUR/USD already considered at R200 and below the power floor). **Status:** VERIFIED.
+- Also found but **not opened**: Lancaster BMI.pdf (Ong), EUR thesis 11450 (Schans), core.ac.uk 268107862/76960284, Central Banking news copies, PBS, Wikipedia. Not cited.
