@@ -3200,3 +3200,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** European equities; MiFID II tick-size regime; larger ticks -> lower intraday liquidity but more stable markets; closing-auction volumes rose after Jan 2018. No FX, no return predictability, no OOS, no costs.
 - **Relevance:** **None** for an item (equities only; single regulatory event, not a repeatable EUR/USD signal). **Status:** VERIFIED.
 - Also found but **not opened**: Deutsche Bank post-MiFID2 order-book note, LMU JMS article, MDPI Laws 10(3) 55, HSBC MiFID page, FMG Tick Size PDF and DP467, Southampton AF04-21, SFU thesis, CAIA page, Physica A 416 record. Not cited.
+
+### Pfahler, "Exchange Rate Forecasting with Advanced Machine Learning Methods", JRFM 15(1) 2, 2022 (added 2026-12-06 R661)
+- **Link:** [MDPI JRFM 15(1) 2](https://mdpi.com/1911-8074/15/1/2) (opened 2026-12-06 R661 via web-fetch; first ~100k chars, model-extracted summary).
+- **Design/finding:** monthly 1973-2014, ten OECD currencies vs USD; UIP/PPP/monetary fundamentals plus month/year/pair dummies; neural nets and XGBoost; last 33% held out vs random walk. Level forecasts do not beat RW (XGBoost worse); direction error rates usually lower, but mostly from the time dummies. No EUR/USD result reported, no leading-indicator (OECD CLI) predictor, no costs.
+- **Relevance:** **None** for an item (monthly, below the R090 power floor; no EUR/USD; ML-on-fundamentals family already rejected via E051-style lag tests). **Status:** VERIFIED.
+- Also found but **not opened**: Brunel 2438/12673, CORE 345094492, Molodtsova Taylor_Euro (already logged R171), JIE 669584, Bayes PDF, PMC11620117, EUR thesis 12232, Kent KAR 3182679. Not cited.
+
+### ECB press release, "New data release: ECB wage tracker continues to show easing wage pressures", 30 Jul 2025 (added 2026-12-06 R661)
+- **Link:** [ECB PR 250730](https://www.ecb.europa.eu//press/pr/date/2025/html/ecb.pr250730~a2ed7e7d9e.en.html) (opened 2026-12-06 R661 via web-fetch; stored copy, model-extracted summary).
+- **Content:** wage-tracker statistics only (negotiated wage growth 4.6% 2024, 3.2% 2025; forward-looking Q1 2026 1.7%). No exchange-rate or market analysis.
+- **Relevance:** **None** for an item (no FX result; negotiated-wages indicator quarterly, wage tracker starts in the 2020s, below the R090 power floor / no dev coverage). **Status:** VERIFIED (as statistics only).
+- Also found but **not opened / failed**: FXStreet negotiated-wages Q4 headline (fetch failed, client error), ECB PR 260323 language versions. Not cited.

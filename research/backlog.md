@@ -8754,3 +8754,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; both are single structural events; round-number clustering
   mechanism already tested as B15 -> E018, NONE on dev). pytest 464 passed. 0 trials used (dev 262, val 9, total 271).
   PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-06 R661 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: NY cut, option expiry, pinning, M3, Sintra, ECB blog, TARGET2, Ifo, ZEW,
+  sentix, NFP, Asian range (Backtrex already logged), inside day, jobless claims, Philly/Empire/Chicago PMI, Conference Board,
+  Michigan, housing starts, retail sales, durable goods, refunding, MoF weekly, wage tracker already logged; "OECD CLI"/"composite
+  leading" 0 and "negotiated wages" 0 hits. Angles: (a) OECD composite leading indicators -> EUR/USD; (b) euro-area negotiated
+  wages / ECB wage tracker release -> EUR/USD. Three standard searches. (a) Opened Pfahler JRFM 15(1) 2022 (monthly ML on
+  fundamentals, no EUR/USD, no CLI, no costs). (b) Opened ECB PR 30 Jul 2025 (statistics only, no FX); FXStreet page fetch failed.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; both monthly/quarterly, below the R090 power floor).
+  pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
+  (protocol: once).
