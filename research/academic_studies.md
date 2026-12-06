@@ -3212,3 +3212,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Content:** wage-tracker statistics only (negotiated wage growth 4.6% 2024, 3.2% 2025; forward-looking Q1 2026 1.7%). No exchange-rate or market analysis.
 - **Relevance:** **None** for an item (no FX result; negotiated-wages indicator quarterly, wage tracker starts in the 2020s, below the R090 power floor / no dev coverage). **Status:** VERIFIED (as statistics only).
 - Also found but **not opened / failed**: FXStreet negotiated-wages Q4 headline (fetch failed, client error), ECB PR 260323 language versions. Not cited.
+
+### Ebadollahyvahed & Umeorah, "Weekend Crypto Volatility and Monday Market Risk", arXiv 2610.35702 (added 2026-12-06 R662)
+- **Link:** [arXiv 2610.35702](https://arxiv.org/pdf/2610.35702) (opened 2026-12-06 R662 via web-fetch; stored copy, first ~100k chars, model-extracted summary).
+- **Design/finding:** weekend BTC/ETH/XRP variance -> Monday range-based variance of S&P 500, COMEX gold, IEF; Nov 2017-Jun 2026. Verbatim: "Predictive content is weak before 2024 but significant thereafter"; post-2024 sub-sample ~115 Mondays. Volatility only, no return sign; no FX target; no costs.
+- **Relevance:** **None** for an item (no EUR/USD, no directional result; the significant sub-sample is post-2024, outside dev 2016-2020; lagged BTC return -> EUR/USD already tested as B64/E052). **Status:** VERIFIED.
+- Also found but **not opened**: AUT Applied Finance Letters 266, NSF PAR 10470586, HAL 05415054, RIIBAF v49 127-136, Brunel 2438/17208, CESifo WP 6716, arXiv 2111.15351. Not cited.
+
+### Setser, "Taiwan's Backdoor Currency Manipulation", CFR Follow the Money, 26 Jan 2026 (added 2026-12-06 R662)
+- **Link:** [CFR article](https://www.cfr.org/articles/taiwans-backdoor-currency-manipulation) (opened 2026-12-06 R662 via web-fetch; stored copy, model-extracted summary).
+- **Content:** Taiwan life-insurer hedge-ratio changes as USD/TWD flows ("A 20% swing in the life insurers hedge ratio is functionally equivalent to around $100 billion"). Back-of-envelope estimates; no EUR/USD, no broad-dollar series, no lagged/signed test.
+- **Relevance:** **None** for an item (USD/TWD only; hedge-ratio data are quarterly/annual disclosures, below the R090 power floor; TWD intraday data not in the repo). **Status:** VERIFIED (as commentary only).
+- Also found but **not opened**: Risk.net 7961705/7961501/7962995 (paywalled), Bloomberg 2026-01-06/-18/-29 (paywalled), CFR hidden-forward-book and shadow-FX posts, FXStreet TWD supernova note, Insurance Business Mag. Not cited.
