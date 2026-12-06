@@ -3178,3 +3178,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** return decomposition (cash-flow vs expected-return news) for 53 listed EU banks, 1991-2004, annual accounting VAR. Exchange rates appear only as a currency-conversion note. No EUR/USD result, no predictive test, no OOS, no costs.
 - **Relevance:** **None** for an item (no FX variable; annual horizon). **Status:** VERIFIED.
 - Also found but **not opened**: econbiz record on deep-learning direction prediction for Eurozone bank stocks, Unicatt DEF059, Bayreuth dissertation, arXiv 2411.07560 (EUR/USD text mining), core.ac.uk 157630763, forex.com/FXStreet/kurs.com.ua/Morningstar/fx-markets commentary. Bundesbank Monthly Report Jan 2026 article already logged. Not cited.
+
+### Boermans & Burger, "Fickle Emerging Market Flows, Stable Euros, and the Dollar Risk Factor", DNB Working Paper No. 676, Mar 2020 (rev. Dec 2021) (added 2026-12-06 R659)
+- **Link:** [DNB PDF](https://www.dnb.nl/media/copdkqht/working-paper-no-676.pdf) (opened 2026-12-06 R659 via web-fetch; model-extracted summary).
+- **Design/finding:** quarterly euro-area investor EME bond flow ratios regressed on broad USD, VIX, shadow rates; broad USD appreciation coincides with EME bond outflows. USD/EUR only a regressor (insignificant once broad USD included). Contemporaneous, no coupon/redemption-date analysis, no EUR/USD return as outcome, no OOS, no costs.
+- **Relevance:** **None** for an item (no signed, lagged EUR/USD evidence; quarterly). **Status:** VERIFIED.
+
+### EdgeX news, "US Tax Deadline Moves Bank Reserves to the Fed as FOMC Meeting Opens", Sep 2026 (added 2026-12-06 R659)
+- **Link:** [EdgeX article](https://pro.edgex.exchange/en-US/news/article/september-15-tax-deadline-bank-reserves-fomc) (opened 2026-12-06 R659 via web-fetch; model-extracted summary). Market commentary, not research.
+- **Content:** Sept 15 quarterly estimated-tax date drains reserves into the TGA; cites a Sept 2019 Fed staff note (~$120bn reserve drain over two days, UNVERIFIED, not opened) and Brookings. No FX or EUR/USD data.
+- **Relevance:** **None** for an item (no FX result; 4 tax dates/yr, below the R090 power floor; TGA already logged). **Status:** VERIFIED (as commentary only).
+- Also found but **not opened**: Melbourne paper_128, BIS WP 1210 and 1109, ECB WP 3017, AEA 2025 session paper, Krohn (FRBSF), Sigaux (ECB conference), IMF WP 19/235, IRS/PwC/Tennessee tax pages, Fortune 2016 Apple tax piece. Not cited.
