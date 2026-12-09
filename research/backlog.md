@@ -8990,3 +8990,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   result, no drift, no OOS/costs). Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R683 (not an item; no item added)
+- 2026-12-09 R683 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "GSCPI" 0, "supply chain pressure" 0, "strike action" 0, "general
+  strike" 0 hits. Angles: (a) NY Fed Global Supply Chain Pressure Index -> later EUR/USD; (b) European labour strikes -> EUR/USD.
+  Two standard searches. (a) Opened Benigno-di Giovanni-Groen-Noble FRBNY SR 1017 (inflation application only, no FX).
+  (b) Opened DiNardo-Hallock ILRR 2002 (US industry stocks 1925-37, no FX). Other hits (ECB WP 3067, Bundesbank MR Jan 2026,
+  theses, news) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed (statsmodels re-installed). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

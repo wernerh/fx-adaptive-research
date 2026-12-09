@@ -3430,3 +3430,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [thesis.eur.nl 61940](https://thesis.eur.nl/pub/61940/Samuel-Tate-Thesis.pdf) (opened 2026-12-09 R682 via web-fetch; model-extracted summary).
 - **Design/finding:** 12 European countries 2015-2019, yearly panel (60 obs.), fixed effects: "Volatility in wind power is not found to be significant in affecting volatility of Day-ahead prices". No exchange-rate series.
 - **Relevance:** **None** for an item (no FX outcome). **Status:** VERIFIED (summary-based).
+
+### Benigno, di Giovanni, Groen, Noble, "The GSCPI: A New Barometer of Global Supply Chain Pressures", FRB New York Staff Report 1017, May 2022 (added 2026-12-09 R683)
+- **Link:** [newyorkfed.org sr1017.pdf](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1017.pdf) (opened 2026-12-09 R683 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** Builds the Global Supply Chain Pressure Index; only application is local projections of US and euro-area PPI/CPI on GSCPI and oil shocks. No FX analysis, no currency return forecast, no OOS, no costs.
+- **Relevance:** **None** for an item (no FX outcome). **Status:** VERIFIED (summary-based).
+
+### DiNardo, Hallock, "When Unions 'Mattered': The Impact of Strikes on Financial Markets, 1925-1937", Industrial and Labor Relations Review 55(2), Jan 2002 (added 2026-12-09 R683)
+- **Link:** [umich.edu dinardo_hallock2002.pdf](https://public.websites.umich.edu/~jdinardo/Pubs/dinardo_hallock2002.pdf) (opened 2026-12-09 R683 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** Event study of 36 major US strikes 1925-1937 on industry stock returns; strikes "had large, negative effects on industry stock value". No currency results, no formal OOS, no costs.
+- **Relevance:** **None** for an item (US equities 1925-37, no FX outcome). **Status:** VERIFIED (summary-based).
