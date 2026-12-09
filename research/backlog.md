@@ -8857,3 +8857,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) needs an auction supply-surprise source the repo lacks
   and its lagged sign reverses; (b) has no FX result and is quarterly, below the R090 power floor). pytest 464 passed. 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R671 (not an item; no item added)
+- 2026-12-09 R671 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: Drewry, container freight, electricity, Google Trends, Wikipedia, search
+  volume, earnings season, dividend already logged; "lithium" 0, "share buyback" 0 hits. Angles: (a) lithium prices -> later
+  EUR/USD; (b) US share-buyback flows -> later USD / EUR/USD. Two standard searches. (a) Only crypto-token converter pages, no
+  study; nothing opened. (b) Opened IMF WP/2026/186 "Demand for Dollars: Evidence from Survey Expectations" (survey forecasts
+  predict monthly dollar-demand flows, not returns; nothing on buybacks). Entry in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) no source at all; (b) predicts flows not returns,
+  monthly, below the R090 power floor). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED
+  notice already sent at R601; not resent (protocol: once).
