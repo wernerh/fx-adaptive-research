@@ -8891,3 +8891,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   currency; softs not named). Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; both monthly, below the R090 power floor). pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R674 (not an item; no item added)
+- 2026-12-09 R674 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "mortgage application" 0, "credit card spending" 0 hits. Angles: (a) MBA
+  weekly mortgage-applications release (Wed 07:00 NY) -> EUR/USD; (b) high-frequency US card-spending data -> later EUR/USD. Three
+  standard searches. (a) Only calendar/news pages; opened one FXStreet item (Apr 2020: "The US Dollar Index largely ignored this
+  report"); barchart commentary page returned empty. (b) Opened Aladangady-Duque Gabriel-Wix FEDS 2026-071 (card data -> PCE
+  nowcast, no FX). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; (b) monthly, below the R090 power floor). pytest 464
+  passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

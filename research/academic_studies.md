@@ -3335,3 +3335,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [WU VSFX 2021 PDF](https://www.wu.ac.at/fileadmin/wu/d/ri/isk/VSFX_2021/Papers/20230910_Commodity_Prices_and_Currencies_Jeanneret_Sokolovski_SSRNlink.pdf) (opened 2026-12-09 R673 via web-fetch, stored copy, first 100k of 179k characters read; model-extracted summary).
 - **Design/finding:** monthly changes in a country's commodity-export price index predict its currency vs USD one month ahead, with out-of-sample R² vs random walk; the effect sits in nine commodity currencies (AUD, BRL, CAD, MXN, NZD, NOK, PEN, RUB, ZAR), not EUR. Soft commodities (cocoa/coffee, the search angle) are not named separately. Costs not found in the part read.
 - **Relevance:** **None** for an item (EUR is not a commodity currency in the paper; monthly, below the R090 power floor). **Status:** VERIFIED (partial read, as stated).
+
+### Aladangady, Duque Gabriel & Wix, "Measuring Consumption with Credit Card Data: Benchmarking and Beyond", FEDS 2026-071, Sep 2026 (added 2026-12-09 R674)
+- **Link:** [federalreserve.gov FEDS 2026-071 PDF](https://www.federalreserve.gov/econres/feds/files/2026071pap.pdf) (opened 2026-12-09 R674 via web-fetch, stored copy, first 100k of 132k characters read; model-extracted summary).
+- **Design/finding:** Y-14M account-level credit-card purchases (350m+ cards) -> monthly national/state/county consumption measures; card spending growth explains 92% of monthly adjusted PCE growth; local projections of card spending on monetary-policy shocks. No exchange rates, no USD or EUR/USD, no return predictability in the part read.
+- **Relevance:** **None** for an item (no FX evidence; monthly, supervisory data not public). **Status:** VERIFIED (partial read, as stated).
+
+### FXStreet news item, "US MBA mortgage applications declined by 17.9% in week ending Apr 3rd" (2020) (added 2026-12-09 R674)
+- **Link:** [fxstreet.com](https://www.fxstreet.com/news/us-mba-mortgage-applications-declined-by-179-in-week-ending-apr-3rd-202004081106) (opened 2026-12-09 R674 via web-fetch, stored copy).
+- **Design/finding:** market news, not research. Verbatim: "The US Dollar Index largely ignored this report". One anecdote, no statistics. Search for a study of the MBA weekly release and FX returned only calendar and news pages.
+- **Relevance:** **None** for an item (no study; anecdote suggests no reaction). **Status:** VERIFIED (news page).
