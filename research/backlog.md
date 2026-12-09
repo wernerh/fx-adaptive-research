@@ -8901,3 +8901,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   nowcast, no FX). Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; (b) monthly, below the R090 power floor). pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R675 (not an item; no item added)
+- 2026-12-09 R675 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: NY cut/option expiry, sovereign rating, TIC, Eurogroup/ECOFIN, Jackson
+  Hole/Sintra, G7/G20, weather, hurricane, T+1, quarterly/IMM roll, holidays already logged; "ESG" 0, "SFDR" 0, "sustainable
+  fund" 0, "Rhine" 1 hit (unrelated). Angles: (a) ESG/sustainable-fund flows -> later EUR/USD; (b) low Rhine water levels ->
+  later EUR/USD. Two standard searches. (a) Opened HKMA RM06/2023 (ESG ETF flows more resilient to shocks; monthly, no FX
+  returns); Mesirow "Exchange Rate Changes and ESG" link opened only an index page (paper not reached). (b) Opened Pound
+  Sterling Live 5 Aug 2022 (commentary, no test); Kiel WP not opened (UNVERIFIED). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) monthly flows, no return test; (b) episodic, no
+  study opened). pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601;
+  not resent (protocol: once).

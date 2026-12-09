@@ -3345,3 +3345,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [fxstreet.com](https://www.fxstreet.com/news/us-mba-mortgage-applications-declined-by-179-in-week-ending-apr-3rd-202004081106) (opened 2026-12-09 R674 via web-fetch, stored copy).
 - **Design/finding:** market news, not research. Verbatim: "The US Dollar Index largely ignored this report". One anecdote, no statistics. Search for a study of the MBA weekly release and FX returned only calendar and news pages.
 - **Relevance:** **None** for an item (no study; anecdote suggests no reaction). **Status:** VERIFIED (news page).
+
+### Wang, Chan & Xiao, "ESG Fund Flows Under Shocks: Are They More Resilient Against Macro-Financial Shocks?", HKMA Research Memorandum 06/2023, 22 Dec 2023 (added 2026-12-09 R675)
+- **Link:** [hkma.gov.hk RM06-2023 PDF](https://www.hkma.gov.hk/media/eng/publication-and-research/research/research-memorandums/2023/RM06-2023.pdf) (opened 2026-12-09 R675 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** monthly flows of 8,681 global equity ETFs (1,073 ESG), Jan 2015-Jun 2023; difference-in-differences of ESG vs non-ESG flows under market stress, EPU and US monetary shocks. Verbatim: "ESG funds mitigate fund outflows compared to non-ESG funds under all three types of macro-financial shocks." No exchange-rate returns, no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for an item (flows only, no FX return test; monthly, below the R090 power floor). **Status:** VERIFIED.
+
+### Pound Sterling Live, "Euro stranded by a dwindling Rhine" (G. Howes, 5 Aug 2022) (added 2026-12-09 R675)
+- **Link:** [poundsterlinglive.com](https://www.poundsterlinglive.com/eurusd/17355-euro-stranded-by-a-dwindling-rhine) (opened 2026-12-09 R675 via web-fetch; model-extracted summary).
+- **Design/finding:** news commentary quoting analysts on low Rhine water and the euro; no regression or lagged test. Verbatim analyst quote: "Growth concerns in Euro-area, energy woes and hawkish Fed are restraining EUR's up move." Kiel Institute working paper on low Rhine water and economic activity found in search but not opened (fetch not permitted): UNVERIFIED.
+- **Relevance:** **None** for an item (commentary, one episode). **Status:** VERIFIED (news page).
