@@ -8923,3 +8923,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   no test). Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) quarterly, below the R090 power floor). pytest 464
   passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R677 (not an item; no item added)
+- 2026-12-09 R677 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: copper, gold, wheat, corn, soybean, lumber, natural gas, TTF already
+  logged; "uranium" 0, "sugar" 0, "rubber" 0 hits. Angles: (a) uranium prices -> later EUR/USD; (b) soft-commodity (sugar/
+  rubber) prices -> later EUR/USD. Two standard searches (uranium search returned mostly crypto-token pages). (a) Opened
+  Kusherova NU thesis 2025 abstract (uranium futures/Cameco efficiency, no FX). (b) Opened Malete Wits MSc 2025 (daily, in-sample:
+  USD/BRL -> sugar only, no sugar -> FX, no EUR/USD). arXiv 2408.13214 hit already referenced. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

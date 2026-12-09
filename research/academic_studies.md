@@ -3365,3 +3365,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [gmk.center](https://gmk.center/en/news/argusmedia-euro-dollar-parity-may-help-hot-rolled-steel-prices-stabilization/) (opened 2026-12-09 R676 via web-fetch; model-extracted summary).
 - **Design/finding:** market commentary, no statistical test. Verbatim: "Euro/dollar exchange rate parity could help European flat steel prices reach bottom and then stabilize". Direction is FX -> steel; one episode.
 - **Relevance:** **None** for an item (commentary, wrong direction). **Status:** VERIFIED (news page).
+
+### Kusherova, "Asset Price Predictability and Market Efficiency: The Case of Stock and Uranium Prices", Nazarbayev University thesis, 5 May 2025 (added 2026-12-09 R677)
+- **Link:** [nur.nu.edu.kz handle 123456789/8763](https://nur.nu.edu.kz/handle/123456789/8763) (opened 2026-12-09 R677 via web-fetch, abstract page only; model-extracted summary).
+- **Design/finding:** ARMA and VEC models on uranium futures, Cameco shares and the MSCI Energy Index; weak-form efficiency tests. Verbatim: "The results show moderate predictability in uranium markets and greater weak-form efficiency in stock and energy indices". No exchange rates, no OOS trading test, no costs on the page.
+- **Relevance:** **None** for an item (no FX, no EUR/USD). **Status:** VERIFIED (abstract page).
+
+### Malete, "Causality in Foreign Exchange Rates and Sugar Futures Prices for Brazil and South Africa", Wits MSc dissertation, 2025 (added 2026-12-09 R677)
+- **Link:** [wiredspace.wits.ac.za bitstream](https://wiredspace.wits.ac.za/bitstreams/37c744e3-90c8-43cd-9fc2-6654f55ecc99/download) (opened 2026-12-09 R677 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** daily 2016-11-01..2024-10-31 (non-trading days interpolated), USD/BRL, USD/ZAR and ICE Sugar No. 11; in-sample Granger causality. Verbatim: "we found that Granger-causality only runs in the direction from USDBRL to raw sugar futures prices". No causality from sugar to either currency; no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for an item (no sugar -> FX effect, EUR not included, in-sample only). **Status:** VERIFIED.
