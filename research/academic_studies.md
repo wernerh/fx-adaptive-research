@@ -3400,3 +3400,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ecb.europa.eu ebbox202402_07](https://www.ecb.europa.eu/pub/economic-bulletin/focus/2024/html/ecb.ebbox202402_07~4279fee463.en.html) (opened 2026-12-09 R679 via web-fetch, stored copy; model-extracted summary).
 - **Design/finding:** monthly Swift payment-message currency shares (MT103/MT202) vs T2 data. Euro share fell after March 2023 mainly due to the T2-T2S/ISO 20022 migration, not lower euro use; "single indicators based on payment traffic need to be interpreted with caution". No exchange-rate analysis.
 - **Relevance:** **None** for an item (no EUR/USD return link; series has a structural break and is monthly). **Status:** VERIFIED.
+
+### Ampudia, Busetto, Fornari, "Chronicle of a death foretold: does higher volatility anticipate corporate default?", ECB WP 2749, Nov 2022 (added 2026-12-09 R680)
+- **Link:** [ecb.europa.eu wp2749](https://ecb.europa.eu/pub/pdf/scpwps/ecb.wp2749~662d83a55a.de.pdf) (opened 2026-12-09 R680 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** Cox hazard models and VAR (3-12 month horizons) show a volatility-based distress indicator predicts firm default better than EDF out of sample. Controls include OIS, Eurostoxx, credit spreads, VIX; no FX series.
+- **Relevance:** **None** for an item (no exchange-rate outcome; monthly/quarterly horizons). **Status:** VERIFIED (summary-based).
+
+### Alhambra Partners blog on dollar strength and US vehicle sales mix, c. Aug 2016 (added 2026-12-09 R680)
+- **Link:** [alhambrapartners.com ?p=39923](https://alhambrapartners.com/?p=39923) (opened 2026-12-09 R680 via web-fetch, stored copy; undated, author not shown).
+- **Design/finding:** descriptive BEA vehicle-sales/import-share charts; dollar -> import mix, wrong direction; no test, no EUR/USD.
+- **Relevance:** **None** for an item. **Status:** VERIFIED (commentary).
