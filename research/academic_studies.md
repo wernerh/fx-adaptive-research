@@ -3375,3 +3375,18 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [wiredspace.wits.ac.za bitstream](https://wiredspace.wits.ac.za/bitstreams/37c744e3-90c8-43cd-9fc2-6654f55ecc99/download) (opened 2026-12-09 R677 via web-fetch, stored copy; model-extracted summary).
 - **Design/finding:** daily 2016-11-01..2024-10-31 (non-trading days interpolated), USD/BRL, USD/ZAR and ICE Sugar No. 11; in-sample Granger causality. Verbatim: "we found that Granger-causality only runs in the direction from USDBRL to raw sugar futures prices". No causality from sugar to either currency; no EUR/USD, no OOS, no costs.
 - **Relevance:** **None** for an item (no sugar -> FX effect, EUR not included, in-sample only). **Status:** VERIFIED.
+
+### Celeny, Maréchal, Rousselot, Mermoud, Humbert, "Prioritizing Investments in Cybersecurity: Empirical Evidence from an Event Study on the Determinants of Cyberattack Costs", arXiv 2402.04773v1, 8 Feb 2024 (added 2026-12-09 R678)
+- **Link:** [arxiv.org/pdf/2402.04773v1](https://arxiv.org/pdf/2402.04773v1.pdf) (opened 2026-12-09 R678 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** 167 cyber-incident events on 73 listed firms 2012-2022; Fama-French CARs, in-sample. Verbatim: "the previously claimed significance of abnormal returns vanishes" once event-induced variance and cross-correlation are handled. No exchange rates, no OOS, no trading costs.
+- **Relevance:** **None** for an item (equities only, no FX). **Status:** VERIFIED.
+
+### Lambert, "What Happens When a Primary FX Venue Goes Offline?", The Full FX, 4 Oct 2023 (added 2026-12-09 R678)
+- **Link:** [thefullfx.com](https://thefullfx.com/what-happens-when-a-primary-fx-venue-goes-offline/) (opened 2026-12-09 R678 via web-fetch; model-extracted summary). Summarises a BofA e-FX note on the 25 Jul 2023 EBS New York outage (underlying report not opened, UNVERIFIED).
+- **Design/finding:** descriptive, one event. EUR/USD 1m top-of-book spreads "50% wider through the outage period"; no direction, no statistical test, no lagged returns, no OOS. Verbatim: "The immediate widening of EUR/USD suggests more immediate uncertainty around EUR/USD fair value".
+- **Relevance:** **None** for an item (liquidity only, single event, no direction). **Status:** VERIFIED (trade-press page).
+
+### Kerssenfischer, Helmus, "Outages in sovereign bond markets", ECB Working Paper 2944 (added 2026-12-09 R678)
+- **Link:** [ecb.europa.eu wp2944](https://ecb.europa.eu/pub/pdf/scpwps/ecb.wp2944~5cc218150b.en.pdf) (opened 2026-12-09 R678 via web-fetch, first 100k chars of stored copy; model-extracted summary).
+- **Design/finding:** Eurex outages (14 Apr, 1 Jul 2020) and CME outage (26 Feb 2019) on euro-area bond markets; liquidity/pricing effects; CME outage "barely affects the euro area bond futures". No FX, no EUR/USD.
+- **Relevance:** **None** for an item (bonds only). **Status:** VERIFIED (part read).

@@ -8934,3 +8934,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R678 (not an item; no item added)
+- 2026-12-09 R678 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "cyber" 0, "outage" 0 hits. Angles: (a) cyberattack announcements ->
+  later EUR/USD; (b) FX venue outages (EBS/CME/Refinitiv) -> EUR/USD direction. Two standard searches. (a) Opened Celeny et al.
+  arXiv 2402.04773 (equity CARs, significance vanishes after variance adjustment, no FX); Swiss CYD Campus SSRN 5643114 link
+  redirected to a landing page, not read (UNVERIFIED, not cited). (b) Opened The Full FX 4 Oct 2023 (BofA note on 25 Jul 2023
+  EBS outage: EUR/USD spreads ~50% wider, no direction/test) and ECB WP 2944 (bond-market outages, no FX). Outages are rare,
+  unscheduled events, below the power floor even if a signed effect existed. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
