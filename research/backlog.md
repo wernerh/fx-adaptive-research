@@ -8945,3 +8945,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   unscheduled events, below the power floor even if a signed effect existed. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R679 (not an item; no item added)
+- 2026-12-09 R679 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Barclay" 0, "SWIFT" 0, "airline" 0 hits; CFTC/COT positioning already
+  logged. Angles: (a) currency-speculator (hedge-fund) positioning/unwinding -> next-week EUR/USD; (b) Swift euro payment share
+  -> later EUR/USD. Two standard searches. (a) Opened Kremens "Positioning Risk" 2020 (COT positions predict currency equity
+  beta, not returns; contrarian return only after S&P week < -3%, too rare on dev for the power floor; unconditional ~0).
+  NBER w15698 hit already referenced. (b) Opened ECB Economic Bulletin 2/2024 box (Swift euro share is monthly, broken by the
+  2023 ISO 20022 migration, no FX analysis). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

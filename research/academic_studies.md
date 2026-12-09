@@ -3390,3 +3390,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ecb.europa.eu wp2944](https://ecb.europa.eu/pub/pdf/scpwps/ecb.wp2944~5cc218150b.en.pdf) (opened 2026-12-09 R678 via web-fetch, first 100k chars of stored copy; model-extracted summary).
 - **Design/finding:** Eurex outages (14 Apr, 1 Jul 2020) and CME outage (26 Feb 2019) on euro-area bond markets; liquidity/pricing effects; CME outage "barely affects the euro area bond futures". No FX, no EUR/USD.
 - **Relevance:** **None** for an item (bonds only). **Status:** VERIFIED (part read).
+
+### Kremens, "Positioning Risk", University of Washington working draft, 25 Jun 2020 (added 2026-12-09 R679)
+- **Link:** [wu.ac.at VSFX 2020 PDF](https://www.wu.ac.at/fileadmin/wu/d/ri/isk/VSFX_2020/2_1a_Kremens_Speculator_Risk_20200625.pdf) (opened 2026-12-09 R679 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** CFTC weekly COT positions (CME currency futures, 2006-2017), eight USD crosses incl. EUR. Hedge-fund positioning predicts next-week currency beta to the S&P 500 (post-crisis), not returns. A contrarian strategy against hedge-fund unwinding earns ~30-39 bps/week only conditional on a prior S&P week below -3%; "Unconditionally, returns are close to zero" (summary). Costs: forwards at bid/ask.
+- **Relevance:** **None** for an item: cross-sectional 8-currency portfolio, unconditional return ~0, and the conditional trigger (S&P week < -3%) occurs too rarely on dev 2015-2020 to clear the R090 power floor. **Status:** VERIFIED (summary-based).
+
+### Furtuna, Papsdorf, Polo Friz, Testi, "The euro as a global currency: a payments perspective", ECB Economic Bulletin 2/2024, Box, 21 Mar 2024 (added 2026-12-09 R679)
+- **Link:** [ecb.europa.eu ebbox202402_07](https://www.ecb.europa.eu/pub/economic-bulletin/focus/2024/html/ecb.ebbox202402_07~4279fee463.en.html) (opened 2026-12-09 R679 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** monthly Swift payment-message currency shares (MT103/MT202) vs T2 data. Euro share fell after March 2023 mainly due to the T2-T2S/ISO 20022 migration, not lower euro use; "single indicators based on payment traffic need to be interpreted with caution". No exchange-rate analysis.
+- **Relevance:** **None** for an item (no EUR/USD return link; series has a structural break and is monthly). **Status:** VERIFIED.
