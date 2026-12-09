@@ -3410,3 +3410,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [alhambrapartners.com ?p=39923](https://alhambrapartners.com/?p=39923) (opened 2026-12-09 R680 via web-fetch, stored copy; undated, author not shown).
 - **Design/finding:** descriptive BEA vehicle-sales/import-share charts; dollar -> import mix, wrong direction; no test, no EUR/USD.
 - **Relevance:** **None** for an item. **Status:** VERIFIED (commentary).
+
+### Weiss, "De-Dollarization? Diversification? Exploring Central Bank Gold Purchases and the Dollar's Role in International Reserves", FRB IFDP 1420, Sep 2025 (added 2026-12-09 R681)
+- **Link:** [federalreserve.gov ifdp1420.pdf](https://www.federalreserve.gov/econres/ifdp/files/ifdp1420.pdf) (opened 2026-12-09 R681 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** annual country panel 2012-2023 (1,586 obs., country and year FE); "gold reserve accumulation is generally not associated with de-dollarization of international reserves at the country level". Exchange-rate appreciation appears only as a control; no FX return forecast, no EUR/USD, no OOS/costs.
+- **Relevance:** **None** for an item (annual, no exchange-rate outcome). **Status:** VERIFIED (summary-based).
+
+### Seeking Alpha news (M. L. Correa) citing BCA Research, "The USD:EUR tracks the Mag 7, a fall in one means a fall in the other", 3 Apr 2025 (added 2026-12-09 R681)
+- **Link:** [seekingalpha.com news 4428580](https://seekingalpha.com/news/4428580-the-usd-eur-tracks-the-mag-7-a-fall-in-one-means-a-fall-in-the-other-bca-research) (opened 2026-12-09 R681 via web-fetch).
+- **Design/finding:** commentary on co-movement of USD/EUR and Magnificent Seven stocks; no lead/lag, no sample, no test, no OOS/costs.
+- **Relevance:** **None** for an item (contemporaneous commentary). **Status:** VERIFIED (commentary).

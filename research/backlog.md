@@ -8967,3 +8967,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R681 (not an item; no item added)
+- 2026-12-09 R681 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "gold purchas" 0, "megacap" 0, "Magnificent" 0; "central bank gold" was
+  checked at R615 (0) but not searched. Angles: (a) central-bank gold purchases -> later EUR/USD; (b) Magnificent Seven / mega-cap
+  tech returns -> next-day EUR/USD. Two standard searches. (a) Opened Weiss FRB IFDP 1420 (annual panel, gold buying not linked to
+  de-dollarization, no FX return forecast). Other hits (BIS speech Oct 2026, ECB IRE box 2025, preprints.org, PMC, City
+  NAJFE, IMF 2016 WP) not opened, not cited. (b) Opened Seeking Alpha/BCA 3 Apr 2025 (co-movement commentary, no lead/lag or
+  test). ING THINK FX Daily Jul 2024, FXStreet, Benzinga, StoneX, Sherwood hits are commentary, not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed (statsmodels re-installed). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
