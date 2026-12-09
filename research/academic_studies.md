@@ -3325,3 +3325,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [BIS WP 1042](https://www.bis.org/publ/work1042.pdf) (opened 2026-12-09 R672 via web-fetch, stored copy; model-extracted summary).
 - **Design/finding:** bond portfolio flows predict later EME currency returns vs USD. Verbatim: "EME currencies tend to depreciate following large bond outflows, while they tend to appreciate following inflows." The page states the relationship "is not present for advanced economy currencies". No money-market-fund flows (the search angle); no EUR/USD estimate.
 - **Relevance:** **None** for an item (EME only; explicitly absent for advanced-economy currencies such as EUR; flow data not in the repo). **Status:** VERIFIED (web page summary; tables not checked by hand).
+
+### Bor & Dagistan, "The impact of fluctuating international fertiliser prices and exchange rates on domestic fertiliser prices in Türkiye", Agricultural Economics (Czech) 70(1) 2024 (added 2026-12-09 R673)
+- **Link:** [IDEAS page](https://ideas.repec.org/a/caa/jnlage/v70y2024i1id308-2023-agricecon.html), DOI 10.17221/308/2023-AGRICECON (opened 2026-12-09 R673 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** monthly Jan 2011 - Sep 2022; TRY/USD and international fertiliser prices -> Turkish domestic fertiliser prices (FX -> fertiliser, not the reverse). No EUR/USD, no return predictability, no out-of-sample test, no costs.
+- **Relevance:** **None** for an item (wrong direction and currency; monthly, below the R090 power floor). **Status:** VERIFIED (abstract page summary).
+
+### Jeanneret & Sokolovski, "Commodity Prices and Currencies", WP dated 10 Sep 2023 (added 2026-12-09 R673)
+- **Link:** [WU VSFX 2021 PDF](https://www.wu.ac.at/fileadmin/wu/d/ri/isk/VSFX_2021/Papers/20230910_Commodity_Prices_and_Currencies_Jeanneret_Sokolovski_SSRNlink.pdf) (opened 2026-12-09 R673 via web-fetch, stored copy, first 100k of 179k characters read; model-extracted summary).
+- **Design/finding:** monthly changes in a country's commodity-export price index predict its currency vs USD one month ahead, with out-of-sample R² vs random walk; the effect sits in nine commodity currencies (AUD, BRL, CAD, MXN, NZD, NOK, PEN, RUB, ZAR), not EUR. Soft commodities (cocoa/coffee, the search angle) are not named separately. Costs not found in the part read.
+- **Relevance:** **None** for an item (EUR is not a commodity currency in the paper; monthly, below the R090 power floor). **Status:** VERIFIED (partial read, as stated).
