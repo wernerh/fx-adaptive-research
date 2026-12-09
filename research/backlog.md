@@ -9000,3 +9000,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   theses, news) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed (statsmodels re-installed). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R684 (not an item; no item added)
+- 2026-12-09 R684 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "ECB SAFE" 0, "access to finance" 0, "REIT" 0, "real estate" 0 hits.
+  Angles: (a) ECB SAFE survey releases -> EUR/USD; (b) real-estate / REIT equity returns -> next-day EUR/USD. Two standard searches.
+  (a) Opened ECB SAFE landing page (quarterly firm survey, no FX content; ~4 events/yr, below the R090 power floor). Other hits
+  (ECB press releases, Banque de France copies) not opened, not cited. (b) Opened Ngo QREF 64 (2017) abstract page (USD
+  appreciation -> lower REIT returns; reverse direction, no FX forecast). Cambridge CRERC WP, JBS, Cornell, CORE hits are REIT-
+  return forecasting, not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

@@ -3440,3 +3440,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [umich.edu dinardo_hallock2002.pdf](https://public.websites.umich.edu/~jdinardo/Pubs/dinardo_hallock2002.pdf) (opened 2026-12-09 R683 via web-fetch, stored copy; model-extracted summary).
 - **Design/finding:** Event study of 36 major US strikes 1925-1937 on industry stock returns; strikes "had large, negative effects on industry stock value". No currency results, no formal OOS, no costs.
 - **Relevance:** **None** for an item (US equities 1925-37, no FX outcome). **Status:** VERIFIED (summary-based).
+
+### ECB, "Survey on the Access to Finance of Enterprises (SAFE)" landing page (added 2026-12-09 R684)
+- **Link:** [ecb.europa.eu SAFE](https://ecb.europa.eu/stats/ecb_surveys/safe/html/index.en.html) (opened 2026-12-09 R684 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** Euro-area firm survey on financing needs/access and price/inflation expectations; "conducted every quarter as of 2024 Q1 (formerly every six months)". No exchange-rate or market-reaction content.
+- **Relevance:** **None** for an item (no FX evidence; ~4 releases a year, far below the R090 power floor). **Status:** VERIFIED (primary page, summary-based).
+
+### Ngo, "Exchange rate exposure of REITs", Quarterly Review of Economics and Finance 64, 2017, pp. 249-258 (added 2026-12-09 R684)
+- **Link:** [EconPapers RePEc:eee:quaeco:v:64:y:2017:i:c:p:249-258](https://econpapers.repec.org/RePEc:eee:quaeco:v:64:y:2017:i:c:p:249-258), DOI 10.1016/j.qref.2016.09.002 (abstract page opened 2026-12-09 R684; model-extracted summary).
+- **Design/finding:** Reverse direction: "REITs returns are adversely affected by U.S. dollar appreciation" (equity REITs). No test of REIT returns predicting FX, no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for an item (wrong direction, no FX forecast). **Status:** abstract only.
