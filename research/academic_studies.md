@@ -3288,3 +3288,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** bank FX commentary, not research. Verbatim: "EUR/USD has moved smartly higher on the back of the Trump-Putin story." No statistical test, no event sample, no measured lag or drift; forecasts only ("we expect the current rally to continue until at least the end of the week").
 - **Relevance:** **None** for an item (single-episode commentary; ceasefire/peace headlines are unscheduled, few and not timestamped in any repo source, far below the R090 power floor). **Status:** VERIFIED (as commentary, not evidence).
 - Search for German fiscal package / debt-brake announcement -> EUR/USD: Kiel Institute policy brief (Farzad; PDF redirected to kielinstitut.de, fetch permission not answered in time) **UNVERIFIED, not opened**; other hits (CFA Institute blog, Russell Investments, ABN AMRO, Morningstar news) are commentary, not opened. Not cited.
+
+### Curcuru, Thomas, Warnock & Wongswan, "Uncovered Equity Parity and Rebalancing in International Portfolios", Federal Reserve Board IFDP 1103, May 2014 (added 2026-12-09 R669)
+- **Link:** [Federal Reserve IFDP 1103](https://www.federalreserve.gov/pubs/ifdp/2014/1103/ifdp1103.htm) (opened 2026-12-09 R669 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** monthly estimated US investor positions in 42 foreign equity markets (Bertaut-Tryon), 1990-2010, euro area from 1999. Contemporaneous flow/FX correlation for the euro -0.006. Full-sample future-return tests: verbatim, "U.S. investors' reallocations are not associated with future currency appreciations or depreciations." No out-of-sample test, no costs.
+- **Relevance:** **None** for an item (published null for US equity reallocation -> later currency returns incl. the euro; monthly, below the R090 power floor). **Status:** VERIFIED (web page summary; tables not checked by hand).
+- Other hits for fund flows -> FX (NBER w9080, w19963, Minneapolis Fed "elephants" slides, Springer 10.1007/s11079-017-9469-5 already logged, Fu JMP) not opened this run. Not cited.
+
+### IATA Sustainability & Economics, "The Jet Fuel Shock: Regional Prices and Currencies", Chart of the Week, 28 Aug 2026 (added 2026-12-09 R669)
+- **Link:** [IATA Chart of the Week](https://www.iata.org/en/iata-repository/publications/economic-reports/the-jet-fuel-shock-regional-prices-and-currencies/) (opened 2026-12-09 R669 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** descriptive chart; FX changes amplified or reduced local-currency jet-fuel cost increases. Verbatim: "In the euro area, a stronger euro helped reduce the increase to 118%." Direction is FX -> fuel costs, not fuel/air traffic -> FX. No test, no lag, no costs.
+- **Relevance:** **None** for an item (wrong causal direction; no predictive evidence; oil -> EUR/USD family already logged). **Status:** VERIFIED (as commentary, not evidence).
