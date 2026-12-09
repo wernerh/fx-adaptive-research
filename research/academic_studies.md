@@ -3355,3 +3355,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [poundsterlinglive.com](https://www.poundsterlinglive.com/eurusd/17355-euro-stranded-by-a-dwindling-rhine) (opened 2026-12-09 R675 via web-fetch; model-extracted summary).
 - **Design/finding:** news commentary quoting analysts on low Rhine water and the euro; no regression or lagged test. Verbatim analyst quote: "Growth concerns in Euro-area, energy woes and hawkish Fed are restraining EUR's up move." Kiel Institute working paper on low Rhine water and economic activity found in search but not opened (fetch not permitted): UNVERIFIED.
 - **Relevance:** **None** for an item (commentary, one episode). **Status:** VERIFIED (news page).
+
+### Pincheira Brown & Hardy, "Forecasting Aluminum Prices with Commodity Currencies", MPRA Paper 97005, Nov 2019 (added 2026-12-09 R676)
+- **Link:** [mpra.ub.uni-muenchen.de MPRA_paper_97005.pdf](https://mpra.ub.uni-muenchen.de/97005/1/MPRA_paper_97005.pdf) (opened 2026-12-09 R676 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** quarterly (end-of-quarter daily closes); AUD, CAD, CLP, NZD, ZAR vs USD predicting LME aluminium spot and 3/15/27-month futures; Clark-McCracken ENCNEW, OOS R2, directional accuracy. Direction is FX -> metal, not metal -> FX. Verbatim: "exchange rates of some commodity exporter countries have the ability to predict the price of spot and future contracts". No EUR/USD, no trading test, no costs.
+- **Relevance:** **None** for an item (wrong direction, EUR not included, quarterly, below the R090 power floor). **Status:** VERIFIED.
+
+### GMK Center / Argus Media news, "Euro/dollar parity may help hot-rolled steel prices stabilization" (V. Kolisnichenko, 14 Jul 2022) (added 2026-12-09 R676)
+- **Link:** [gmk.center](https://gmk.center/en/news/argusmedia-euro-dollar-parity-may-help-hot-rolled-steel-prices-stabilization/) (opened 2026-12-09 R676 via web-fetch; model-extracted summary).
+- **Design/finding:** market commentary, no statistical test. Verbatim: "Euro/dollar exchange rate parity could help European flat steel prices reach bottom and then stabilize". Direction is FX -> steel; one episode.
+- **Relevance:** **None** for an item (commentary, wrong direction). **Status:** VERIFIED (news page).
