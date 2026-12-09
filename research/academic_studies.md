@@ -3315,3 +3315,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** monthly G10 panel (EUR included), Sep 2012 - May 2025. Consensus 24-month FX forecasts at t predict funds' and non-dealer banks' spot/forward USD purchases at t+1; the paper models dollar demand (flows), not exchange-rate returns. No EUR/USD return-predictability test, no out-of-sample test, no costs. Nothing on share buybacks (the search angle).
 - **Relevance:** **None** for an item (predicts flows, not signed EUR/USD returns; monthly, below the R090 power floor; survey-forecast data not in the repo). **Status:** VERIFIED (web page summary; tables not checked by hand).
 - **Lithium angle (R671):** one standard search ("lithium price predict exchange rate EUR/USD study") returned only crypto-token converter pages (a token named "Lithium"), no study. Nothing opened; nothing to cite.
+
+### Foroni & Schroeder, "Using corporate earnings calls to forecast euro area labour demand", ECB Economic Bulletin 2/2025, Box 4, 20 Mar 2025 (added 2026-12-09 R672)
+- **Link:** [ECB box](https://www.ecb.europa.eu//press/economic-bulletin/focus/2025/html/ecb.ebbox202502_04~3283f1bc62.en.html) (opened 2026-12-09 R672 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** MIDAS regressions forecasting the euro area job vacancy rate from earnings-call text, with Indeed job postings (from 2018) as an alternative labour-demand indicator. Nothing on exchange rates, EUR/USD returns, out-of-sample trading tests or costs.
+- **Relevance:** **None** for an item (labour-market nowcast only; Indeed data start 2018, so dev 2016-2020 would be mostly uncovered; no FX link). **Status:** VERIFIED (web page summary).
+
+### Hördahl & Valente, "Emerging market bond flows and exchange rate returns", BIS Working Paper 1042, 28 Sep 2022 (added 2026-12-09 R672)
+- **Link:** [BIS WP 1042](https://www.bis.org/publ/work1042.pdf) (opened 2026-12-09 R672 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** bond portfolio flows predict later EME currency returns vs USD. Verbatim: "EME currencies tend to depreciate following large bond outflows, while they tend to appreciate following inflows." The page states the relationship "is not present for advanced economy currencies". No money-market-fund flows (the search angle); no EUR/USD estimate.
+- **Relevance:** **None** for an item (EME only; explicitly absent for advanced-economy currencies such as EUR; flow data not in the repo). **Status:** VERIFIED (web page summary; tables not checked by hand).
