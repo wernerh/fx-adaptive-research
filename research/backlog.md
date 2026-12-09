@@ -8979,3 +8979,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed (statsmodels re-installed). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R682 (not an item; no item added)
+- 2026-12-09 R682 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "wind power" 0, "Lagarde speech" 0 hits. Angles: (a) European wind
+  power / electricity output -> later EUR/USD; (b) inter-meeting ECB speeches/interviews -> post-event EUR/USD drift. Two
+  standard searches. (a) Opened Tate EUR MSc thesis 2022 (wind -> power-price volatility, yearly panel, no FX). Other hits
+  (arXiv 2005.08005, 2208.14650, MPRA 102314, theses) are electricity-price papers, not opened, not cited. (b) Opened Istrefi-
+  Odendahl-Sestieri ECB Blog 24 Sep 2026 (EA-CED database; intraday reactions to speeches as large as to meetings; no EUR/USD
+  result, no drift, no OOS/costs). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

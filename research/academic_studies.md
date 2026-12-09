@@ -3420,3 +3420,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [seekingalpha.com news 4428580](https://seekingalpha.com/news/4428580-the-usd-eur-tracks-the-mag-7-a-fall-in-one-means-a-fall-in-the-other-bca-research) (opened 2026-12-09 R681 via web-fetch).
 - **Design/finding:** commentary on co-movement of USD/EUR and Magnificent Seven stocks; no lead/lag, no sample, no test, no OOS/costs.
 - **Relevance:** **None** for an item (contemporaneous commentary). **Status:** VERIFIED (commentary).
+
+### Istrefi, Odendahl, Sestieri, "How policymakers' speeches and interviews move markets", ECB Blog, 24 Sep 2026 (added 2026-12-09 R682)
+- **Link:** [ecb.europa.eu blog20260924](https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260924~3240af33dc.en.html) (opened 2026-12-09 R682 via web-fetch, stored copy; model-extracted summary).
+- **Design/finding:** Euro Area Communication Event Study Database (EA-CED): 304 formal announcements and ~5,000 inter-meeting speeches/interviews (ECB President, Executive Board, four large NCB heads), 1999-early 2024. Reactions measured in narrow intraday windows (15 min either side; 90 min for speeches). "the market reaction to inter-meeting communication events is often as large as the reaction" to formal announcements. EUR/USD is in the dataset but the post reports no EUR/USD result; no post-event drift test, no OOS, no costs.
+- **Relevance:** **None** for an item (contemporaneous reaction only, no signed lagged EUR/USD effect; speech direction would need a tone/surprise measure the repo does not have). **Status:** VERIFIED (summary-based).
+
+### Tate, "Winds of Change. An analysis on the initial integration of wind power on price volatility in European energy markets", MSc thesis, Erasmus University Rotterdam, 2022 (added 2026-12-09 R682)
+- **Link:** [thesis.eur.nl 61940](https://thesis.eur.nl/pub/61940/Samuel-Tate-Thesis.pdf) (opened 2026-12-09 R682 via web-fetch; model-extracted summary).
+- **Design/finding:** 12 European countries 2015-2019, yearly panel (60 obs.), fixed effects: "Volatility in wind power is not found to be significant in affecting volatility of Day-ahead prices". No exchange-rate series.
+- **Relevance:** **None** for an item (no FX outcome). **Status:** VERIFIED (summary-based).
