@@ -8811,3 +8811,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; facility/discount-rate events rare, below the R090 power floor).
   pytest 464 passed. 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-09 R667 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: Halloween, HICP, flash PMI, Nikkei, Bundesbank, Brexit, quarter-end, carry,
+  DXY, rate differential, intraday momentum, Good Friday, sight deposits, futures roll, sovereign wealth, turn-of-month, TARGET
+  holiday, Financial Stability Review, WEO, Eurogroup, G7/G20, Treasury FX report, GDPNow, NFCI, OFR, Cleveland Fed already logged;
+  "financial stress index" 0 and "inflation nowcast" 0 hits. Angles: (a) financial stress / conditions index -> next-week EUR/USD;
+  (b) inflation-nowcast surprises -> EUR/USD drift. Two standard searches. (a) Opened Fossati-Lu UAlberta WP 2025-06 (NFCI ->
+  weekly FX: OLS ~0, OOS point forecasts no better than random walk, EUR RMSE ratio 1.01). (b) Opened Norges Bank Staff Memo 5/2026
+  (US CPI surprise -> EUR/USD falls at release, persistent; contemporaneous, no drift magnitude). Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; (a) is a published null for mean returns incl. EUR; (b) is an
+  at-release effect already covered by the release-time calendar work). pytest 464 passed. 0 trials used (dev 262, val 9, total
+  271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
