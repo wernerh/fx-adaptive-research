@@ -9313,3 +9313,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R708 (not an item; no item added)
+- 2026-12-10 R708 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "koruna" 2 (keyword-check mentions only), "sensex" 1 (R-era hit list,
+  not opened). Angles: (a) Czech koruna / CNB interventions -> next-day EUR/USD; (b) Indian equity (Sensex) returns -> EUR/USD
+  London session. Two standard searches. (a) Opened Égert-Komárek CNB WP 7/2005 abstract: daily CZK/EUR interventions 1997-2002,
+  event study/GARCH, no EUR/USD, no OOS/costs. (b) Opened Narula-Dawar-Sehgal CSEFA 113B 2024 abstract: monthly 2011-2020
+  regression of Sensex on FX (wrong direction), no causality/OOS/costs. Other hits (BIS papers 24g/24l, BIS WP 172, NBER w16044,
+  CNB WP 2014/07, CUNI thesis, Polit. ekon. 2014, Business Today, Calcutta Univ., arXiv 2112.08071, Scribd) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

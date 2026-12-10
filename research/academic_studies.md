@@ -3680,3 +3680,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS](https://ideas.repec.org/a/krk/ientre/v5y2019i3p35-47.html) (abstract page opened 2026-12-10 R707).
 - **Design/finding:** 1981-2017 secondary data, Granger causality between IDR and world CPO price: "no causality". No EUR/USD, no OOS, no costs.
 - **Relevance:** **None** (IDR only, null result; no palm oil -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
+
+### Égert & Komárek, "Foreign exchange interventions and interest rate policy in the Czech Republic: Hand in glove?", CNB Working Paper 7/2005 (added 2026-12-10 R708)
+- **Link:** [CNB abstract page](https://www.cnb.cz/en/economic-research/research-publications/cnb-working-paper-series/Foreign-exchange-interventions-and-interest-rate-policy-in-the-Czech-Republic-Hand-in-glove-00001) (opened 2026-12-10 R708).
+- **Design/finding:** daily official CNB interventions 1997-2002, event study and GARCH on CZK vs EUR (DEM before 1999), effects up to 60 days. No USD or EUR/USD, no OOS, no costs.
+- **Relevance:** **None** (EUR/CZK only, pre-dev sample; no CZK -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
+
+### Narula, Dawar & Sehgal, "Impact of Global Currencies on the Sustainability of the Indian Stock Market", Contemporary Studies in Economic and Financial Analysis 113B, 57-74, 2024 (added 2026-12-10 R708)
+- **Link:** [IDEAS](https://ideas.repec.org/h/eme/csefzz/s1569-37592024000113b005.html) (abstract page opened 2026-12-10 R708).
+- **Design/finding:** monthly 2011-2020 multiple regression (Excel) of Sensex/Nifty on USD, EUR, JPY rates and inflation; direction reversed (FX -> stocks), quote basis unclear, no causality test, no OOS, no costs.
+- **Relevance:** **None** (monthly, wrong direction; no Sensex -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
