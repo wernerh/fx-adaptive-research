@@ -3520,3 +3520,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ncbi.nlm.nih.gov/pmc/articles/PMC8700969](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700969/), DOI 10.3390/e23121696 (page opened 2026-12-10 R691; model-extracted summary).
 - **Design/finding:** daily IMF rates vs SDR, 30 currencies, 2007-2019; transfer-entropy networks, centrality/PageRank. Descriptive only: "The debt crisis has damaged the Euro's position in the global foreign exchange market". No forecast, no OOS, no trading rule, no costs.
 - **Relevance:** **None** for an item (no signed, lagged EUR/USD return evidence). **Status:** VERIFIED (page opened, summary-based).
+
+### Clarida (2025), "The Real Lessons From the Plaza and Louvre Accords" (PIMCO insight, 1 May 2025; first in Financial Times 29 Apr 2025) (added 2026-12-10 R692)
+- **Link:** [pimco.com](https://www.pimco.com/gb/en/insights/the-real-lessons-from-the-plaza-and-louvre-accords) (page opened 2026-12-10 R692; model-extracted summary).
+- **Design/finding:** narrative commentary. Argues the 1985-87 dollar decline was driven mainly by Fed easing (about 12% -> 6%, Oct 1984 - Dec 1986), not coordinated intervention. No event study, no returns around announcements, no statistics, no OOS, no costs, no EUR/USD.
+- **Relevance:** **None** for an item (no signed, lagged EUR/USD evidence; "Mar-a-Lago accord" headlines are not a dated, countable event set). **Status:** VERIFIED (page opened, summary-based).
+
+### Yoldas (2024), "Monetary Policy and Exchange Rates during the Global Tightening", FEDS Notes, 10 May 2024 (added 2026-12-10 R692)
+- **Link:** [federalreserve.gov](https://www.federalreserve.gov/econres/notes/feds-notes/monetary-policy-and-exchange-rates-during-the-global-tightening-20240510.html) (page opened 2026-12-10 R692; model-extracted summary).
+- **Design/finding:** weekly FX changes regressed on same-week 2-year OIS differential changes (plus VIX, high-yield spread); the note says the regression "merely shows co-movement". EUR column: OIS differential 3.5 (p 0.00), adj. R2 0.10; with risk indicators 3.9, adj. R2 0.23. Contemporaneous only, in-sample rolling windows, no OOS, no costs.
+- **Relevance:** **None** for an item (contemporaneous; rate-differential -> EUR/USD family already covered). **Status:** VERIFIED (page opened, summary-based).

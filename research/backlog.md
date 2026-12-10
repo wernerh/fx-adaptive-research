@@ -9092,3 +9092,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R692 (not an item; no item added)
+- 2026-12-10 R692 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Plaza" 0, "Mar-a-Lago" 0, "EFFR" 0, "Global Financial Stability" 0
+  (semiannual, below power floor; not pursued); ~90 other candidates (sunshine, Ramadan, Halloween, QT, H.4.1, Bloomberg Dollar
+  index, Humphrey-Hawkins, real yield, breakeven, Polymarket, intraday momentum, ...) already had entries. Angles: (a) Plaza /
+  "Mar-a-Lago accord" coordinated-dollar headlines -> EUR/USD; (b) effective fed funds rate vs IORB / policy-rate pressure ->
+  next-day EUR/USD. Two standard searches. (a) Opened Clarida PIMCO 1 May 2025: narrative, no event study/test; other hits
+  (Advisor Perspectives, Investing.com) commentary, not opened, not cited. (b) Opened Yoldas FEDS Note 10 May 2024: weekly
+  contemporaneous OIS-differential co-movement, no lag/OOS/costs; other hits (Fed IFDP note 2017, Karnaukh) already logged; Chicago
+  Fed Letter 1994, FMG DP 54, eScholarship, AEA/AFA pages not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
