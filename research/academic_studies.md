@@ -3530,3 +3530,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [federalreserve.gov](https://www.federalreserve.gov/econres/notes/feds-notes/monetary-policy-and-exchange-rates-during-the-global-tightening-20240510.html) (page opened 2026-12-10 R692; model-extracted summary).
 - **Design/finding:** weekly FX changes regressed on same-week 2-year OIS differential changes (plus VIX, high-yield spread); the note says the regression "merely shows co-movement". EUR column: OIS differential 3.5 (p 0.00), adj. R2 0.10; with risk indicators 3.9, adj. R2 0.23. Contemporaneous only, in-sample rolling windows, no OOS, no costs.
 - **Relevance:** **None** for an item (contemporaneous; rate-differential -> EUR/USD family already covered). **Status:** VERIFIED (page opened, summary-based).
+
+### Ampudia, Formoso da Silva, Hesse, Pütz, Schobert, von Landesberger, Wohlert, "Central banks, debt managers, and specialness in the Bund repo market" (ECB Working Paper No 3259) (added 2026-12-10 R693)
+- **Link:** [ecb.europa.eu PDF](https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3259~ca31e19d1b.en.pdf) (opened 2026-12-10 R693; model-extracted summary of first ~100k characters, remainder not read).
+- **Design/finding:** daily ISIN-level Bund repo rates vs DFR, Jan 2015 - Dec 2024; effects of Eurosystem purchases/securities lending and German DMO repo operations on specialness (lagged t-1 regressors, outcome = repo rate). No exchange-rate outcome, no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for an item (no signed, lagged EUR/USD evidence). **Status:** VERIFIED (page opened, summary-based).
+
+### Kugler (2020), "The Short-Run Impact of SNB Sight Deposits on Exchange Rates: Results from Weekly Data 2015-2018" (WWZ Working Paper 2020/04, Univ. Basel) (added 2026-12-10 R693)
+- **Link:** [core.ac.uk PDF](https://core.ac.uk/download/294761712.pdf) (opened 2026-12-10 R693; model-extracted summary).
+- **Design/finding:** weekly GMM, EUR/CHF and USD/CHF on sight-deposit changes (intervention proxy), ~2015-2018; contemporaneous effect 0.41% per 1% sight-deposit rise (95% CI 0.25-0.56). The model *assumes* sight deposits do not affect EUR/USD (cross-equation restriction). In-sample only, no OOS, no costs. Sample dates inconsistent across sections.
+- **Relevance:** **None** for an item (EUR/USD effect assumed zero, not tested; contemporaneous). **Status:** VERIFIED (page opened, summary-based).

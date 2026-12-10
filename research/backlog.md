@@ -9105,3 +9105,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Fed Letter 1994, FMG DP 54, eScholarship, AEA/AFA pages not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R693 (not an item; no item added)
+- 2026-12-10 R693 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "specialness" 0, "Bund repo" 0, "GC pooling" 0, "securities lending" 0,
+  "Swiss National Bank" 1 (SNB 4, "sight deposit" 2); ~70 other candidates (Beige Book, blackout, TARGET2, Sentix, JOLTS, MOVE
+  index, cross-currency basis, Golden Week, Juneteenth, ...) already had entries. Angles: (a) Bund repo specialness / collateral
+  scarcity -> next-day EUR/USD; (b) weekly SNB sight-deposit changes (intervention proxy) -> next-week EUR/USD. Two standard
+  searches. (a) Opened ECB WP 3259 (Ampudia et al.): repo-rate outcome only, no FX. (b) Opened Kugler WWZ WP 2020/04: EUR/CHF,
+  USD/CHF contemporaneous; EUR/USD effect assumed zero, not tested. Other hits (ECB WP 3305, Bundesbank DP/research brief,
+  BoI Kugler slides, Newsquawk/investingLive/Saxo headlines) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
