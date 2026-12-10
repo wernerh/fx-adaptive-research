@@ -9044,3 +9044,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed (statsmodels re-installed). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R688 (not an item; no item added)
+- 2026-12-10 R688 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "CISS" 0, "euro area stress" 0, "TPI" 0, "fragmentation" 0 hits (many
+  other candidate keywords already had entries). Angles: (a) daily changes in the ECB CISS systemic-stress index -> next-day
+  EUR/USD; (b) ECB "transmission protection" (TPI / anti-fragmentation) announcement surprises -> later EUR/USD drift. Two
+  standard searches. (a) Opened Chavleishvili-Kremer AEA 2022 paper: CISS -> GDP/PMI only, FX vol is an input, no FX forecast;
+  ECB WP 2842 not fetched (UNVERIFIED). (b) Opened Grosse-Steffen-Lewis-Lhuissier BdF WP 1061 (Aug 2026): TP surprise -> euro
+  depreciation in appendix only, in-sample, no coefficients/OOS/costs; ~48 dev events, below power floor (lesson R090). Other hits
+  (FXStreet, ING THINK, Pound Sterling Live, EUI, ECB RB 2020) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

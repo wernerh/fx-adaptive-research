@@ -3475,3 +3475,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS/RePEc](https://ideas.repec.org/p/cpr/ceprdp/16611.html) (abstract page opened 2026-12-10 R687; model-extracted summary).
 - **Design/finding:** 32 markets, three decades, firm-level: higher FX volatility -> lower R&D, patents granted and citations. Patents are outcomes; no FX return forecast.
 - **Relevance:** **None** for an item (volatility -> innovation, low frequency, no EUR/USD prediction). **Status:** VERIFIED (abstract page, summary-based).
+
+### Chavleishvili & Kremer, "Measuring Systemic Financial Stress and its Risks for Growth", AEA 2022 preliminary paper (ECB) (added 2026-12-10 R688)
+- **Link:** [aeaweb.org](https://aeaweb.org/conference/2022/preliminary/paper/dkiB26EG) (paper opened 2026-12-10 R688; model-extracted summary, first ~100k chars). ECB WP 2842 PDF returned by search not fetched (permission timeout): **UNVERIFIED**.
+- **Design/finding:** builds the euro-area and US CISS (15 equally weighted stress components, incl. EUR/USD volatility as an input); links CISS to euro-area GDP growth and PMI with linear and quantile VARs. Exchange rates appear only as stress inputs, never as a forecast target.
+- **Relevance:** **None** for an item (no lagged CISS -> EUR/USD return test, no OOS/costs). **Status:** VERIFIED (paper opened, summary-based).
+
+### Grosse-Steffen, Lewis & Lhuissier, "The Missing Surprise: Transmission Protection in Central Bank Announcements", Banque de France WP 1061 (Aug 2026) (added 2026-12-10 R688)
+- **Link:** [banque-france.fr](https://www.banque-france.fr/system/files/2026-08/WP1061.pdf) (PDF opened 2026-12-10 R688; model-extracted summary, first ~100k chars).
+- **Design/finding:** 231 ECB announcements May 2002-Jan 2024; identifies a "transmission protection" (TP) surprise; daily local projections up to 50 days show multi-day drift in CDS spreads, equities and OIS. EUR/USD only in Online Appendix Fig. G.1 (TP surprise -> euro depreciation, FG surprise -> appreciation), no coefficients given; in-sample, no OOS/costs in the text read.
+- **Relevance:** **None** for an item: needs an intraday ECB surprise series not in the repo; ~8 ECB meetings/year (~48 on dev) is below the power floor of lesson R090; post-ECB drift angle already logged (Valentin 2023, R395). **Status:** VERIFIED (PDF opened, summary-based).
