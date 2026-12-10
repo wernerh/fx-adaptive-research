@@ -3560,3 +3560,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [fxstreet.com](https://www.fxstreet.com/amp/news/ecb-bulletin-recent-volatility-in-eur-exchange-rate-represents-source-of-uncertainty-201709210833) (opened 2026-12-10 R695; stored copy).
 - **Design/finding:** news summary of one ECB Economic Bulletin ("no new surprises"); no EUR/USD price data, no measured reaction, no test.
 - **Relevance:** **None** (commentary; no evidence that Economic Bulletin release days move or predict EUR/USD). **Status:** VERIFIED (page opened).
+
+### Elekdag & Tuuli (2023), "Weather shocks and exchange rate flexibility", Review of International Economics 31(5): 1793-1832, DOI 10.1111/roie.12692 (added 2026-12-10 R696)
+- **Link:** [IDEAS/RePEc abstract](https://ideas.repec.org/a/bla/reviec/v31y2023i5p1793-1832.html) (opened 2026-12-10 R696; abstract only, stored copy).
+- **Design/finding (abstract, paraphrased):** cross-country panel, mainly emerging/developing economies; temperature shocks lower medium-term real per-capita GDP growth, by about 1.4 pp per +1°C under pegs vs about 0.6 pp under flexible regimes; nominal depreciation supports real exports. Outcome is growth, not FX returns; no EUR/USD or USD-specific result, no lagged return/OOS/cost test.
+- **Relevance:** **None** (wrong outcome; no evidence that US winter storms / weather shocks predict EUR/USD). **Status:** VERIFIED (abstract page opened; full text UNVERIFIED).
+
+### FXStreet Insights Team / ING (Chris Turner), "EUR: China trade data clouds EUR/USD outlook" (7 Nov 2025) (added 2026-12-10 R696)
+- **Link:** [fxstreet.com](https://www.fxstreet.com/news/eur-china-trade-data-clouds-eur-usd-outlook-ing-202511070944) (opened 2026-12-10 R696).
+- **Design/finding:** one-release analyst commentary (weak Chinese exports -> fears of Chinese pressure on European markets); only EUR/USD price levels quoted (1.1470 low), no statistical test, no lagged return, no release-figure data.
+- **Relevance:** **None** (commentary; no evidence that China trade-data release days move or predict EUR/USD). **Status:** VERIFIED (page opened).
