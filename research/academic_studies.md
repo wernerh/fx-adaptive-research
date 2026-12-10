@@ -3660,3 +3660,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Riksbank PDF](https://www.riksbank.se/globalassets/media/rapporter/staff-memo/engelska/2020/forecasting-short-term-movements-in-the-swedish-krona.pdf) (opened 2026-12-10 R705; first 100k characters read).
 - **Design/finding:** month-end 1999-2019, recursive OOS forecasts of KIX2, EUR/SEK, USD/SEK from equity, volatility, oil and yield-curve factors. Verbatim: "random-walk remains the benchmark whose forecasting performance is difficult to beat"; best 1-month RMSE ratio 0.89 (DM p = 0.12, not significant). No EUR/USD target/predictor, no costs.
 - **Relevance:** **None** (monthly SEK forecasts; no EUR/USD lead-lag). **Status:** VERIFIED (PDF opened).
+
+### Juhro & Azwar, "FX Intervention Strategy and Exchange Rate Stability in Indonesia", Bank Indonesia WP/03/2021 (added 2026-12-10 R706)
+- **Link:** [BI PDF](https://www.bi.go.id/id/publikasi/kajian/Documents/FX_Intervention_Strategy_And_Exchange_Rate_Stability_In_Indonesia.pdf) (opened 2026-12-10 R706).
+- **Design/finding:** monthly Jan 2010 - Dec 2020 (132 obs); IV and ARDL estimates of spot and DNDF intervention on IDR/USD changes. Spot intervention significant, derivatives intervention not. Rupiah vs USD only; no EUR/USD or other-pair test, no predictive test of future rates, no OOS, no costs.
+- **Relevance:** **None** (IDR/USD, monthly, contemporaneous; no IDR -> EUR/USD evidence). **Status:** VERIFIED (PDF opened).
+
+### Ferrari, Kearns & Schrimpf, "Monetary policy's rising FX impact in the era of ultra-low rates", BIS WP 626, Apr 2017 (added 2026-12-10 R706)
+- **Link:** [BIS PDF](https://www.bis.org/publ/work626.pdf) (opened 2026-12-10 R706; summary page content read).
+- **Design/finding:** high-frequency announcement-window event study, seven major central banks, 2004-2015; FX impact of policy news grew over time and is larger near the lower bound. Contemporaneous windows only; no MAS/Singapore announcements, no lagged or next-day EUR/USD test, no OOS, no costs.
+- **Relevance:** **None** for the MAS angle (no MAS events; contemporaneous only). **Status:** VERIFIED (PDF opened).

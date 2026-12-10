@@ -9286,3 +9286,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; SEK studies target SEK and report near-random OOS; no NZD ->
   EUR/USD study found). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
   (protocol: once).
+
+### Refill note R706 (not an item; no item added)
+- 2026-12-10 R706 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "singapore dollar" 0, "rupiah" 0; other candidates (Thanksgiving, Mexican
+  peso/MXN, Taiwan/TWD, yuan fixing/CNH, index rebalancing, WMR fix, quarter-end, TGA) already had entries. Angles: (a) MAS
+  (Singapore) monetary-policy statements -> next-day EUR/USD; (b) Bank Indonesia FX intervention / rupiah moves -> next-day EUR/USD.
+  Two standard searches. (a) Opened Ferrari-Kearns-Schrimpf BIS WP 626 (2017): contemporaneous high-frequency windows for seven
+  major central banks, no MAS events, no lagged EUR/USD test. (b) Opened Juhro-Azwar BI WP/03/2021: monthly IDR/USD intervention
+  effects, no other-pair or predictive test, no OOS/costs. Other hits (Bundesbank MR Jan 2026, UChicago MA thesis, DIW copy,
+  CME/Econoday calendars, BIS papers 73m/24o, BI press releases, FXStreet/tradingeconomics/IFG/Unair pages) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; MAS statements are ~2-4 events/yr, below the R090 power
+  floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
