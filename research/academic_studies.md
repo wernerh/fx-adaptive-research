@@ -3670,3 +3670,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [BIS PDF](https://www.bis.org/publ/work626.pdf) (opened 2026-12-10 R706; summary page content read).
 - **Design/finding:** high-frequency announcement-window event study, seven major central banks, 2004-2015; FX impact of policy news grew over time and is larger near the lower bound. Contemporaneous windows only; no MAS/Singapore announcements, no lagged or next-day EUR/USD test, no OOS, no costs.
 - **Relevance:** **None** for the MAS angle (no MAS events; contemporaneous only). **Status:** VERIFIED (PDF opened).
+
+### Umezaki, "The Malaysian Economy after the Global Financial Crisis: International Capital Flows, Exchange Rates, and Policy Responses", MOF Japan Public Policy Review 15(1), Jul 2019 (added 2026-12-10 R707)
+- **Link:** [MOF PDF](https://www.mof.go.jp/english/pri/publication/pp_review/ppr15_01_04.pdf) (opened 2026-12-10 R707).
+- **Design/finding:** narrative and descriptive analysis of MYR/USD 2008Q3-2018Q2 (mostly quarterly BoP data, some daily FX/oil); correlations only (e.g. oil vs ringgit about -0.81); BNM intervention and 2016 NDF rules credited with stabilising the ringgit. No EUR/USD, no predictive test, no OOS, no costs.
+- **Relevance:** **None** (MYR/USD, descriptive; no MYR -> EUR/USD evidence). **Status:** VERIFIED (PDF opened).
+
+### Lee & Huruta, "The nexus between Indonesia's exchange rate and the world crude palm oil price", International Entrepreneurship Review 5(3), 35-47, 2019 (added 2026-12-10 R707)
+- **Link:** [IDEAS](https://ideas.repec.org/a/krk/ientre/v5y2019i3p35-47.html) (abstract page opened 2026-12-10 R707).
+- **Design/finding:** 1981-2017 secondary data, Granger causality between IDR and world CPO price: "no causality". No EUR/USD, no OOS, no costs.
+- **Relevance:** **None** (IDR only, null result; no palm oil -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).

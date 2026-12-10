@@ -9299,3 +9299,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; MAS statements are ~2-4 events/yr, below the R090 power
   floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R707 (not an item; no item added)
+- 2026-12-10 R707 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "ringgit" 1 (R703 keyword-check mention only), "palm oil" 0; other
+  candidates (forint, lira, zloty, rand, baht, bitcoin, copper, cocoa, nickel, lithium) already had entries. Angles: (a) Malaysian
+  ringgit / Bank Negara Malaysia intervention -> next-day EUR/USD; (b) crude palm oil price moves -> next-day EUR/USD. Three
+  standard searches. (a) Opened Umezaki, MOF Japan Public Policy Review 15(1) 2019: MYR/USD after the GFC, mostly quarterly, 2008Q3-
+  2018Q2, descriptive correlations only, no EUR/USD, no predictive test, no OOS/costs. A forint search returned MNB WP 2009/3
+  (Frömmel-Kiss M.-Pintér), already logged at R-era note (backlog line ~5652); not re-added. (b) Opened Lee-Huruta, International
+  Entrepreneurship Review 5(3) 2019 (IDEAS page): IDR vs world CPO price 1981-2017, Granger tests find "no causality", no EUR/USD,
+  no OOS/costs. Other hits (BNM pages, news items, Hassan PDF, dergipark/IPB/UPO/erudit/MPRA PDFs) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
