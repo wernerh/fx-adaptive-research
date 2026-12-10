@@ -3600,3 +3600,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [BIS page](https://www.bis.org/publications/qr-202309/unpacking-international-banks-deposit-funding) (opened 2026-12-10 R699).
 - **Design/finding:** quarterly BIS locational banking statistics Q1 2018-Q1 2023 (plus monthly money-market-fund holdings in a box); deposit flows are "adjusted for valuation effects from exchange rate movements". No analysis of deposit flows -> USD or EUR/USD returns, lagged or otherwise; no OOS, no costs.
 - **Relevance:** **None** (no FX outcome; quarterly). Also opened the Fed H.8 release of 2 Oct 2026 ([federalreserve.gov](https://www.federalreserve.gov/releases/h8/20261002/)): weekly, published Fridays 4:15 pm ET with a ~9-day lag, no exchange-rate content. **Status:** VERIFIED (pages opened).
+
+### Chen, "Foreign investments of Japanese life insurance companies", Economics Letters 240 (2024) 111774 (added 2026-12-10 R700)
+- **Link:** [IDEAS record](https://ideas.repec.org/a/eee/ecolet/v240y2024ics0165176524002581.html), DOI [10.1016/j.econlet.2024.111774](https://doi.org/10.1016/j.econlet.2024.111774) (IDEAS abstract page opened 2026-12-10 R700; full text paywalled, not read).
+- **Design/finding (abstract only):** insurers' own investment returns/volatility vs foreign-asset share and currency-hedge ratio, with a carry-trade scenario. The dependent variable is insurer returns, not exchange rates; frequency, sample, OOS and costs not stated in the abstract.
+- **Relevance:** **None** (no FX-return outcome; no test that semiannual investment-plan announcements or insurer flows predict EUR/USD). **Status:** VERIFIED (abstract page opened).
+
+### Levett, "EUR/USD, EUR/JPY, EUR/CHF flows: Big Brazil moves, just a slight bid elsewhere", Continuum Economics, 26 Oct 2026 (added 2026-12-10 R700)
+- **Link:** [Continuum Economics](https://continuumeconomics.com/a/1037f7f2/eurusd-eurjpy-eurchf-flows-big-brazil-moves-just-a-slight-bid-elsewhere) (opened 2026-12-10 R700; public part only, remainder paywalled).
+- **Design/finding:** single-day flow commentary on a >10% USD/BRL move after the Brazilian election; states no carry spillover to other currencies and that the slight USD bid came from US risk tone/yields ("mainly just its 'own thing'"). No test, no lead-lag.
+- **Relevance:** **None** (commentary; if anything argues against BRL -> EUR/USD spillover). **Status:** VERIFIED (page opened).

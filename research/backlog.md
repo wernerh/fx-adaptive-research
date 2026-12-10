@@ -9202,3 +9202,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   City PDFs, NY Fed SR 1104, FDIC run-tracing paper, ECB OP 361 not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; US CDS data not in repo). 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R700 (not an item; no item added)
+- 2026-12-10 R700 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Brazilian real" 0 ("BRL" 3 incidental), "life insurer" 2, "investment
+  plan" 2; ~50 other candidate keywords (Nikkei, KOSPI, SX7E/bank stocks, VIX term, MOVE, Ifo/ZEW/Sentix, Google Trends, GDELT,
+  Golden Week, Chinese New Year, Ramadan, DST, World Cup, credit spreads, breakevens, 2s10s, Schatz/BTP, COFER, GPFG etc.) all
+  already had entries. Angles: (a) Brazilian real / LatAm FX overnight moves -> next-day EUR/USD; (b) Japanese life insurers'
+  semiannual investment plans (Apr/Oct) -> EUR/USD. Two standard searches.
+  (a) Opened Continuum Economics 26 Oct 2026 (Levett): single-day commentary, no test, explicitly no carry spillover. (b) Opened
+  Chen Econ. Letters 240 (2024) IDEAS abstract: insurer returns as outcome, no FX-return test. Other hits (Saxo EM FX weekly 2018,
+  Amundi PDF, Robin Brooks substack, CME report, Euromoney 'Japanese life insurers shy away from EUR assets', MNI/Reuters/Insurance
+  Journal plan articles) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; plan-announcement dates would be ~2/year, far below the
+  R090 power floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
+  (protocol: once).
