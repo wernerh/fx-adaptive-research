@@ -3450,3 +3450,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [EconPapers RePEc:eee:quaeco:v:64:y:2017:i:c:p:249-258](https://econpapers.repec.org/RePEc:eee:quaeco:v:64:y:2017:i:c:p:249-258), DOI 10.1016/j.qref.2016.09.002 (abstract page opened 2026-12-09 R684; model-extracted summary).
 - **Design/finding:** Reverse direction: "REITs returns are adversely affected by U.S. dollar appreciation" (equity REITs). No test of REIT returns predicting FX, no EUR/USD, no OOS, no costs.
 - **Relevance:** **None** for an item (wrong direction, no FX forecast). **Status:** abstract only.
+
+### Matters (IATA Economics), "Exchange rates and aviation: examining the links", IATA economic report, December 2015 (added 2026-12-10 R685)
+- **Link:** [IATA repository](https://www.iata.org/en/iata-repository/publications/economic-reports/exchange-rates-and-aviation-examining-the-links) (page opened 2026-12-10 R685; model-extracted summary).
+- **Design/finding:** Descriptive industry note: FX affects airlines via demand, capacity and financial accounts; USD is the key exposure (fuel, maintenance, aircraft financing). No regression, no lead/lag, no test of aviation flows or aircraft orders predicting EUR/USD.
+- **Relevance:** **None** for an item (no signed, lagged FX evidence). **Status:** VERIFIED (primary page, summary-based).
