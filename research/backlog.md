@@ -9022,3 +9022,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   costs. Other hits (Bloomberg, Saxo, FXStreet, BCA, theses, news) not opened, not cited.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R686 (not an item; no item added)
+- 2026-12-10 R686 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "VGK" 0, "EZU" 0, "HEDJ" 0, "currency-hedged" 0 hits. Angles: (a) flows
+  into US-listed unhedged European equity ETFs -> next-day EUR/USD; (b) currency-hedged Europe ETF (HEDJ) flows -> later EUR/USD.
+  Two standard searches. (a) Opened WealthManagement.com/Bloomberg summary of a Deutsche Bank (Weng & Grover 2017) VAR: ~2 bp
+  next-day EUR effect per 1 s.d. inflow shock, no significance/costs; primary report not opened (UNVERIFIED); effect below costs
+  and daily flow data not freely downloadable. (b) Opened Morningstar (Sotiroff 2019): flows chase past USD moves, no test.
+  Other hits (AFA, NBER w9080, BIS WP 1042 / Bull 123, FRB IFDP 1268, S&P, Euromoney) not opened, not cited.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence above costs). pytest 464 passed (statsmodels re-installed).
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

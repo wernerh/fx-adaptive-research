@@ -3455,3 +3455,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IATA repository](https://www.iata.org/en/iata-repository/publications/economic-reports/exchange-rates-and-aviation-examining-the-links) (page opened 2026-12-10 R685; model-extracted summary).
 - **Design/finding:** Descriptive industry note: FX affects airlines via demand, capacity and financial accounts; USD is the key exposure (fuel, maintenance, aircraft financing). No regression, no lead/lag, no test of aviation flows or aircraft orders predicting EUR/USD.
 - **Relevance:** **None** for an item (no signed, lagged FX evidence). **Status:** VERIFIED (primary page, summary-based).
+
+### Verma (Bloomberg) via WealthManagement.com, "You Can Use ETFs to Take a Crack at Predicting Currency Returns", May 2017, summarising Weng & Grover (Deutsche Bank strategy report, April 2017) (added 2026-12-10 R686)
+- **Link:** [wealthmanagement.com article](https://www.wealthmanagement.com/etfs/you-can-use-etfs-to-take-a-crack-at-predicting-currency-returns) (secondary news page opened 2026-12-10 R686; model-extracted summary). Underlying Deutsche Bank report not opened: **UNVERIFIED**.
+- **Design/finding (as reported):** VAR on flows into unhedged country ETFs (~USD 250bn, 18 target countries); a one-s.d. inflow shock is followed next day by ~2 bp EUR appreciation vs USD (~5 bp for risk currencies, ~3 bp yen depreciation). No significance levels, sample period, OOS or costs reported.
+- **Relevance:** **None** for an item: reported EUR effect (~2 bp/day) is below the SPEC 4 round-trip cost, significance unreported, primary source unverified, and daily ETF flow/shares-outstanding history is not available from a free source the batch workflow can download. **Status:** secondary only.
+
+### Sotiroff (Morningstar), "Investors Have Failed to Time Currencies With Hedged ETFs", 24 June 2019 (added 2026-12-10 R686)
+- **Link:** [morningstar.com (TW mirror)](https://tw.morningstar.com/tw/news/193540/investors-have-failed-to-time-currencies-with-hedged-etfs.aspx) (page opened 2026-12-10 R686, stored copy; model-extracted summary).
+- **Design/finding:** Descriptive monthly flows of HEDJ (Europe hedged) and DXJ vs exchange rates: flows chase past USD moves (HEDJ inflows during 2014-15 USD rally, outflows after); HEDJ dollar-weighted IRR ~-2.9%/yr vs 7.8% total return (Jan 2010-Apr 2019). No regression, no lead/lag test.
+- **Relevance:** **None** for an item (contemporaneous/trend-chasing flows, no forecast of EUR/USD). **Status:** VERIFIED (page, summary-based).
