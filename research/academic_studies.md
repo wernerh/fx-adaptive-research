@@ -3550,3 +3550,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Tinbergen Institute landing page](https://tinbergen.nl/publication/168531/talking-heads-the-effects-of-ecb-statements-on-the-euro-dollar-exchange-rate) (opened 2026-12-10 R694; abstract only, full text not read).
 - **Design/finding (abstract, paraphrased):** EGARCH-style study of EUR/USD conditional mean and volatility around statements by ECB and national central bank officials; Bundesbank officials dominated news coverage; statements mainly affected volatility, some mean effects; attempts to talk up the euro generally unsuccessful; asymmetric reactions. Early-euro sample; no lagged/OOS/cost test stated. Companion to the 2005 high-frequency WP already logged (R216).
 - **Relevance:** **None** for an item (contemporaneous, early sample, no signed lagged effect). **Status:** VERIFIED (landing page opened; full text UNVERIFIED).
+
+### Konstantakis, Melissaropoulos, Daglis & Michaelides, "The euro to dollar exchange rate in the Covid-19 era: Evidence from spectral causality and Markov-switching estimation", International Journal of Finance & Economics (2021, online 1 Feb 2021) (added 2026-12-10 R695)
+- **Link:** [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC8014208) (opened 2026-12-10 R695; model-extracted summary of first ~100k of ~138k characters, remainder not read).
+- **Design/finding:** daily EUR/USD returns, spectral causality with S&P 500, oil, gold; Markov-switching regression with daily COVID-19 confirmed cases and deaths as state-independent regressors; Covid-era subsample only 66 return observations; lag structure of the COVID variables not stated. Reported Covid-era coefficients: deaths +0.000482, confirmed cases -0.000312 (both significant at 0.1%), opposite signs. In-sample only, no OOS, no costs.
+- **Relevance:** **None** for an item (66 obs in-sample, opposite-signed counts, lag unclear; dev 2015-2020 holds < 1 year of COVID data, below the R090 power floor). **Status:** VERIFIED (page opened, summary-based).
+
+### FXStreet, "ECB Bulletin: recent volatility in EUR exchange rate represents source of uncertainty" (21 Sep 2017) (added 2026-12-10 R695)
+- **Link:** [fxstreet.com](https://www.fxstreet.com/amp/news/ecb-bulletin-recent-volatility-in-eur-exchange-rate-represents-source-of-uncertainty-201709210833) (opened 2026-12-10 R695; stored copy).
+- **Design/finding:** news summary of one ECB Economic Bulletin ("no new surprises"); no EUR/USD price data, no measured reaction, no test.
+- **Relevance:** **None** (commentary; no evidence that Economic Bulletin release days move or predict EUR/USD). **Status:** VERIFIED (page opened).
