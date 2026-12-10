@@ -9258,3 +9258,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; Eid and carnival are ~1-2 dates/yr each, ~6-12 dev events,
   below the R090 power floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
   (protocol: once).
+
+### Refill note R704 (not an item; no item added)
+- 2026-12-10 R704 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "olympic" 0, "chilean peso" 0 ("CLP" 1, LatAm day-of-week only), "Cyber
+  Monday" 0, "Paralympic" 0; other candidates (world cup, eclipse, Super Bowl, copper, rand/ZAR, Norges/NBIM, Riksbank, shutdown,
+  Black Friday, Halloween, Christmas) already had entries. Angles: (a) Olympic Games / major-event host announcements -> EUR/USD;
+  (b) Chilean peso moves -> next-day EUR/USD. Two standard searches. (a) Opened Engelhardt-Matheson-Yen-Chisolm Holy Cross WP 18-07
+  (2018): host-country equities only, weak-to-nil effect, no FX. (b) Opened Pincheira Brown-Hardy MPRA 89423 (2018): CLP
+  expectations -> base metals, monthly, no EUR/USD. Other hits (UAB 2015 PDF, NBER w14854 "The Olympic Effect" (trade), AIMS QFE
+  2025, MPRA 83564/105056, Notre Dame FyF, V-Lab, marketscreener/cityam/wikifx/coincodex pages, theses) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; Olympics are ~1 event/2 yrs, far below the R090 power floor).
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

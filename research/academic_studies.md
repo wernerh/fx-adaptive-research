@@ -3640,3 +3640,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Redalyc PDF](https://www.redalyc.org/journal/4237/423765204002/423765204002.pdf) (opened 2026-12-10 R703).
 - **Design/finding:** daily ARS, BRL, CLP, COP, MXN, PEN vs USD, 2003-2018 (3,180 obs), OLS day-of-week dummies with S&P 500 interactions plus TARCH/EGARCH. Monday effect for COP and MXN, Friday effect for MXN, others irregular. No carnival/holiday analysis, no EUR/USD, no OOS, costs left to future work.
 - **Relevance:** **None** (LatAm USD pairs only; day-of-week already tested here; no carnival -> EUR/USD evidence). **Status:** VERIFIED (PDF opened).
+
+### Engelhardt, Matheson, Yen & Chisolm, "The Economic Impact of Olympic Games: Effects of Host Country Announcements on Stock Market Returns", College of the Holy Cross WP 18-07, 2018 (added 2026-12-10 R704)
+- **Link:** [Holy Cross PDF](https://hcapps.holycross.edu/hcs/RePEc/hcx/HC1807-Engelhardt-Matheson-Yen_OlympicsStockMarket.pdf) (opened 2026-12-10 R704).
+- **Design/finding:** daily national stock-index abnormal returns around IOC host announcements 1981-2015 (19 winning, 57 losing bids), windows -5..+9 days. "Weak to non-existent effect"; winner-minus-loser not significant. No currencies, no EUR/USD, no OOS/costs.
+- **Relevance:** **None** (equities; no Olympic -> EUR/USD evidence). **Status:** VERIFIED (PDF opened).
+
+### Pincheira Brown & Hardy, "The predictive relationship between exchange rate expectations and base metal prices", MPRA paper 89423, Oct 2018 (added 2026-12-10 R704)
+- **Link:** [MPRA PDF](https://mpra.ub.uni-muenchen.de/89423/1/MPRA_paper_89423.pdf) (opened 2026-12-10 R704).
+- **Design/finding:** monthly 2001-2017 (190 obs); survey expectations of USD/CLP (and lagged CLP returns as benchmark) predict LME base-metal returns in and out of sample (Clark-McCracken ENCNEW, rolling windows). CLP is the only currency; no CLP -> other-currency test, no EUR/USD, no costs.
+- **Relevance:** **None** (CLP -> metals, monthly; no CLP -> EUR/USD lead-lag evidence). **Status:** VERIFIED (PDF opened).
