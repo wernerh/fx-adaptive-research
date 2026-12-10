@@ -9159,3 +9159,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   already logged or not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R697 (not an item; no item added)
+- 2026-12-10 R697 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "vocal" 0, "voice tone" 0, "facial" 0, "Lagarde tone" 0, "Kanelis" only
+  via SUERF PB 1553 (R657), "Gorodnichenko" only via Auerbach-Gorodnichenko 2016; "debt limit/ceiling", "UK bank holiday",
+  "Juneteenth", "Whit Monday", "triple witching", "Beige Book" etc. already had entries. Angles: (a) ECB press-conference vocal/
+  facial emotion -> later EUR/USD; (b) Fed-chair press-conference voice tone -> later EUR/USD. Two standard searches.
+  (a) Opened Kanelis-Siklos CAMA WP 75/2022 (rev. Apr 2025): bond yields/equities only, 10-minute contemporaneous window, no FX.
+  (b) Opened Gorodnichenko-Pham-Talavera "The Voice of Monetary Policy" (Jun 2022 draft): positive Fed tone -> USD appreciation vs
+  EUR over days (daily local projections, 36 conferences 2011-2019, no OOS/costs, EUR significance not stated in part read).
+  Other hits (RTE / Investing.com / Central Banking news on ECB body-language study, AEA 2025 session pages, Muenster PDF, BoC SWP
+  2022-20, BoE analytics-conference papers, NBER conference papers, CAMA 2026-86) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3 / data: voice-tone predictor not available in repo and needs an audio pipeline; ~30 dev press conferences,
+  below the R090 power floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
+  (protocol: once).
