@@ -3610,3 +3610,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Continuum Economics](https://continuumeconomics.com/a/1037f7f2/eurusd-eurjpy-eurchf-flows-big-brazil-moves-just-a-slight-bid-elsewhere) (opened 2026-12-10 R700; public part only, remainder paywalled).
 - **Design/finding:** single-day flow commentary on a >10% USD/BRL move after the Brazilian election; states no carry spillover to other currencies and that the slight USD bid came from US risk tone/yields ("mainly just its 'own thing'"). No test, no lead-lag.
 - **Relevance:** **None** (commentary; if anything argues against BRL -> EUR/USD spillover). **Status:** VERIFIED (page opened).
+
+### Mondal, "Volatility spillover between the RBI's intervention and exchange rate", International Economics and Economic Policy 11(4) (2014) 549-560 (added 2026-12-10 R701)
+- **Link:** [IDEAS record](https://ideas.repec.org/a/kap/iecepo/v11y2014i4p549-560.html), DOI [10.1007/s10368-013-0257-4](https://doi.org/10.1007/s10368-013-0257-4) (IDEAS abstract page opened 2026-12-10 R701; full text paywalled, not read).
+- **Design/finding (abstract only):** bivariate GARCH of RBI intervention and the (rupee) exchange rate; lagged intervention volatility raises exchange-rate volatility and vice versa. Volatility only; no signed return prediction, no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for an item (no signed, lagged EUR/USD evidence; RBI intervention data monthly, not in repo). **Status:** VERIFIED (abstract page opened).
+
+### Wang, "Overnight price discovery and the internationalization of a currency: The case of the Korean won", Pacific-Basin Finance Journal 29 (2014) 86-95 (added 2026-12-10 R701)
+- **Link:** [IDEAS record](https://ideas.repec.org/a/eee/pacfin/v29y2014icp86-95.html), DOI [10.1016/j.pacfin.2014.03.003](https://doi.org/10.1016/j.pacfin.2014.03.003) (IDEAS abstract page opened 2026-12-10 R701; full text paywalled, not read).
+- **Design/finding (abstract only):** information share of offshore overnight (NDF) markets in KRW/USD price discovery rose from <10% (1999-2000) to >50% (2011-2012). KRW/USD only; no lagged signed predictor of another pair, no EUR/USD.
+- **Relevance:** **None** (price-discovery share within KRW/USD; no KRW -> EUR/USD lead-lag test). **Status:** VERIFIED (abstract page opened).

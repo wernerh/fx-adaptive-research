@@ -9217,3 +9217,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; plan-announcement dates would be ~2/year, far below the
   R090 power floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
   (protocol: once).
+
+### Refill note R701 (not an item; no item added)
+- 2026-12-10 R701 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Indian rupee" 1 incidental, "RBI" only ORBi URL matches, "Korean won" 1,
+  "lifer" 0, "sunspot" 0 (geomagnetic covered), "Shanghai composite"/"Bovespa"/"Tadawul" 0 but China equities (CSI 300/A-share)
+  covered; ~70 other candidate keywords (commodities, equity indices, macro releases, CB events, calendar effects, EM FX) already
+  had entries. Angles: (a) RBI FX intervention / Indian rupee moves -> next-day EUR/USD; (b) Korean won overnight (NDF) moves ->
+  next-day EUR/USD. Two standard searches.
+  (a) Opened Mondal IEEP 11(4) 2014 IDEAS abstract: volatility spillover RBI intervention <-> rupee, no signed return test, no
+  EUR/USD. (b) Opened Wang PBFJ 29 2014 IDEAS abstract: KRW/USD offshore price-discovery share, no lead-lag to EUR/USD. Other hits
+  (RBI Bulletins, SBI Ecowrap Jul 2026, Auburn WP 2026-01, Bloomberg/ING/MNI/FXStreet/OCBC commentary) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; RBI intervention and KRW NDF data not in repo). 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
