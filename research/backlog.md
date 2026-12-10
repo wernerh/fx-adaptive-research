@@ -9056,3 +9056,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (FXStreet, ING THINK, Pound Sterling Live, EUI, ECB RB 2020) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R689 (not an item; no item added)
+- 2026-12-10 R689 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "French spread" 0, "Tether" 1 (incidental), "yuan fixing" 0 but PBoC fixing
+  logged R128/R362; ~90 other candidate keywords already had entries. Angles: (a) daily OAT-Bund spread changes -> next-day EUR/USD;
+  (b) USDT/stablecoin premia or flows -> later EUR/USD. Two standard searches. (a) Opened Babypips explainer 12 Oct 2026: commentary,
+  no test; other hits (FXStreet, ING THINK, Pepperstone, MUFG, investingLive, Mitrade) are commentary, not opened, not cited.
+  (b) Opened IMF WP/2026/056: pooled in-sample 2021-2025, no EUR/USD forecast/OOS/costs, no dev coverage. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

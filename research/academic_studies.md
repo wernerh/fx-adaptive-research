@@ -3485,3 +3485,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [banque-france.fr](https://www.banque-france.fr/system/files/2026-08/WP1061.pdf) (PDF opened 2026-12-10 R688; model-extracted summary, first ~100k chars).
 - **Design/finding:** 231 ECB announcements May 2002-Jan 2024; identifies a "transmission protection" (TP) surprise; daily local projections up to 50 days show multi-day drift in CDS spreads, equities and OIS. EUR/USD only in Online Appendix Fig. G.1 (TP surprise -> euro depreciation, FG surprise -> appreciation), no coefficients given; in-sample, no OOS/costs in the text read.
 - **Relevance:** **None** for an item: needs an intraday ECB surprise series not in the repo; ~8 ECB meetings/year (~48 on dev) is below the power floor of lesson R090; post-ECB drift angle already logged (Valentin 2023, R395). **Status:** VERIFIED (PDF opened, summary-based).
+
+### Babypips, "Explainer: Why the OAT-Bund spread matters for the euro" (12 Oct 2026) (added 2026-12-10 R689)
+- **Link:** [babypips.com](https://www.babypips.com/news/explainer-why-the-oat-bund-spread-matters-for-the-euro-2026-10-12) (page opened 2026-12-10 R689; model-extracted summary).
+- **Design/finding:** commentary only. Descriptive spread levels (about 20-50 bp in calm markets, about 147 bp on 5 Oct 2026) and suggested watch levels; no regression, sample, OOS test or costs.
+- **Relevance:** **None** for an item (no lagged OAT-Bund -> EUR/USD return test). **Status:** VERIFIED (page opened, summary-based).
+
+### IMF WP/2026/056, "Stablecoin Flows and Spillovers to FX Markets" (2026) (added 2026-12-10 R689)
+- **Link:** [imf.org](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026056-source-pdf.pdf.md) (text opened 2026-12-10 R689; model-extracted summary; authors not shown in the text read).
+- **Design/finding:** daily CryptoCompare data, 4 USD stablecoins vs 27 fiat currencies, Jan 2021-Nov 2025; in-sample local projections (0-10/15 days) of parity deviations, spot FX and CIP on net stablecoin inflows; IV estimate about 5-10 bp FX depreciation per 1% flow shock; pooled, no separate EUR/USD forecast, no OOS, no costs. EUR parity deviations small (mean 0.31%).
+- **Relevance:** **None** for an item: pooled in-sample, no EUR/USD forecast; data start 2021, so no dev-block (2015-2020) coverage. **Status:** VERIFIED (text opened, summary-based).
