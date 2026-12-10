@@ -3510,3 +3510,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [rba.gov.au](https://www.rba.gov.au/publications/bulletin/2016/sep/6.html) (page opened 2026-12-10 R690; model-extracted summary).
 - **Design/finding:** descriptive. Issuance driven by a persistently positive AUD cross-currency basis; European supranationals/agencies (KfW, Rentenbank) are large issuers; no analysis of any exchange-rate effect, no FX return test.
 - **Relevance:** **None** for an item (no EUR/USD evidence; swap-hedged issuance has no obvious net spot flow). **Status:** VERIFIED (page opened, summary-based).
+
+### Dunn & Leibovici (2024), "Shipping disruptions in the Red Sea: Local shock, global impact" (CEPR/VoxEU column, reprinted Hellenic Shipping News 8 Apr 2024) (added 2026-12-10 R691)
+- **Link:** [hellenicshippingnews.com](https://www.hellenicshippingnews.com/?p=1034996) (reprint opened 2026-12-10 R691; model-extracted summary). VoxEU original not opened (fetch blocked by robots), primary UNVERIFIED.
+- **Design/finding:** weekly multi-country GE model of trade and shipping (IMF PortWatch AIS, Freightos costs); trade volumes and tradable-goods prices only. No exchange rates, no EUR/USD, no lagged FX return test.
+- **Relevance:** **None** for an item. **Status:** VERIFIED (reprint opened, summary-based).
+
+### Cao, Lin, Li & Wu (2021), "Information Flow Network of International Exchange Rates and Influence of Currencies", Entropy 23(12):1696 (added 2026-12-10 R691)
+- **Link:** [ncbi.nlm.nih.gov/pmc/articles/PMC8700969](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700969/), DOI 10.3390/e23121696 (page opened 2026-12-10 R691; model-extracted summary).
+- **Design/finding:** daily IMF rates vs SDR, 30 currencies, 2007-2019; transfer-entropy networks, centrality/PageRank. Descriptive only: "The debt crisis has damaged the Euro's position in the global foreign exchange market". No forecast, no OOS, no trading rule, no costs.
+- **Relevance:** **None** for an item (no signed, lagged EUR/USD return evidence). **Status:** VERIFIED (page opened, summary-based).

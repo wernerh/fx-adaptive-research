@@ -9081,3 +9081,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-10 R691 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Red Sea"/"Suez" 0, "LNG" 0 (gas/TTF covered R227), "transfer entropy" 1;
+  ~60 other candidates (Davos, Eurogroup, Jackson Hole, Sintra, ifo, ZEW, PMI, flash HICP, refunding, dividend flows, GDELT, Hurst,
+  Taylor rule, ...) already had entries. Angles: (a) Red Sea / Suez shipping disruptions -> EUR/USD; (b) transfer-entropy
+  information flow into EUR/USD as a lagged predictor. Two standard searches. (a) VoxEU column blocked (robots); opened the
+  Hellenic Shipping News reprint of Dunn-Leibovici (CEPR 2024): trade/price GE model, no FX. Other hits (EY, Euronews, Euromonitor,
+  news) commentary, not opened, not cited. (b) Opened Cao-Lin-Li-Wu Entropy 2021: descriptive TE network, no forecast/OOS/costs.
+  Other hits (arXiv 1807.09423, 1106.5913, 2408.13214 ML forecasting already logged R685, PMC7517218) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
