@@ -3465,3 +3465,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [morningstar.com (TW mirror)](https://tw.morningstar.com/tw/news/193540/investors-have-failed-to-time-currencies-with-hedged-etfs.aspx) (page opened 2026-12-10 R686, stored copy; model-extracted summary).
 - **Design/finding:** Descriptive monthly flows of HEDJ (Europe hedged) and DXJ vs exchange rates: flows chase past USD moves (HEDJ inflows during 2014-15 USD rally, outflows after); HEDJ dollar-weighted IRR ~-2.9%/yr vs 7.8% total return (Jan 2010-Apr 2019). No regression, no lead/lag test.
 - **Relevance:** **None** for an item (contemporaneous/trend-chasing flows, no forecast of EUR/USD). **Status:** VERIFIED (page, summary-based).
+
+### Pound Sterling Live, "Buy European Pharmaceutical Stocks on Strong Dollar Expectations, Sell Miners" (Deutsche Bank / Raedler note), 30 Nov 2016 (added 2026-12-10 R687)
+- **Link:** [poundsterlinglive.com](https://poundsterlinglive.com/eur/5833-buy-european-pharma-stocks-on-strong-dollar-but-sell-mining-stocks-recommends-deutsche-bank) (page opened 2026-12-10 R687; model-extracted summary). Underlying Deutsche Bank note not opened: **UNVERIFIED**.
+- **Design/finding:** Qualitative equity strategy note: a stronger USD supports European pharma vs miners. Direction FX -> stocks only; no regression, lag, significance or costs.
+- **Relevance:** **None** for an item (wrong direction, no test). **Status:** secondary only.
+
+### Hsu, Taylor, Wang & Xu, "Currency Volatility and Global Technological Innovation", CEPR DP 16611 (2021); J. Int. Econ. 137 (2022) (added 2026-12-10 R687)
+- **Link:** [IDEAS/RePEc](https://ideas.repec.org/p/cpr/ceprdp/16611.html) (abstract page opened 2026-12-10 R687; model-extracted summary).
+- **Design/finding:** 32 markets, three decades, firm-level: higher FX volatility -> lower R&D, patents granted and citations. Patents are outcomes; no FX return forecast.
+- **Relevance:** **None** for an item (volatility -> innovation, low frequency, no EUR/USD prediction). **Status:** VERIFIED (abstract page, summary-based).

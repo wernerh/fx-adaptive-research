@@ -9033,3 +9033,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Other hits (AFA, NBER w9080, BIS WP 1042 / Bull 123, FRB IFDP 1268, S&P, Euromoney) not opened, not cited.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence above costs). pytest 464 passed (statsmodels re-installed).
   0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R687 (not an item; no item added)
+- 2026-12-10 R687 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "pharmaceutical" 0, "drug approval" 0, "patent" 0 hits. Angles: (a)
+  European pharma-sector stock returns (USD-earning defensives) -> next-day EUR/USD; (b) patent filings / innovation news ->
+  EUR/USD. Two standard searches. (a) Opened Pound Sterling Live 30 Nov 2016 (Deutsche Bank note): FX -> stocks only, no test;
+  primary note UNVERIFIED. (b) Opened Hsu-Taylor-Wang-Xu CEPR DP 16611 abstract (JIE 2022): FX volatility -> innovation, no FX
+  forecast. Other hits (Emerald/SUNY pharma FX exposure, Fox Business, 24/7 Wall St, NBER slides, St Andrews WP, theses) not
+  opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed (statsmodels re-installed). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
