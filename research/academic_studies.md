@@ -3630,3 +3630,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Globes](https://en.globes.co.il/en/article-1001477445) (opened 2026-12-10 R702).
 - **Design/finding:** single-day news report on USD/ILS and EUR/ILS during the Passover holiday, attributed to geopolitics, thin volume and foreign-investor flows; only a contemporaneous remark that the dollar was weaker against majors that day. No test, no Sunday-trading or lead-lag analysis.
 - **Relevance:** **None** (commentary; no shekel -> EUR/USD evidence). **Status:** VERIFIED (page opened).
+
+### Al-Ississ, "The Holy Day Effect", American University in Cairo working paper, March 2015 (added 2026-12-10 R703)
+- **Link:** [AUC PDF](https://www1.aucegypt.edu/faculty/alississ/pdf/The%20Holy%20Day%20Effect%20March%202015.pdf) (opened 2026-12-10 R703).
+- **Design/finding:** daily firm-level equity returns in ten Muslim-majority markets, 1995-2012 (~5.9m firm-days), regressed on Ramadan / last-ten-nights / 27th / Ashoura dummies with day-of-week, month, MSCI World and lag controls. Ramadan as a whole not significant; positive returns on last odd nights and the 27th; mood channel argued via Ashoura. Eid itself not analysed. Exchange rates used only to convert market caps; no FX returns, no EUR/USD. Author states trading/costs are not the aim; no OOS.
+- **Relevance:** **None** (local equities; no Eid or Islamic-holiday -> EUR/USD evidence). **Status:** VERIFIED (PDF opened).
+
+### Santillán Salgado, Fonseca Ramírez & Romero, "The 'day-of-the-week' effects in the exchange rate of Latin American currencies", Revista Mexicana de Economía y Finanzas 14 (Esp.) 2019, 485-507 (added 2026-12-10 R703)
+- **Link:** [Redalyc PDF](https://www.redalyc.org/journal/4237/423765204002/423765204002.pdf) (opened 2026-12-10 R703).
+- **Design/finding:** daily ARS, BRL, CLP, COP, MXN, PEN vs USD, 2003-2018 (3,180 obs), OLS day-of-week dummies with S&P 500 interactions plus TARCH/EGARCH. Monday effect for COP and MXN, Friday effect for MXN, others irregular. No carnival/holiday analysis, no EUR/USD, no OOS, costs left to future work.
+- **Relevance:** **None** (LatAm USD pairs only; day-of-week already tested here; no carnival -> EUR/USD evidence). **Status:** VERIFIED (PDF opened).

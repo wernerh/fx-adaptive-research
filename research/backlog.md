@@ -9244,3 +9244,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; weak-side CU trigger days are a handful per year, below the
   R090 power floor; ILS data not in repo). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
   R601; not resent (protocol: once).
+
+### Refill note R703 (not an item; no item added)
+- 2026-12-10 R703 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "eid" (whole word) 0 (Ramadan covered), "carnival" 0, "ringgit" 0,
+  "ADXY" 0 but Asian-currency overnight lead already logged; ~90 other candidate keywords (EM/G10 FX, holidays, CB/political events,
+  technical rules, vol/higher-moment predictors, microstructure) already had entries. Angles: (a) Eid al-Fitr / Islamic holidays
+  (Gulf USD liquidity) -> EUR/USD; (b) carnival holidays (German Rosenmontag, Brazil carnival) -> EUR/USD. Two standard searches.
+  (a) Opened Al-Ississ AUC WP Mar 2015: Muslim-market equities only, Ramadan/Ashoura, Eid not analysed, no FX returns. (b) Opened
+  Santillán Salgado et al. RMEF 14 2019: LatAm USD-pair day-of-week effects, no carnival analysis, no EUR/USD. Other hits (UGM
+  theses, IJFS Nov 2022 DOAJ record, Cogent Econ. 2017 IDEAS record, UEA PDF, Ourinvest/Suno/InvestNews carnival FX articles) not
+  opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; Eid and carnival are ~1-2 dates/yr each, ~6-12 dev events,
+  below the R090 power floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
+  (protocol: once).
