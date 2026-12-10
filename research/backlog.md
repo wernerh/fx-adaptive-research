@@ -9117,3 +9117,19 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   BoI Kugler slides, Newsquawk/investingLive/Saxo headlines) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R694 (not an item; no item added)
+- 2026-12-10 R694 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "vanna" 0, "Nagel" 0, "Villeroy" 0, "Bundesbank president" 0, "vol
+  targeting" 0; ~90 other candidates (dealer gamma, option expiry, risk reversal, COFER, M3, NGEU, flash HICP, SLOOS, TGA, discount
+  window, Bitcoin ETF, pension rebalancing, AI capex, ...) already had entries. Angles: (a) FX-option dealer vanna/charm hedging
+  flows -> later EUR/USD; (b) Bundesbank-president / national-governor statements -> later EUR/USD. Two standard searches.
+  (a) Opened IMF WP/26/186 (Ballensiefen-Somogyi-Winterberg, Sep 2026): CLS flows by counterparty vs Consensus survey
+  expectations, monthly panel; no option-dealer positioning, no signed lagged spot-return test, no OOS/costs in text read.
+  (b) Opened Tinbergen landing page for Jansen-de Haan JIMF 24(2) 2005 "Talking heads": statements mostly move conditional
+  volatility, some mean effect, talking-up attempts unsuccessful; 1999-2002-era sample, no lagged/OOS/cost test stated. Other hits
+  (BoE SWP 964 FX option volume, BdF WP859, ECB blog 24 Sep 2026: already logged; mql5 calendar pages, Risk.net, arXiv
+  vanna-volga pricing, City Univ. option-returns paper, VoxEU hedging column) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
