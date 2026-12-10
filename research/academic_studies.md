@@ -3650,3 +3650,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [MPRA PDF](https://mpra.ub.uni-muenchen.de/89423/1/MPRA_paper_89423.pdf) (opened 2026-12-10 R704).
 - **Design/finding:** monthly 2001-2017 (190 obs); survey expectations of USD/CLP (and lagged CLP returns as benchmark) predict LME base-metal returns in and out of sample (Clark-McCracken ENCNEW, rolling windows). CLP is the only currency; no CLP -> other-currency test, no EUR/USD, no costs.
 - **Relevance:** **None** (CLP -> metals, monthly; no CLP -> EUR/USD lead-lag evidence). **Status:** VERIFIED (PDF opened).
+
+### Cederbaum, Cederlund & Melander (supervisor Österberg), "Intraday SEK Dynamics: Evidence from Cross-Asset Market Signals", LINC Research & Analysis, Lund University, 27 Apr 2026 (added 2026-12-10 R705)
+- **Link:** [LINC PDF](https://linclund.com/wp-content/uploads/2026/04/Intraday_SEK_Dynamics_Evidence_from_Cross-Asset_Market_Signals.pdf) (opened 2026-12-10 R705).
+- **Design/finding:** EUR/SEK 10-minute direction, European session, Oct 2025 - Jan 2026; XGBoost on lagged cross-asset features (NOK/SEK, USD/JPY, DXY, OMX30, SX5E, EURUSDV1M, SEB customer flows). Validation accuracy 56.26%, held-out test 51.92%; authors note possible overfitting. EUR/USD spot neither target nor predictor; no costs.
+- **Relevance:** **None** (SEK target, short sample, near-random test accuracy; no SEK -> EUR/USD evidence). **Status:** VERIFIED (PDF opened).
+
+### Ceh, "Forecasting short-term movements in the Swedish krona", Sveriges Riksbank Staff Memo, Nov 2020 (added 2026-12-10 R705)
+- **Link:** [Riksbank PDF](https://www.riksbank.se/globalassets/media/rapporter/staff-memo/engelska/2020/forecasting-short-term-movements-in-the-swedish-krona.pdf) (opened 2026-12-10 R705; first 100k characters read).
+- **Design/finding:** month-end 1999-2019, recursive OOS forecasts of KIX2, EUR/SEK, USD/SEK from equity, volatility, oil and yield-curve factors. Verbatim: "random-walk remains the benchmark whose forecasting performance is difficult to beat"; best 1-month RMSE ratio 0.89 (DM p = 0.12, not significant). No EUR/USD target/predictor, no costs.
+- **Relevance:** **None** (monthly SEK forecasts; no EUR/USD lead-lag). **Status:** VERIFIED (PDF opened).

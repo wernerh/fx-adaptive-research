@@ -9271,3 +9271,18 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; Olympics are ~1 event/2 yrs, far below the R090 power floor).
   0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R705 (not an item; no item added)
+- 2026-12-10 R705 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Swedish krona" 1 (backlog mention only, R-era note listing the two SEK
+  PDFs as seen-not-opened), "koruna" 1, "Kiwi" 0, "NZD" 3 (all multi-currency studies, no NZD -> EUR/USD lead-lag); other
+  candidates (lira, Diwali, Golden Week, Lunar New Year, Easter, NFP, PMI, Ifo, ZEW, Sentix) already had entries. Angles: (a)
+  Scandinavian (SEK/NOK) moves -> next-period EUR/USD; (b) NZD Asian-morning moves -> EUR/USD London session. Two standard searches.
+  (a) Opened Cederbaum-Cederlund-Melander LINC Lund Apr 2026: EUR/SEK 10-min direction (XGBoost), test accuracy 51.92% vs 56.26%
+  validation, authors suspect overfitting, EUR/USD only as 1M implied vol feature, ~3.5 months of data, no costs. Opened Ceh
+  Riksbank staff memo Nov 2020: monthly SEK forecasts 1999-2019, random walk hard to beat, no EUR/USD target/predictor, no costs.
+  (b) Results were broker/news commentary only (MNI, OANDA, forex.com, FXStreet, Babypips, ForexLive); not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; SEK studies target SEK and report near-random OOS; no NZD ->
+  EUR/USD study found). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
+  (protocol: once).
