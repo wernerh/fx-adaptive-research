@@ -9188,3 +9188,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   652, SNB WP 2016-09, arXiv 2601.14852) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R699 (not an item; no item added)
+- 2026-12-10 R699 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "US CDS"/"Treasury CDS" 0, "Augustin" 0, "bank deposits" 0, "deposit
+  outflow" 0, "SVB" 1 incidental, "H.8" 2 incidental; "sovereign CDS" (R201), "term premium" (R326), stress tests/CCAR (R260/R~340),
+  SLOOS, TLTRO, TGA, ESTR, SOFR etc. already had entries. Angles: (a) US Treasury (sovereign) CDS spread changes -> next-day
+  EUR/USD; (b) US bank deposit flows (Fed H.8 weekly) -> later EUR/USD. Three standard searches.
+  (a) Opened Augustin-Chernov-Song NBER WP 24506: euro-area quanto CDS, weekly, no US-CDS predictor, no lagged EUR/USD return test;
+  re-hit Della Corte-Jeanneret-Patelli AEA 2021 draft (already logged R201: licensed quanto-CDS data). (b) Opened Hardy-Zhu BIS QR
+  Sep 2023: quarterly deposit flows, FX only as a valuation adjustment; opened Fed H.8 2 Oct 2026: weekly, ~9-day lag, no FX
+  content. ABA Banking Journal H.8 explainer (redirect loop, not read), FRED graphs, HEC thesis, UCLA brief, Duke/Reichman/Essex/
+  City PDFs, NY Fed SR 1104, FDIC run-tracing paper, ECB OP 361 not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; US CDS data not in repo). 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

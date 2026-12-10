@@ -3590,3 +3590,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Springer PDF](https://link.springer.com/content/pdf/10.1186/s41937-023-00107-w.pdf) (opened 2026-12-10 R698; stored copy, model-extracted summary).
 - **Design/finding:** monthly EUR/CHF drivers Jan 2000-Dec 2020, structural breaks into four regimes (pre-crisis, crisis, SNB floor, post-floor), stepwise in-sample OLS with one-month lag. EUR/CHF is the dependent variable; EUR/USD appears only via EUR-USD rate differentials (weak, 10% level in one post-peg spec). No daily EUR/CHF -> EUR/USD test, no OOS, no costs.
 - **Relevance:** **None** (wrong direction/frequency; no evidence that EUR/CHF or the SNB floor predicts EUR/USD). **Status:** VERIFIED (PDF opened, summary-based).
+
+### Augustin, Chernov & Song, "Sovereign Credit Risk and Exchange Rates: Evidence from CDS Quanto Spreads", NBER WP 24506 (Apr 2018, rev. Jun 2018) (added 2026-12-10 R699)
+- **Link:** [NBER PDF](https://www.nber.org/papers/w24506.pdf) (opened 2026-12-10 R699; model-extracted summary of first ~100k of ~150k characters, stored copy).
+- **Design/finding:** weekly (Wednesday) USD- vs EUR-denominated CDS quanto spreads for 17 euro-area sovereigns, Aug 2010-Dec 2016; structural model of joint default/depreciation risk. US sovereign CDS is not used (only cited via Chernov-Schmid-Schneider 2017). No test of whether US CDS changes predict later dollar or EUR/USD returns; the only out-of-sample check is model fit on held-out countries; no costs.
+- **Relevance:** **None** for an item (no US-CDS predictor, no lagged EUR/USD return test; quanto CDS data licensed, as for Della Corte-Jeanneret-Patelli logged R201). **Status:** VERIFIED (PDF opened, summary-based).
+
+### Hardy & Zhu, "Unpacking international banks' deposit funding", BIS Quarterly Review, 18 Sep 2023 (added 2026-12-10 R699)
+- **Link:** [BIS page](https://www.bis.org/publications/qr-202309/unpacking-international-banks-deposit-funding) (opened 2026-12-10 R699).
+- **Design/finding:** quarterly BIS locational banking statistics Q1 2018-Q1 2023 (plus monthly money-market-fund holdings in a box); deposit flows are "adjusted for valuation effects from exchange rate movements". No analysis of deposit flows -> USD or EUR/USD returns, lagged or otherwise; no OOS, no costs.
+- **Relevance:** **None** (no FX outcome; quarterly). Also opened the Fed H.8 release of 2 Oct 2026 ([federalreserve.gov](https://www.federalreserve.gov/releases/h8/20261002/)): weekly, published Fridays 4:15 pm ET with a ~9-day lag, no exchange-rate content. **Status:** VERIFIED (pages opened).
