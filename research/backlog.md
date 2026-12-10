@@ -9175,3 +9175,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3 / data: voice-tone predictor not available in repo and needs an audio pipeline; ~30 dev press conferences,
   below the R090 power floor). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent
   (protocol: once).
+
+### Refill note R698 (not an item; no item added)
+- 2026-12-10 R698 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "EUR/CHF floor" 0, "lead-lag EUR/SEK" 0, "EUR/PLN" only a passing mention
+  (backlog ~line 3917) and two CEE QE/CLS entries; "refunding", "H.4.1", "Polymarket", "Kalshi", "TIC", "EPFR", "Uridashi", "MOF
+  weekly", "dividend future", "IMM roll", "PBoC"/"CNY fix", "Riksbank", "NOK" etc. already had entries. Angles: (a) CEE currency
+  (PLN/HUF) moves -> next-day EUR/USD; (b) EUR/CHF / SNB floor regime -> EUR/USD. Two standard searches.
+  (a) Opened Klepacki ERSJ XXVII(2) 2024 abstract (IDEAS): contemporaneous correlations, direction EUR/USD -> PLN, no lagged test.
+  (b) Opened Kotlarz-Hanke-Stöckl SJES 159:3 2023: monthly in-sample EUR/CHF drivers, EUR/USD only via rate differentials, no
+  daily lead-lag. Other hits (ING EMEA FX Talking Feb/Jun 2026, Misik Corvinus thesis, NBP M&S 127, CESifo WP 7239/5628, BIS WP
+  652, SNB WP 2016-09, arXiv 2601.14852) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
