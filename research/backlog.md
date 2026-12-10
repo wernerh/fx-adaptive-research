@@ -9231,3 +9231,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; RBI intervention and KRW NDF data not in repo). 0 trials used
   (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R702 (not an item; no item added)
+- 2026-12-10 R702 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Hong Kong dollar" 0 (HKMA/HIBOR only incidental), "shekel" 0, "koruna" 0,
+  "Colombian" 0; ~50 other candidate keywords (EM/G10 FX, CB events, funding/plumbing, sports, elections, calendar) already had
+  entries. Angles: (a) HKD weak-side convertibility-undertaking triggers / HKMA intervention -> next-day EUR/USD (USD liquidity);
+  (b) Israeli shekel moves (incl. Sunday trading) -> next-day EUR/USD. Two standard searches.
+  (a) Opened HKMA RM 11/2018: HKD/USD and HIBOR event study only, no other-currency or predictive test. (b) Opened Globes 25 Apr
+  2024: single-day commentary, no test. Other hits (HKMA QB Dec 2018, HKMA Insight 2023/2025/2026 pages, BIS Papers 73, HKMA press
+  releases, Globes/Ynet shekel articles, Dukascopy EUR/ILS TA) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; weak-side CU trigger days are a handful per year, below the
+  R090 power floor; ILS data not in repo). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
+  R601; not resent (protocol: once).

@@ -3620,3 +3620,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS record](https://ideas.repec.org/a/eee/pacfin/v29y2014icp86-95.html), DOI [10.1016/j.pacfin.2014.03.003](https://doi.org/10.1016/j.pacfin.2014.03.003) (IDEAS abstract page opened 2026-12-10 R701; full text paywalled, not read).
 - **Design/finding (abstract only):** information share of offshore overnight (NDF) markets in KRW/USD price discovery rose from <10% (1999-2000) to >50% (2011-2012). KRW/USD only; no lagged signed predictor of another pair, no EUR/USD.
 - **Relevance:** **None** (price-discovery share within KRW/USD; no KRW -> EUR/USD lead-lag test). **Status:** VERIFIED (abstract page opened).
+
+### HKMA Research Department, "Linked Exchange Rate System Operations – Mechanism and Theory", Research Memorandum 11/2018 (21 Dec 2018) (added 2026-12-10 R702)
+- **Link:** [HKMA RM 11/2018 PDF](https://www.hkma.gov.hk/media/eng/publication-and-research/research/research-memorandums/2018/RM11-2018.pdf) (opened 2026-12-10 R702).
+- **Design/finding:** daily event study (1- and 2-day windows) around the Apr/May/Aug 2018 weak-side convertibility-undertaking operations; HKD/USD spot, HIBOR-LIBOR differentials, Monetary Base, Aggregate Balance, 2008-2018. Verbatim: "The findings demonstrate the system is working according to its design". No other currency or broad USD tested, no predictive regression, no OOS, costs assumed zero.
+- **Relevance:** **None** (HKD/USD and HIBOR only; no HKD weak-side trigger -> EUR/USD test; trigger days a handful per year, below the R090 power floor). **Status:** VERIFIED (PDF opened).
+
+### Katz, "Shekel sharply weakens in thin holiday trading", Globes, 25 Apr 2024 (added 2026-12-10 R702)
+- **Link:** [Globes](https://en.globes.co.il/en/article-1001477445) (opened 2026-12-10 R702).
+- **Design/finding:** single-day news report on USD/ILS and EUR/ILS during the Passover holiday, attributed to geopolitics, thin volume and foreign-investor flows; only a contemporaneous remark that the dollar was weaker against majors that day. No test, no Sunday-trading or lead-lag analysis.
+- **Relevance:** **None** (commentary; no shekel -> EUR/USD evidence). **Status:** VERIFIED (page opened).
