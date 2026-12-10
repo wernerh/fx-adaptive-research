@@ -3495,3 +3495,18 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [imf.org](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026056-source-pdf.pdf.md) (text opened 2026-12-10 R689; model-extracted summary; authors not shown in the text read).
 - **Design/finding:** daily CryptoCompare data, 4 USD stablecoins vs 27 fiat currencies, Jan 2021-Nov 2025; in-sample local projections (0-10/15 days) of parity deviations, spot FX and CIP on net stablecoin inflows; IV estimate about 5-10 bp FX depreciation per 1% flow shock; pooled, no separate EUR/USD forecast, no OOS, no costs. EUR parity deviations small (mean 0.31%).
 - **Relevance:** **None** for an item: pooled in-sample, no EUR/USD forecast; data start 2021, so no dev-block (2015-2020) coverage. **Status:** VERIFIED (text opened, summary-based).
+
+### CommBank newsroom, "How Australia's $5 trillion super pool could help move the Aussie dollar" (16 Nov 2026) (added 2026-12-10 R690)
+- **Link:** [commbank.com.au](https://www.commbank.com.au/articles/newsroom/2026/11/super-pool-could-help-move-aussie-dollar.html) (page opened 2026-12-10 R690; model-extracted summary; no byline, quotes C. Kong, extract of a CBA GEMR report, primary report UNVERIFIED).
+- **Design/finding:** descriptive. Super funds hedge about 20-30% of international listed equity; rising global shares -> funds sell foreign currency / buy AUD to hold hedge targets. Hedge book estimated about A$630bn. No timing (no month-end evidence), no flow sizes per rebalancing event, no regression, no OOS, no costs; AUD only, no EUR/USD.
+- **Relevance:** **None** for an item (no signed, lagged EUR/USD test). **Status:** VERIFIED (page opened, summary-based).
+
+### NAB Superannuation FX Hedging Survey 2021, findings summary (Nov 2021) (added 2026-12-10 R690)
+- **Link:** [business.nab.com.au](https://business.nab.com.au/wp-content/uploads/2021/11/nab-superannuation-fx-hedging-survey-2021-findings-summary.pdf) (PDF opened 2026-12-10 R690; model-extracted summary).
+- **Design/finding:** survey only; 72% of funds manage against a target foreign-currency exposure; hedging policy reviewed annually; no rebalancing timing, no FX return test, no EUR/USD mention.
+- **Relevance:** **None** for an item. **Status:** VERIFIED (PDF opened, summary-based).
+
+### Bergmann & Nitschke (2016), "The Kangaroo Bond Market", RBA Bulletin September 2016 (added 2026-12-10 R690)
+- **Link:** [rba.gov.au](https://www.rba.gov.au/publications/bulletin/2016/sep/6.html) (page opened 2026-12-10 R690; model-extracted summary).
+- **Design/finding:** descriptive. Issuance driven by a persistently positive AUD cross-currency basis; European supranationals/agencies (KfW, Rentenbank) are large issuers; no analysis of any exchange-rate effect, no FX return test.
+- **Relevance:** **None** for an item (no EUR/USD evidence; swap-hedged issuance has no obvious net spot flow). **Status:** VERIFIED (page opened, summary-based).

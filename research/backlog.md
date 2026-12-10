@@ -9067,3 +9067,17 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
   total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R690 (not an item; no item added)
+- 2026-12-10 R690 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "superannuation" 0, "Kangaroo bond" 0 (Kangaroo issuance named only in a
+  keyword list, R-note ~line 6451), "Formosa" 0; ~70 other candidate keywords (DST, TLTRO, IMM, NY cut, TGA, RRP, natural disaster,
+  GPIF, Uridashi, reverse Yankee, ...) already had entries. Angles: (a) Australian superannuation hedge-ratio rebalancing after
+  global equity moves -> EUR/USD (month-end or next day); (b) Kangaroo bond issuance by European issuers swapped to EUR -> EUR/USD.
+  Two standard searches. (a) Opened CommBank newsroom 16 Nov 2026 (CBA GEMR extract, primary UNVERIFIED): AUD only, descriptive,
+  no timing/test; opened NAB super FX hedging survey 2021: survey, no FX test. Melvin-Prins equity-hedging channel already logged.
+  (b) Opened Bergmann-Nitschke RBA Bulletin Sep 2016: issuance driven by AUD basis, no FX effect analysed. Other hits (CME
+  month-end page, RBA 2009 bulletin, NAB 2023/2025 insights, ECB OP 228, ECB IRE box) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). pytest 464 passed. 0 trials used (dev 262, val 9,
+  total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
