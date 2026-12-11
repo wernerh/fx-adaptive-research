@@ -9458,3 +9458,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   PDFs, Scope, NORD/LB, ECBC factbook) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R720 (not an item; no item added)
+- 2026-12-11 R720 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Champions League" 0, "hurricane" 2, "Super Bowl" 1; most US/euro-area
+  release, commodity, CEE-currency, holiday and weather angles already had entries. Angles: (a) European football results ->
+  next-day EUR/USD; (b) US hurricane landfall -> next-day EUR/USD. Two standard searches. (a) Opened CFA Digest 46(10) 2016:
+  STMicroelectronics minute prices during two 2010 World Cup matches, stocks only, no FX/test/costs. (b) Opened IMF WP 2024/186
+  (Nguyen-Nguyen) summary: monthly panel, 177 countries, EMDE depreciation over two years, no EUR/USD, no predictive test/costs.
+  Other hits (Porto/EUR/UCLouvain theses, MPRA 52874, Bologna WP817, core.ac.uk, Kizys FRL 2016, Finextra blog, IDEAS JIMF 157,
+  FEDS 2019-054, NSF PAR) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

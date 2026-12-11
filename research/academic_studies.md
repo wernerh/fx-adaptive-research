@@ -3789,3 +3789,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [page](https://www.globalcapital.com/article/28msrwf3i64sdcc8xoelh/covered-bonds/pfandbrief-issuers-could-look-away-from-euros) (opened 2026-12-11 R719; only metadata visible, paywalled; date not shown).
 - **Design/finding:** news note that PBB may issue USD/GBP Pfandbriefe after a euro benchmark. No data, no test, no EUR/USD returns.
 - **Relevance:** **None** for covered-bond issuance -> EUR/USD. **Status:** VERIFIED (page opened, metadata only).
+
+### Nguyen and Nguyen, "Currencies in Turbulence: Exploring the Impact of Natural Disasters on Exchange Rates", IMF WP 2024/186 (logged 2026-12-11 R720)
+- **Link:** [IMF page](https://www.imf.org/en/Publications/WP/Issues/2024/08/30/Currencies-in-Turbulence-Exploring-the-Impact-of-Natural-Disasters-on-Exchange-Rates-553991) (summary page opened 2026-12-11 R720).
+- **Design/finding:** monthly panel local projections, 177 countries, 1970-2019. Responses stronger in emerging/developing economies; non-pegged currencies depreciate up to ~6% over two years. No pair-level (EUR/USD) result, no predictive or trading test, no costs.
+- **Relevance:** **None** for US hurricane landfall -> next-day EUR/USD (monthly, home-currency depreciation in EMDEs, multi-year horizon). **Status:** VERIFIED (summary page opened).
+
+### CFA Institute Digest 46(10), "It Hurts (Stock Prices) When Your Team Is about to Lose a Soccer Match" (logged 2026-12-11 R720)
+- **Link:** [digest](https://rpc.cfainstitute.org/research/cfa-digest/2016/10/it-hurts-stock-prices-when-your-team-is-about-to-lose-a-soccer-match-digest-summary) (opened 2026-12-11 R720; original authors/journal not named on the page).
+- **Design/finding:** minute data on STMicroelectronics (Paris, Milan) during two 2010 World Cup group matches; prices fall as elimination becomes likely (mood effect). Stocks only, no FX, no trading test, no costs.
+- **Relevance:** **None** for European football results -> next-day EUR/USD. **Status:** VERIFIED (digest opened; underlying paper UNVERIFIED).
