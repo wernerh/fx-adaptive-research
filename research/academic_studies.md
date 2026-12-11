@@ -3700,3 +3700,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Corvinus repository](https://unipub.lib.uni-corvinus.hu/12808/) (abstract page opened 2026-12-11 R709).
 - **Design/finding:** event study on European defence-ETF constituents around two events (Nov 2024 election, Feb 2025 meeting): CAARs +5-6% and +16-18% over four days. No FX, no EUR/USD, two events only, outside dev/val.
 - **Relevance:** **None** (equities only; no defence-stock -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
+
+### Twomey, "Inside the currency market: DXY v WTI, EUR/USD vs Brent, EUR/USD forecast", FXStreet analysis, 16 May 2022 (added 2026-12-11 R710)
+- **Link:** [FXStreet](https://www.fxstreet.com/analysis/inside-the-currency-market-dxy-v-wti-eur-usd-vs-brent-eur-usd-forecast-202205160050) (page opened 2026-12-11 R710).
+- **Design/finding:** discretionary commentary by an independent trader; contemporaneous WTI-DXY correlation figures (+66% to +86%) with no method, period or test; nothing on the Brent-WTI spread. Verbatim: "Brent is overbought and must trade lower while EUR/USD is oversold and must trade higher." No lag, no OOS, no costs.
+- **Relevance:** **None** (no test; no Brent-WTI spread -> EUR/USD evidence). **Status:** VERIFIED (page opened).

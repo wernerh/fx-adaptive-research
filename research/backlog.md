@@ -9337,3 +9337,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R710 (not an item; no item added)
+- 2026-12-11 R710 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "brent-wti" 0, "crack spread" 0, "taiex" 0; ~60 other candidates (TGA, RRP,
+  triple witching, Columbus/Veterans Day, sovereign wealth, NPS, GPIF, TLTRO, carbon/EUA, Kospi, Hang Seng, ...) already had
+  entries. Angles: (a) Brent-WTI spread -> next-day EUR/USD; (b) Taiwan equity (TAIEX) returns -> next-day EUR/USD. Two standard
+  searches. (a) Opened Twomey FXStreet 16 May 2022: commentary, contemporaneous correlations, no spread, no test. (b) Opened the vLex
+  page of Chen-Hsu J. Forecasting 38(7) 2019 (stock-return differentials -> 1-day-ahead FX): already logged and already tested as
+  B35/E037 (NONE); not re-added. Other hits (UWM symposium, EIA, FRED graphs, eScholarship, TKU/DYU/UIC/MPRA PDFs, NDLTD records)
+  not opened, not cited. Entry in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; TAIEX angle reduces to the already-rejected E037 design).
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
