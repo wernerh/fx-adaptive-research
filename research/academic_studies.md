@@ -3894,3 +3894,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IntelliNews](https://www.intellinews.com/tracking-the-kazakh-tenge-rally-463720) (opened 2026-12-11 R730).
 - **Design/finding:** Commentary on 2026 KZT/USD appreciation (oil, trade surplus, carry inflows, exporter tax-date FX sales). No EUR/USD link, no statistics, no OOS, no costs.
 - **Relevance:** **None** for Kazakh tenge -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Bentsson, "How much does the ISK fluctuate?", Íslandsbanki, 2026-04-01 (logged 2026-12-11 R731)
+- **Link:** [Íslandsbanki](https://www.islandsbanki.is/en/news/how-much-does-the-isk-fluctuate) (opened 2026-12-11 R731).
+- **Design/finding:** Bank commentary; monthly BIS trade-weighted indices, 36-month rolling volatility of ISK vs NOK/SEK. Author calls it "a brief examination of the data, not a scholarly research project". No lagged/predictive test, no EUR/USD outcome, no OOS, no costs.
+- **Relevance:** **None** for Icelandic krona moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Aguiari-Falagiarda-Gartner-Ivanova, "Euro adoption and price increases in Bulgaria: separating myths from facts", ECB Blog, 2026-04-09 (logged 2026-12-11 R731)
+- **Link:** [ECB Blog](https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260409~cc951a0d29.en.html) (opened 2026-12-11 R731).
+- **Design/finding:** HICP inflation, price endings, perceived inflation and euro support after Bulgaria's euro adoption. No exchange-rate reaction measured, no EUR/USD, no predictive test.
+- **Relevance:** **None** for Bulgarian lev / euro adoption -> EUR/USD. **Status:** VERIFIED (opened).

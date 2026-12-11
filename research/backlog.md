@@ -9584,3 +9584,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-11 R731 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Icelandic krona" 0, "Bulgarian lev" 0. Angles: (a) Icelandic krona
+  moves -> next-day EUR/USD; (b) Bulgarian lev / euro-area accession -> EUR/USD. Two standard searches. (a) Opened Íslandsbanki
+  2026-04-01 note (Bentsson): monthly trade-weighted volatility commentary, no lagged test, no EUR/USD. (b) Opened ECB Blog
+  2026-04-09 (Aguiari et al.): price effects of euro adoption, no FX reaction measured. Other hits (visir.is PDF, FRED ISK tables,
+  CORE 268106337, BIS r260618g / speech 20260618, ECB ISK reference page, IMF CR 1islea2024002, tradingeconomics, ECB EB box
+  2025/08) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
