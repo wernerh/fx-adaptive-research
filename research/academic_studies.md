@@ -3854,3 +3854,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS abstract](https://ideas.repec.org/a/eme/ajemsp/ajems-09-2023-0347.html), DOI [10.1108/AJEMS-09-2023-0347](https://doi.org/10.1108/AJEMS-09-2023-0347) (abstract page opened 2026-12-11 R726; full text paywalled).
 - **Design/finding:** Event study of EGX30 abnormal returns around the March and October 2022 EGP devaluations; outcome is Egyptian equities only, two events, no FX-return outcome, no EUR/USD.
 - **Relevance:** **None** for Egyptian pound devaluations -> EUR/USD (two events, far below power floor). **Status:** VERIFIED (abstract only).
+
+### Spange & Sørensen, "Effects of Danmarks Nationalbank's Interventions in the Foreign Exchange Market", Monetary Review Q4 2016 (logged 2026-12-11 R727)
+- **Link:** [Danmarks Nationalbank PDF](https://www.nationalbanken.dk/media/ts2h0rfe/effects-of-dns-interventions-in-the-foreign-exchange-markets-mon4q-2016.pdf) (opened 2026-12-11 R727).
+- **Design/finding:** Daily EUR/DKK 2002-Oct 2016: event study (direction/stabilisation criteria, two-day windows), IV regression of krone changes on net intervention (lagged interventions as instruments), binomial tests, regime sub-periods. Outcome is EUR/DKK only; no EUR/USD, no predictive/OOS test, no costs.
+- **Relevance:** **None** for Danish krone / DN intervention -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Abouzaid & Boussedra, "Artificial intelligence and exchange rate forecasting: assessing predictive accuracy and macroeconomic sensitivity", Front. Appl. Math. Stat. 2025 (logged 2026-12-11 R727)
+- **Link:** [Frontiers](https://www.frontiersin.org/articles/10.3389/fams.2025.1654093), DOI [10.3389/fams.2025.1654093](https://doi.org/10.3389/fams.2025.1654093) (opened 2026-12-11 R727; first 100k of ~119k characters read).
+- **Design/finding:** Monthly EUR/USD 2014-2024 (n 129), LSTM/MLP/RF on lagged EUR/USD plus US/EZ macro; no clear holdout, no costs, internally inconsistent R2 figures. No El Niño/ENSO or climate variable at all (surfaced by an ENSO search).
+- **Relevance:** **None** for El Niño / ENSO -> EUR/USD (no climate predictor; monthly, no OOS/costs). **Status:** VERIFIED (opened).
