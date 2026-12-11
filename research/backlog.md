@@ -9470,3 +9470,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   FEDS 2019-054, NSF PAR) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R721 (not an item; no item added)
+- 2026-12-11 R721 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "tin price" 0, "canola" 0, "rhodium" 0, "potash" 0; nickel, zinc, cobalt,
+  fertiliser and most other commodity angles already had entries. Angles: (a) LME tin price changes -> next-day EUR/USD; (b) Euronext
+  rapeseed / ICE canola futures -> next-day EUR/USD. Four standard searches. (a) Opened Zakiah-Akbar-Fitriyanti ICEMAB 2024 (Atlantis
+  Press): monthly 2018-2023, Indonesian tin price/production/stocks vs IDR exchange rate, cointegration, no EUR/USD, no predictive
+  test, no OOS/costs. (b) Opened ProQuest thesis abstract 3355064406: daily canola/MATIF rapeseed/ZCE price transmission 2015-2026,
+  VECM/event study, no exchange-rate predictor or outcome. Zhang-Dufour-Galbraith (R648) and McCarthy-Snudden (R366) resurfaced,
+  already logged. Other hits (MPRA 89423/83564/97005, Essex/Glasgow theses, NBER c11859/w13901, ageconsearch DP187, MDPI
+  agriculture 12(5) 623, Euronext product pages) not opened this run, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

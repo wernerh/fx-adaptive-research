@@ -3799,3 +3799,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [digest](https://rpc.cfainstitute.org/research/cfa-digest/2016/10/it-hurts-stock-prices-when-your-team-is-about-to-lose-a-soccer-match-digest-summary) (opened 2026-12-11 R720; original authors/journal not named on the page).
 - **Design/finding:** minute data on STMicroelectronics (Paris, Milan) during two 2010 World Cup group matches; prices fall as elimination becomes likely (mood effect). Stocks only, no FX, no trading test, no costs.
 - **Relevance:** **None** for European football results -> next-day EUR/USD. **Status:** VERIFIED (digest opened; underlying paper UNVERIFIED).
+
+### Zakiah, Akbar & Fitriyanti, "Analysis of the Causality Relationship between World-Tin Prices, Tin Stock Prices, Tin Ore Production, and Exchange Rates in Indonesia", ICEMAB 2024 (Atlantis Press) (logged 2026-12-11 R721)
+- **Link:** [Atlantis Press](https://www.atlantis-press.com/proceedings/icemab-24/126006707) (abstract page opened 2026-12-11 R721).
+- **Design/finding:** monthly Jan 2018-Dec 2023; LME tin price, IDX tin stock, ore production and IDR exchange rate; cointegration, one-way causality production -> exchange rate. No EUR/USD, no daily/lagged predictive test, no OOS, no costs.
+- **Relevance:** **None** for LME tin -> next-day EUR/USD. **Status:** VERIFIED (abstract opened).
+
+### ProQuest thesis 3355064406, price transmission in the global oilseed complex (canola, MATIF rapeseed, ZCE) (logged 2026-12-11 R721)
+- **Link:** [ProQuest](https://www.proquest.com/docview/3355064406/$N) (abstract opened 2026-12-11 R721; title/author not shown on fetched page, UNVERIFIED).
+- **Design/finding:** daily futures 2015-2026; cointegration/VECM/event study of trade and geopolitical shocks across oilseed markets. No exchange-rate variable, no FX forecast, no OOS, no costs.
+- **Relevance:** **None** for rapeseed/canola -> next-day EUR/USD. **Status:** VERIFIED (abstract opened; metadata UNVERIFIED).
