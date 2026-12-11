@@ -3809,3 +3809,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ProQuest](https://www.proquest.com/docview/3355064406/$N) (abstract opened 2026-12-11 R721; title/author not shown on fetched page, UNVERIFIED).
 - **Design/finding:** daily futures 2015-2026; cointegration/VECM/event study of trade and geopolitical shocks across oilseed markets. No exchange-rate variable, no FX forecast, no OOS, no costs.
 - **Relevance:** **None** for rapeseed/canola -> next-day EUR/USD. **Status:** VERIFIED (abstract opened; metadata UNVERIFIED).
+
+### Rossi, Piccioni, Rossi & Cajueiro, "Brazilian Exchange Rate Forecasting in High Frequency", IDB Technical Note IDB-TN-2561, 2022 (logged 2026-12-11 R722)
+- **Link:** [IDB publications](https://publications.iadb.org/publications/english/document/Brazilian-Exchange-Rate-Forecasting-in-High-Frequency.pdf) (opened 2026-12-11 R722).
+- **Design/finding:** 1/5/15-minute USDBRL, 5 May-12 Nov 2021 (128 days); predictors DI futures, Ibovespa, WTI, gold, VIX, 17 FX rates (USDEUR among them). Contemporaneous fit beats random walk; true OOS beats it only with USDBRL futures (MSE ratio ~0.995-0.997), and not once the 17 currencies are added. No costs. EUR/USD is not forecast.
+- **Relevance:** **None** for Ibovespa -> next-day EUR/USD. **Status:** VERIFIED (PDF opened).
+
+### Hazan, Weiss & Yedid Levi, "Unintended Consequences: Israel's Pension Reform and the Dollar-Shekel Exchange Rate", Pinhas Sapir Center DP 7-2023 (logged 2026-12-11 R722)
+- **Link:** [Tel Aviv University](https://econ.tau.ac.il/sites/economy.tau.ac.il/files/media_server/Economics/Sapir/papers/2023/WP7-2023SAPIR.pdf) (opened 2026-12-11 R722).
+- **Design/finding:** monthly Jan 2008-Jun 2022; institutional investors' FX rebalancing moves USD/ILS (S&P 500 change as instrument, 2SLS). EUR/USD only a control; no predictive/OOS test; no costs.
+- **Relevance:** **None** for Tel Aviv equities/shekel -> next-day EUR/USD. **Status:** VERIFIED (PDF opened).

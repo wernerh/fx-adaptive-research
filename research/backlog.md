@@ -9483,3 +9483,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   agriculture 12(5) 623, Euronext product pages) not opened this run, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R722 (not an item; no item added)
+- 2026-12-11 R722 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Bovespa" 1 (keyword list only, never studied), "TASE"/"shekel" not logged;
+  most commodity, EM-currency, central-bank and release angles already had entries. Angles: (a) Ibovespa returns -> next-day EUR/USD;
+  (b) Tel Aviv equities / shekel -> next-day EUR/USD. Two standard searches. (a) Opened IDB Technical Note IDB-TN-2561 (Rossi,
+  Piccioni, Rossi, Cajueiro 2022): 1-15 min USDBRL forecasting May-Nov 2021, Ibovespa and USDEUR only as predictors of USDBRL; no
+  random-walk beat without USDBRL futures; EUR/USD not a target, no costs. (b) Opened Sapir Center DP 7-2023 (Hazan, Weiss, Yedid
+  Levi): monthly USD/ILS and institutional hedging 2008-2022, 2SLS, EUR/USD only a control, no predictive test, no costs. Other hits
+  (core.ac.uk 491624086, Bayes WP-EMG-03-2022, Phylaktis-Ehab 2025, Insper/PUC-Rio/Brunel/Kent/EUR theses, arXiv 1904.09214, Globes,
+  BoI PDF) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
