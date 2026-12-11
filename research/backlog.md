@@ -9362,3 +9362,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   RMB news, PHBS, BIS WP 714, Skidmore, news pages) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R712 (not an item; no item added)
+- 2026-12-11 R712 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "gasoline" 0, "diesel" 0, "cboe put/call" 0, "swiss watch" 0; ~70 other
+  candidates (Banxico, Baltic Dry, lumber, semiconductors, GDT, iron ore, Google Trends, GDELT, put-call, month-end, golden week,
+  ...) already had entries. Angles: (a) US retail gasoline/diesel price changes -> next-day EUR/USD; (b) Cboe equity put/call ratio
+  -> next-day EUR/USD. Two standard searches. (a) Opened Deltas-Polemis MPRA 91698 (2019): FX -> European retail gasoline pass-
+  through, wrong direction, no FX forecast. (b) Search returned no equity put/call -> FX study; opened Hoque-Le-Hassan IMFI 2020
+  PDF (already logged): currency-option smirk, not put/call, options data not available. BoE SWP 964 (Czech-Della Corte et al.)
+  already logged R388. Other hits (core.ac.uk PDFs, NBER Pan 2003, AEA 2023 program, Bayes WP-EMG-03-2022, OeNB MOP 2008, NBER
+  w17998, ERF 884, Massey, UPF 1461, MPRA 105056) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

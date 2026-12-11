@@ -3715,3 +3715,12 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [RBA](https://www.rba.gov.au/publications/bulletin/2016/dec/6.html) (page opened 2026-12-11 R711).
 - **Design/finding:** 20-minute windows (-10/+10 min) around Chinese GDP, activity, trade and CPI releases, 2000-2016; measures extra absolute AUD/USD (and ASX/bond futures) movement only. No total social financing / credit data, no direction, no surprise measure, no post-window drift, no EUR/USD. (Page text and Table 2 disagree on the GDP magnitude, 0.5 pp vs 0.06%; not used.)
 - **Relevance:** **None** (volatility only, AUD/USD; no TSF -> EUR/USD evidence). **Status:** VERIFIED (page opened).
+
+### Deltas & Polemis, "Exchange Rate vs Foreign Price Pass-through: Evidence from the European Gasoline Market", MPRA Paper 91698, 2019 (added 2026-12-11 R712)
+- **Link:** [MPRA](https://mpra.ub.uni-muenchen.de/91698) (abstract page opened 2026-12-11 R712).
+- **Design/finding:** pass-through of the dollar exchange rate and dollar-quoted wholesale gasoline prices into European retail gasoline prices. Verbatim: "European retail gasoline prices respond slower to changes in the dollar exchange rate". Direction is FX -> retail fuel prices; no FX-return forecast, no EUR/USD return test, no OOS, no costs.
+- **Relevance:** **None** (wrong direction; no gasoline/diesel price -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
+
+### Hoque, Le & Hassan (2020), "Does currency smirk predict foreign exchange return?", IMFI 17(3) (re-opened 2026-12-11 R712; first logged above, entry stays as written)
+- **Link:** [PDF](https://www.businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/14013/IMFI_2020_03_Hoque.pdf) (opened 2026-12-11 R712).
+- **Note:** found while searching for equity put-call ratio -> next-day EUR/USD. The predictor is a currency-option implied-vol smirk (Nasdaq World Currency Options, 2010-2014), not an equity put-call ratio; no costs. Same conclusion as the original entry: options data not in the repo, not downloadable on the runner. No new item.
