@@ -9399,3 +9399,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R715 (not an item; no item added)
+- 2026-12-11 R715 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "zinc" 0, "cobalt" 0, "molybdenum" 0, "rare earth" 0, "pulp" 0; nickel,
+  steel, rubber, palladium, platinum, lithium, uranium already had entries. Angles: (a) LME zinc returns -> next-day EUR/USD;
+  (b) cobalt price changes -> next-day EUR/USD. Two standard searches. (a) Opened Pincheira Brown-Hardy MPRA 83564 (2018):
+  monthly, CLP/USD -> base metals (incl. zinc), wrong direction, no EUR/USD, no costs. (b) Search returned no cobalt -> FX study;
+  opened SMM "Cobalt Pricing Basics" (26 Jun 2024): explainer, no test. Other hits (MPRA 89423, SMM zinc morning reviews,
+  metal.com news, metals-api blogs, Trading Economics, StoneX, Fastmarkets) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

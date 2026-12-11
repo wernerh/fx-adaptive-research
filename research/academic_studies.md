@@ -3744,3 +3744,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [page](https://www.cfr.org/blog/what-does-taiwans-hidden-forward-book-mean-taiwans-financial-stability-and-us-currency-policy) (opened 2026-12-11 R714).
 - **Design/finding:** commentary on Taiwan central-bank intervention, TWD and life insurers' USD hedging costs. No test; the euro is never mentioned.
 - **Relevance:** **None** (no insurer-flow -> EUR/USD evidence). **Status:** VERIFIED (page opened).
+
+### Pincheira Brown & Hardy (2018), "Forecasting Base Metal Prices with Commodity Currencies", MPRA Paper 83564 (logged 2026-12-11 R715)
+- **Link:** [PDF](https://mpra.ub.uni-muenchen.de/83564/1/MPRA_paper_83564.pdf) (opened 2026-12-11 R715).
+- **Design/finding:** monthly/quarterly, 1999-2017; lagged CLP/USD returns predict LME metal returns (aluminium, copper, lead, nickel, tin, zinc, LME index), Clark-McCracken ENCNEW OOS tests; small, unstable OOS R2 (~2% monthly). Direction is FX -> metals; no EUR/USD, no daily data, no costs.
+- **Relevance:** **None** for next-day EUR/USD (wrong direction, wrong pair, monthly). **Status:** VERIFIED (PDF opened).
+
+### SMM (2024), "Cobalt Pricing Basics What You Need to Know", news.metal.com, 26 Jun 2024 (logged 2026-12-11 R715)
+- **Link:** [page](https://news.metal.com/newscontent/102820969/cobalt-pricing-basics-what-you-need-to-know) (opened 2026-12-11 R715).
+- **Design/finding:** explainer on cobalt price drivers; mentions the dollar only in general terms. No test, no EUR/USD.
+- **Relevance:** **None**. **Status:** VERIFIED (page opened).
