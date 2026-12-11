@@ -3754,3 +3754,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [page](https://news.metal.com/newscontent/102820969/cobalt-pricing-basics-what-you-need-to-know) (opened 2026-12-11 R715).
 - **Design/finding:** explainer on cobalt price drivers; mentions the dollar only in general terms. No test, no EUR/USD.
 - **Relevance:** **None**. **Status:** VERIFIED (page opened).
+
+### Lee & Brahmasrene (2019), "Long-run and Short-run Causality from Exchange Rates to the Korea Composite Stock Price Index", J. Asian Finance, Economics and Business 6(2):257-267 (logged 2026-12-11 R716)
+- **Link:** [PDF](https://www.koreascience.or.kr/article/JAKO201915658235013.pdf) (opened 2026-12-11 R716; returned by a search for DRAM prices and the Korean won).
+- **Design/finding:** monthly 1986-2018, KRW per USD/EUR/JPY/CNY vs KOSPI with M2, CPI, CD rate; Johansen/VECM, block-exogeneity Wald tests; in-sample only. No DRAM or semiconductor prices, no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for DRAM -> next-day EUR/USD. **Status:** VERIFIED (PDF opened).
+
+### Twomey (2021), "Currency market: SONIA averages, BOE Watch, GBP/USD", FXStreet, 15 Dec 2021 (logged 2026-12-11 R716)
+- **Link:** [page](https://www.fxstreet.com/analysis/currency-market-sonia-averages-boe-watch-gbp-usd-202112151134) (opened 2026-12-11 R716).
+- **Design/finding:** trader commentary on SONIA and GBP/USD ranges/levels. No regression, test or sample; no EUR/USD.
+- **Relevance:** **None**. **Status:** VERIFIED (page opened).

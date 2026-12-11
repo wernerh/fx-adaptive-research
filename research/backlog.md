@@ -9411,3 +9411,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R716 (not an item; no item added)
+- 2026-12-11 R716 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "DRAM" 0, "memory chip" 0, "SONIA" 0; semiconductor, KOSPI, TAIEX,
+  €STR and cross-currency-basis angles already had entries. Angles: (a) DRAM / memory-chip price changes -> next-day EUR/USD;
+  (b) SONIA / sterling money-market rate changes -> next-day EUR/USD. Three standard searches. (a) DIGITIMES hit returned "access
+  denied" (not cited); opened Lee-Brahmasrene JAFEB 6(2) 2019: monthly KRW rates -> KOSPI VECM, no DRAM, no EUR/USD, in-sample
+  only. (b) Opened Twomey FXStreet 15 Dec 2021: commentary, no test, no EUR/USD. Other hits (asiae.co.kr export-price news,
+  udn.com, fnnews, heraldcorp, khan.co.kr, ICMAIF/City/UCR/NBER/Bayes/Nottingham FX-forecasting PDFs, PMC11620117, equalsmoney,
+  convera, CME, MNI, Bruegel) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
