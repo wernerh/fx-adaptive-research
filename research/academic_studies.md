@@ -3904,3 +3904,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ECB Blog](https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260409~cc951a0d29.en.html) (opened 2026-12-11 R731).
 - **Design/finding:** HICP inflation, price endings, perceived inflation and euro support after Bulgaria's euro adoption. No exchange-rate reaction measured, no EUR/USD, no predictive test.
 - **Relevance:** **None** for Bulgarian lev / euro adoption -> EUR/USD. **Status:** VERIFIED (opened).
+
+### Nedeljkovic-Urosevic, "Determinants of the Dinar-Euro Nominal Exchange Rate", NBS Working Paper 18, May 2011 (logged 2026-12-11 R732)
+- **Link:** [EconPapers RePEc:nsb:wppnbs:18](https://econpapers.repec.org/RePEc:nsb:wppnbs:18) (opened 2026-12-11 R732).
+- **Design/finding:** Daily RSD/EUR Sep 2006-Jun 2010; past returns significant pre-crisis, NBS interventions effective with a delay. No EUR/USD outcome, no formal OOS test, no costs.
+- **Relevance:** **None** for Serbian dinar moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Aliu-Apanovych-Bajra-Nuhiu, "Assessing the impact of the Russia-Ukraine war and COVID-19 on selected European currencies and key commodities", JBEM 25(5), Nov 2024 (logged 2026-12-11 R732)
+- **Link:** [DOAJ](https://doaj.org/article/bda82b0baa784f1f98f22a40166dc8e8), DOI 10.3846/jbem.2024.22518 (DOAJ abstract page opened 2026-12-11 R732).
+- **Design/finding:** TVP-VAR dynamic connectedness among RUB, CZK, PLN, HUF, SEK, BGN, DKK, RON, UAH, TRY and commodities. No EUR/USD, no lagged/predictive signed-return test, no OOS, no costs.
+- **Relevance:** **None** for Ukrainian hryvnia shocks -> next-day EUR/USD. **Status:** VERIFIED (abstract page opened).
