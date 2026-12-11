@@ -9349,3 +9349,16 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited. Entry in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; TAIEX angle reduces to the already-rejected E037 design).
   0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R711 (not an item; no item added)
+- 2026-12-11 R711 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "property developer" 0, "china property" 0, "evergrande" 0, "social
+  financing" 0; ~90 other candidates (TARGET2, Norges Bank, swap lines, elections, G7/G20, EM currencies, weather, sports, ...)
+  already had entries. Angles: (a) Chinese property-developer stress (Evergrande etc.) -> next-day EUR/USD; (b) China total social
+  financing (TSF) releases -> EUR/USD. Two standard searches. (a) Opened Manso arXiv 2602.19740: daily volatility network of
+  Chinese developers' stocks, no FX, no signed returns, no forecast/costs. (b) Opened Mathews RBA Bulletin Dec 2016: 20-min
+  absolute AUD/USD volatility around GDP/activity/trade/CPI releases, no TSF, no direction or drift, no EUR/USD. Other hits (Shahzad
+  2025 PDF, AMRO note, Finance Research Letters 50, JRFM 15(8), IMF WP/2025/133, PUC Chile DT 577 / GTV China News, Buffalo State
+  RMB news, PHBS, BIS WP 714, Skidmore, news pages) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

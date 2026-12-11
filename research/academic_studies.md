@@ -3705,3 +3705,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [FXStreet](https://www.fxstreet.com/analysis/inside-the-currency-market-dxy-v-wti-eur-usd-vs-brent-eur-usd-forecast-202205160050) (page opened 2026-12-11 R710).
 - **Design/finding:** discretionary commentary by an independent trader; contemporaneous WTI-DXY correlation figures (+66% to +86%) with no method, period or test; nothing on the Brent-WTI spread. Verbatim: "Brent is overbought and must trade lower while EUR/USD is oversold and must trade higher." No lag, no OOS, no costs.
 - **Relevance:** **None** (no test; no Brent-WTI spread -> EUR/USD evidence). **Status:** VERIFIED (page opened).
+
+### Manso, "Volatility Spillovers in China's Real Estate Crisis: A Network Approach", arXiv 2602.19740 (added 2026-12-11 R711)
+- **Link:** [arXiv HTML v1](https://arxiv.org/html/2602.19740v1) (page opened 2026-12-11 R711).
+- **Design/finding:** daily Garman-Klass volatility of 97 Shanghai/Shenzhen-listed Chinese real-estate developers; 100-day rolling elastic-net VAR with Diebold-Yilmaz connectedness around the "three red lines", Evergrande, Kaisa and Country Garden events. Volatility of Chinese equities only; no exchange rates, no signed returns, no forecast evaluation, no costs.
+- **Relevance:** **None** (no property-developer stress -> EUR/USD evidence). **Status:** VERIFIED (page opened).
+
+### Mathews, "The Effect of Chinese Macroeconomic News on Australian Financial Markets", RBA Bulletin, December 2016 (added 2026-12-11 R711)
+- **Link:** [RBA](https://www.rba.gov.au/publications/bulletin/2016/dec/6.html) (page opened 2026-12-11 R711).
+- **Design/finding:** 20-minute windows (-10/+10 min) around Chinese GDP, activity, trade and CPI releases, 2000-2016; measures extra absolute AUD/USD (and ASX/bond futures) movement only. No total social financing / credit data, no direction, no surprise measure, no post-window drift, no EUR/USD. (Page text and Table 2 disagree on the GDP magnitude, 0.5 pp vs 0.06%; not used.)
+- **Relevance:** **None** (volatility only, AUD/USD; no TSF -> EUR/USD evidence). **Status:** VERIFIED (page opened).
