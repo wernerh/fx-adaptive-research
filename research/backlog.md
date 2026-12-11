@@ -9325,3 +9325,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R709 (not an item; no item added)
+- 2026-12-11 R709 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "automaker"/"carmaker"/"auto stock" 0, "defence stock" 0; other candidates
+  (bank stocks, SX7E, semiconductor, LNG/TTF, natural disasters, Philippine peso) already had entries. Angles: (a) European
+  automaker stock returns -> next-day EUR/USD; (b) European defence-stock returns -> EUR/USD. Two standard searches. (a) Opened El
+  Khoury IJMEF 8(1) 2015 abstract: monthly 2003-2012, FX -> automaker returns (wrong direction), no OOS/costs. (b) Opened Covachev-
+  Fazakas Defence and Peace Economics 2026 abstract: two-event equity event study, no FX. Other hits (Allayannis exposure PDF, EUR/
+  Lund/Vienna/LUT/Vaasa/ISCTE/UMa theses, vLex, CFO.com, Unibs Econ. Letters PDF, CEPR column) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

@@ -3690,3 +3690,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS](https://ideas.repec.org/h/eme/csefzz/s1569-37592024000113b005.html) (abstract page opened 2026-12-10 R708).
 - **Design/finding:** monthly 2011-2020 multiple regression (Excel) of Sensex/Nifty on USD, EUR, JPY rates and inflation; direction reversed (FX -> stocks), quote basis unclear, no causality test, no OOS, no costs.
 - **Relevance:** **None** (monthly, wrong direction; no Sensex -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
+
+### El Khoury, "Do macroeconomic factors matter for stock returns? Evidence from the European automotive industry", International Journal of Monetary Economics and Finance 8(1), 71-84, 2015 (added 2026-12-11 R709)
+- **Link:** [IDEAS](https://ideas.repec.org/a/ids/ijmefi/v8y2015i1p71-84.html) (abstract page opened 2026-12-11 R709).
+- **Design/finding:** monthly Jan 2003-Apr 2012, nine European automakers, 15 macro variables; the exchange rate (pair not stated) is a regressor that "positively affect[s] stock return". Direction reversed (FX -> stocks), no OOS, no costs.
+- **Relevance:** **None** (monthly, wrong direction; no automaker -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
+
+### Covachev & Fazakas, "The effects of the 2024 U.S. presidential election and the 2025 Trump-Zelenskyy meeting on European defence stocks: an event study analysis", Defence and Peace Economics, 2026 (added 2026-12-11 R709)
+- **Link:** [Corvinus repository](https://unipub.lib.uni-corvinus.hu/12808/) (abstract page opened 2026-12-11 R709).
+- **Design/finding:** event study on European defence-ETF constituents around two events (Nov 2024 election, Feb 2025 meeting): CAARs +5-6% and +16-18% over four days. No FX, no EUR/USD, two events only, outside dev/val.
+- **Relevance:** **None** (equities only; no defence-stock -> EUR/USD evidence). **Status:** VERIFIED (abstract page opened).
