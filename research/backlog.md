@@ -9554,3 +9554,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R728 (not an item; no item added)
+- 2026-12-11 R728 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Indonesian rupiah" 0, "Nigerian naira" 0. Angles: (a) Indonesian rupiah
+  moves -> next-day EUR/USD; (b) Nigerian naira devaluations -> EUR/USD. Two standard searches. (a) Opened IDEAS abstract of
+  Cadarajat-Lubis BMEB 14(4) 2012: daily IDR/USD onshore/offshore EGARCH spillovers, no EUR/USD/OOS/costs. (b) Opened IMF
+  selected issues sipea2026045: monthly naira/USD pass-through BVAR, no EUR/USD/OOS/costs. Other hits (Scribd, Unmul/Polibatam/UIN
+  journals, CORE 357744748/322570164, UI EFI 69(2), arXiv 2506.18738, Emerald SEF-09-2018-0296, AllAfrica/Rio Times naira notes,
+  NBER f230706, Borsa Istanbul Review 2018, AJOL EPR, IMF CR 1ngaea2026002, cui wpaper 0050, ERL, OMEE) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

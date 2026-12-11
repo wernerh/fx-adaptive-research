@@ -3864,3 +3864,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Frontiers](https://www.frontiersin.org/articles/10.3389/fams.2025.1654093), DOI [10.3389/fams.2025.1654093](https://doi.org/10.3389/fams.2025.1654093) (opened 2026-12-11 R727; first 100k of ~119k characters read).
 - **Design/finding:** Monthly EUR/USD 2014-2024 (n 129), LSTM/MLP/RF on lagged EUR/USD plus US/EZ macro; no clear holdout, no costs, internally inconsistent R2 figures. No El Niño/ENSO or climate variable at all (surfaced by an ENSO search).
 - **Relevance:** **None** for El Niño / ENSO -> EUR/USD (no climate predictor; monthly, no OOS/costs). **Status:** VERIFIED (opened).
+
+### Cadarajat & Lubis, "Offshore and Onshore IDR Market: Evidence on Information Spillover", Bulletin of Monetary Economics and Banking 14(4) 2012, pp. 343-368 (logged 2026-12-11 R728)
+- **Link:** [IDEAS/RePEc](https://ideas.repec.org/a/idn/journl/v14y2012i4ap343-368.html) (abstract page opened 2026-12-11 R728).
+- **Design/finding:** Daily IDR/USD 2008-2011, EGARCH mean/volatility spillovers between offshore NDF, onshore spot and forward rupiah markets. No EUR/USD, no lagged predictive test of another pair, no OOS, no costs.
+- **Relevance:** **None** for Indonesian rupiah -> next-day EUR/USD. **Status:** VERIFIED (opened, abstract page).
+
+### IMF staff, "Official and Parallel Exchange Rates, 2007-2025" (Nigeria selected issues, sipea2026045), 2026 (logged 2026-12-11 R728)
+- **Link:** [IMF](https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026045.pdf.md) (opened 2026-12-11 R728).
+- **Design/finding:** Monthly 2007M1-2025M9 Bayesian VAR of naira/USD pass-through to Nigerian CPI, 2023 unification. No EUR/USD outcome, in-sample impulse responses only, no OOS, no costs.
+- **Relevance:** **None** for Nigerian naira devaluations -> EUR/USD. **Status:** VERIFIED (opened).
