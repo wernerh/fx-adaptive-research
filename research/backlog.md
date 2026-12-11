@@ -9496,3 +9496,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   BoI PDF) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R723 (not an item; no item added)
+- 2026-12-11 R723 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "South African rand" 1, "Mexican peso" 1 (both only as side mentions in
+  commodity-currency entries; never studied as EUR/USD predictors). Angles: (a) South African rand moves -> next-day EUR/USD;
+  (b) Mexican peso moves -> next-day EUR/USD. Two standard searches. (a) Opened SARB WP/21/15 (Greenwood-Nimmo, Steenkamp, van
+  Jaarsveld 2021): daily 20-currency LASSO-VAR connectedness 2006-2021, in-sample variance shares only, no OOS return forecast, no
+  costs. (b) Basnarkov et al. arXiv 1906.10388 resurfaced (abstract re-opened: 1-minute lead-lag, most pairs no lagged effect, no
+  OOS/costs), already logged. Other hits (MDPI Economies 13(8) 232, core.ac.uk 188867191, IDEAS oaefxx 2020 / ersawp 50, OECD,
+  REMEF 1127, USP Economia Aplicada, Monex FX reports) not opened, not cited. Entry in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

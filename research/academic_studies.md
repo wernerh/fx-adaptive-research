@@ -3819,3 +3819,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Tel Aviv University](https://econ.tau.ac.il/sites/economy.tau.ac.il/files/media_server/Economics/Sapir/papers/2023/WP7-2023SAPIR.pdf) (opened 2026-12-11 R722).
 - **Design/finding:** monthly Jan 2008-Jun 2022; institutional investors' FX rebalancing moves USD/ILS (S&P 500 change as instrument, 2SLS). EUR/USD only a control; no predictive/OOS test; no costs.
 - **Relevance:** **None** for Tel Aviv equities/shekel -> next-day EUR/USD. **Status:** VERIFIED (PDF opened).
+
+### Greenwood-Nimmo, Steenkamp & van Jaarsveld, "Risk and Return Spillovers in a Global Model of the Foreign Exchange Network", SARB WP/21/15, 2021 (logged 2026-12-11 R723)
+- **Link:** [SARB PDF](https://www.resbank.co.za/content/dam/sarb/publications/working-papers/2021/WP%202115.pdf) (opened 2026-12-11 R723).
+- **Design/finding:** daily returns and realised moments from 5-minute mid-rates, 20 currencies vs USD (incl. USDZAR, USDEUR), Jul 2006-Feb 2021; LASSO sparse VAR with Diebold-Yilmaz connectedness, 10-day horizon, 250-day rolling windows. In-sample connectedness only; EUR, NOK, SEK are net transmitters, strong spillovers inside the European block. No OOS return forecast, no trading test, no costs.
+- **Relevance:** **None** for ZAR moves -> next-day EUR/USD (no signed lagged predictive test). **Status:** VERIFIED (PDF opened).
