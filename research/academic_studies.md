@@ -3844,3 +3844,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IMF catalogue page](https://www.imf.org/external/pubs/cat/longres.aspx?sk=2904.0) (abstract page opened 2026-12-11 R725).
 - **Design/finding:** Theoretical contagion model via sovereign risk premia, calibrated to Argentina's 1995 Tequila turmoil. Pre-euro, no EUR/USD, no predictive/lagged test, no OOS, no costs.
 - **Relevance:** **None** for Argentine peso shocks -> next-day EUR/USD. **Status:** VERIFIED (abstract only).
+
+### Nguyen, "Exchange Rate Dynamics", ch. 41 of *Applying Tidy Finance with Python to Vietnam*, 2026 (logged 2026-12-11 R726)
+- **Link:** [online book chapter](https://mikenguyen13.github.io/tidy_finance_vn/57_exchange_rate.html) (opened 2026-12-11 R726; first 100k of ~179k characters read, table of contents fully read).
+- **Design/finding:** Teaching chapter on VND/USD: interest parity, carry returns, GARCH volatility; EUR appears only in contemporaneous cross-rate correlations and descriptive tables; notes the random walk is hard to beat for VND/USD. No lagged VND -> EUR/USD test, no OOS, no costs.
+- **Relevance:** **None** for Vietnamese dong / SBV reference-rate moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Elroukh, "The reaction of the Egyptian stock market to recurring devaluations: an event study approach", AJEMS 15(3) 519-533, 2024 (logged 2026-12-11 R726)
+- **Link:** [IDEAS abstract](https://ideas.repec.org/a/eme/ajemsp/ajems-09-2023-0347.html), DOI [10.1108/AJEMS-09-2023-0347](https://doi.org/10.1108/AJEMS-09-2023-0347) (abstract page opened 2026-12-11 R726; full text paywalled).
+- **Design/finding:** Event study of EGX30 abnormal returns around the March and October 2022 EGP devaluations; outcome is Egyptian equities only, two events, no FX-return outcome, no EUR/USD.
+- **Relevance:** **None** for Egyptian pound devaluations -> EUR/USD (two events, far below power floor). **Status:** VERIFIED (abstract only).
