@@ -3824,3 +3824,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [SARB PDF](https://www.resbank.co.za/content/dam/sarb/publications/working-papers/2021/WP%202115.pdf) (opened 2026-12-11 R723).
 - **Design/finding:** daily returns and realised moments from 5-minute mid-rates, 20 currencies vs USD (incl. USDZAR, USDEUR), Jul 2006-Feb 2021; LASSO sparse VAR with Diebold-Yilmaz connectedness, 10-day horizon, 250-day rolling windows. In-sample connectedness only; EUR, NOK, SEK are net transmitters, strong spillovers inside the European block. No OOS return forecast, no trading test, no costs.
 - **Relevance:** **None** for ZAR moves -> next-day EUR/USD (no signed lagged predictive test). **Status:** VERIFIED (PDF opened).
+
+### Krohn, Sushko & Synsatayakul, "Foreign investor feedback trading in an emerging financial market", BIS WP 1154, 2023 (logged 2026-12-11 R724)
+- **Link:** [BIS PDF](https://www.bis.org/publ/work1154.pdf) (opened 2026-12-11 R724).
+- **Design/finding:** Thai FX, equity and bond markets; buy/sell volumes by investor type; foreign investors momentum-trade and their order-flow innovations predict later Thai returns, with locals following with a lag. No EUR/USD, no OOS test, no costs.
+- **Relevance:** **None** for Thai baht moves -> next-day EUR/USD (Thai-market outcomes only; order-flow data not in repo). **Status:** VERIFIED (opened).
+
+### Kyriazis & Corbet, "The role of international currency spillovers in shaping exchange rate dynamics in Latin America", QREF 94, 2024, pp. 1-10 (logged 2026-12-11 R724)
+- **Link:** [EconPapers](https://econpapers.repec.org/RePEc:eee:quaeco:v:94:y:2024:i:c:p:1-10) (abstract page opened 2026-12-11 R724).
+- **Design/finding:** Quantile-VAR connectedness between major currencies and LatAm currencies incl. COVID-19 and Russia-Ukraine periods; BRL and PEN are spillover generators, ARS/UYU absorbers. In-sample connectedness only; EUR/USD not named; no lagged signed test, OOS or costs.
+- **Relevance:** **None** for Colombian peso / Peruvian sol -> next-day EUR/USD. **Status:** VERIFIED (abstract only).

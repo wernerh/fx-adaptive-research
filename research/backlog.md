@@ -9508,3 +9508,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   REMEF 1127, USP Economia Aplicada, Monex FX reports) not opened, not cited. Entry in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R724 (not an item; no item added)
+- 2026-12-11 R724 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Thai baht" 0, "Colombian peso" 0, "Peruvian" 0. Angles: (a) Thai baht
+  moves -> next-day EUR/USD; (b) Colombian peso / Peruvian sol moves -> next-day EUR/USD. Two standard searches. (a) Opened BIS WP
+  1154 (Krohn, Sushko, Synsatayakul 2023): Thai order-flow feedback trading, Thai-market outcomes only, no EUR/USD/OOS/costs.
+  (b) Opened EconPapers abstract of Kyriazis-Corbet QREF 94 (2024): Quantile-VAR LatAm connectedness, PEN a spillover generator,
+  in-sample only, EUR/USD not named, no lagged/OOS/costs. Other hits (TER Thai journal, V-Lab pages, AOF 2008 paper, Georgetown GCG
+  4386, BanRep be_1171/be_890, BCRP 2021, Redalyc, Mendeley) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
