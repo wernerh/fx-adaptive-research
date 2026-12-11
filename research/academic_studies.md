@@ -3779,3 +3779,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [page](https://russellinvestments.com/content/ri/us/en/insights/russell-research/2026/11/holiday-trading-effect.html) (opened 2026-12-11 R718).
 - **Design/finding:** descriptive volume/liquidity note across asset classes; FX volume around Christmas Eve / Boxing Day about 20-30% of normal; costs described qualitatively. No pair-level returns, no EUR/USD, no trading test; internal inconsistency on late-December FX volume (50-80% vs 30-50% below normal).
 - **Relevance:** **None** for a Boxing Day / holiday-thin-liquidity EUR/USD direction test (liquidity only, ~5 dev events). **Status:** VERIFIED (page opened).
+
+### Aliyev, Eylasov & Gasim (2023), "Consequences of Russian invasion on Ukraine: evidence from foreign exchange rates", Journal of Risk Finance, doi:10.1108/JRF-05-2022-0127 (logged 2026-12-11 R719)
+- **Link:** [IDEAS/RePEc abstract](https://ideas.repec.org/a/eme/jrfpps/jrf-05-2022-0127.html) (opened 2026-12-11 R719; full text paywalled, not opened). Author list as shown in search metadata, UNVERIFIED beyond the abstract page.
+- **Design/finding:** daily EUR/RUB, EUR/USD, EUR/JPY, EUR/GBP, EUR/CNY, 1 Nov 2021 - 1 May 2022 (137 obs); IRF, variance decomposition, SVAR, VECM; cointegration among the rates. In-sample only, no predictive/OOS test, no costs.
+- **Relevance:** **None** for a rouble-shock -> next-day EUR/USD signal (one crisis episode, 137 obs, entirely outside a usable dev window design; no tradable lagged result). **Status:** VERIFIED (abstract page opened).
+
+### GlobalCapital, "Pfandbrief issuers could look away from euros" (logged 2026-12-11 R719)
+- **Link:** [page](https://www.globalcapital.com/article/28msrwf3i64sdcc8xoelh/covered-bonds/pfandbrief-issuers-could-look-away-from-euros) (opened 2026-12-11 R719; only metadata visible, paywalled; date not shown).
+- **Design/finding:** news note that PBB may issue USD/GBP Pfandbriefe after a euro benchmark. No data, no test, no EUR/USD returns.
+- **Relevance:** **None** for covered-bond issuance -> EUR/USD. **Status:** VERIFIED (page opened, metadata only).

@@ -9447,3 +9447,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; both angles ~5 dev events, below power floor). 0 trials used
   (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R719 (not an item; no item added)
+- 2026-12-11 R719 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "rouble" 0, "covered bond" 0, "Pfandbrief" 0; most commodity, central-bank,
+  release, peg and crypto angles already had entries. Angles: (a) Russian rouble shocks -> next-day EUR/USD; (b) euro covered-bond
+  (Pfandbrief) issuance -> EUR/USD. Two standard searches. (a) Opened IDEAS abstract of JRF-05-2022-0127: daily EUR/RUB, EUR/USD
+  etc., Nov 2021-May 2022 (137 obs), SVAR/VECM in-sample, no predictive test, no costs. (b) Opened GlobalCapital Pfandbrief note:
+  issuance news only, no test. Other hits (arXiv 2205.09179, univie thesis, JPolMo 2026, Applied Econ 2025, pfandbrief.de/vdp
+  PDFs, Scope, NORD/LB, ECBC factbook) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
