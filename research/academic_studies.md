@@ -3724,3 +3724,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 ### Hoque, Le & Hassan (2020), "Does currency smirk predict foreign exchange return?", IMFI 17(3) (re-opened 2026-12-11 R712; first logged above, entry stays as written)
 - **Link:** [PDF](https://www.businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/14013/IMFI_2020_03_Hoque.pdf) (opened 2026-12-11 R712).
 - **Note:** found while searching for equity put-call ratio -> next-day EUR/USD. The predictor is a currency-option implied-vol smirk (Nasdaq World Currency Options, 2010-2014), not an equity put-call ratio; no costs. Same conclusion as the original entry: options data not in the repo, not downloadable on the runner. No new item.
+
+### Robinson (2022), "The U.S. Dollar's Influence on ICE Cotton Futures", Southern Ag Today, 17 Jan 2022 (logged 2026-12-11 R713)
+- **Link:** [page](https://sat-wp.afpc.tamu.edu/?p=31788) (opened 2026-12-11 R713).
+- **Design/finding:** extension commentary; contemporaneous inverse pattern between the dollar index and nearby ICE cotton futures, direction dollar -> cotton (export competitiveness). No statistical test, no lags, no OOS, no costs; author notes the DXY basket (incl. EUR) is a poor cotton-trade proxy and the relation broke down in 2013.
+- **Relevance:** **None** (wrong direction, descriptive; no cotton -> next-day EUR/USD evidence). **Status:** VERIFIED (page opened).
+
+### Brorsen, Oellermann & Farris (1988/1989), "The Live Cattle Futures Market and Daily Cash Price Movements", AAEA 1988 / J. Futures Markets 9(4) (logged 2026-12-11 R713)
+- **Link:** [RePEc record](https://ideas.repec.org/p/ags/aaea88/270442.html) (opened 2026-12-11 R713).
+- **Design/finding:** effect of CME live-cattle futures trading on Omaha daily cash-price variability. No exchange rates at all.
+- **Relevance:** **None** (no FX). **Status:** VERIFIED (record page opened).

@@ -9375,3 +9375,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   w17998, ERF 884, Massey, UPF 1461, MPRA 105056) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R713 (not an item; no item added)
+- 2026-12-11 R713 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "cotton" 0, "cattle" 0, "live cattle" 0, "lean hogs" 0, "orange juice" 0;
+  other soft/ag commodities (wheat, sugar, coffee, cocoa, soybean, corn, fertiliser) already had entries. Angles: (a) ICE cotton
+  futures returns -> next-day EUR/USD; (b) CME live-cattle futures returns -> next-day EUR/USD. Two standard searches. (a) Opened
+  Robinson, Southern Ag Today 17 Jan 2022: commentary, dollar -> cotton, contemporaneous, no test. (b) Opened RePEc record of
+  Brorsen-Oellermann-Farris AAEA 1988 / JFM 1989: cattle futures vs cash prices, no FX. Other hits (Cotton Inc. updates, FXStreet,
+  XTB, Cambridge supplement, Bundesbank DP 41/2015 data, NBER c11859/w16712, AgEcon/ERA/farmdoc PDFs, CME file) not opened, not
+  cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
