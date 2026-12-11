@@ -9423,3 +9423,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   convera, CME, MNI, Bruegel) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R717 (not an item; no item added)
+- 2026-12-11 R717 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "LMCI" 0, "sunshine" 1; most US release, commodity, ECB/euro-area event
+  and political-calendar angles already had entries. Angles: (a) Kansas City Fed LMCI release -> EUR/USD; (b) sunshine / weather
+  mood -> EUR/USD. Two standard searches. (a) Opened KC Fed LMCI data page: monthly US labour index, no FX analysis or test;
+  12 events/yr below power floor. (b) Opened Andrikopoulos-Wang-Zheng FRL 30 (2019) Hull repository page: "the weather has no
+  effect during 2002-2018" on stock and FX returns; already logged at R167 (academic_studies.md), no new evidence. Other hits (KC
+  Fed release-date PDFs, LMCI PDFs, FRED series pages, core.ac.uk, EconWPA 0412004, OSU news, Berkeley thesis, MPRA 54119,
+  Dong-Tremblay 2019, Colorado zine) not opened, not cited. New entry in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; weather angle has a verified null). 0 trials used (dev 262,
+  val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

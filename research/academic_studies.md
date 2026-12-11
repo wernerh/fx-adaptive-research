@@ -3764,3 +3764,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [page](https://www.fxstreet.com/analysis/currency-market-sonia-averages-boe-watch-gbp-usd-202112151134) (opened 2026-12-11 R716).
 - **Design/finding:** trader commentary on SONIA and GBP/USD ranges/levels. No regression, test or sample; no EUR/USD.
 - **Relevance:** **None**. **Status:** VERIFIED (page opened).
+
+### Federal Reserve Bank of Kansas City, "Labor Market Conditions Indicators" (LMCI) data page (logged 2026-12-11 R717)
+- **Link:** [page](https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/) (opened 2026-12-11 R717).
+- **Design/finding:** two monthly indices (level of activity, momentum) built from 24 US labour-market variables. No FX or exchange-rate analysis, no forecasting evaluation.
+- **Relevance:** **None** for LMCI release -> EUR/USD (monthly, ~12 events/yr below power floor; no evidence of an FX reaction). **Status:** VERIFIED (page opened).
