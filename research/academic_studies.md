@@ -3834,3 +3834,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [EconPapers](https://econpapers.repec.org/RePEc:eee:quaeco:v:94:y:2024:i:c:p:1-10) (abstract page opened 2026-12-11 R724).
 - **Design/finding:** Quantile-VAR connectedness between major currencies and LatAm currencies incl. COVID-19 and Russia-Ukraine periods; BRL and PEN are spillover generators, ARS/UYU absorbers. In-sample connectedness only; EUR/USD not named; no lagged signed test, OOS or costs.
 - **Relevance:** **None** for Colombian peso / Peruvian sol -> next-day EUR/USD. **Status:** VERIFIED (abstract only).
+
+### LMAX Group Research Desk, "Lira Collapse Sends Shockwaves Through Markets", FXStreet, 13 Aug 2018 (logged 2026-12-11 R725)
+- **Link:** [FXStreet](https://www.fxstreet.com/analysis/lira-collapse-sends-shockwaves-through-markets-201808130709) (opened 2026-12-11 R725).
+- **Design/finding:** Two-sentence market commentary: lira collapse triggered risk-off and safe-haven USD demand; one unlabeled chart. No data description, no lagged test, no EUR/USD statistics, no costs.
+- **Relevance:** **None** for Turkish lira moves -> next-day EUR/USD (commentary on a single episode). **Status:** VERIFIED (opened).
+
+### Choueiri, "A Model of Contagious Currency Crises with Application to Argentina", IMF WP 99/29, 1999 (logged 2026-12-11 R725)
+- **Link:** [IMF catalogue page](https://www.imf.org/external/pubs/cat/longres.aspx?sk=2904.0) (abstract page opened 2026-12-11 R725).
+- **Design/finding:** Theoretical contagion model via sovereign risk premia, calibrated to Argentina's 1995 Tequila turmoil. Pre-euro, no EUR/USD, no predictive/lagged test, no OOS, no costs.
+- **Relevance:** **None** for Argentine peso shocks -> next-day EUR/USD. **Status:** VERIFIED (abstract only).

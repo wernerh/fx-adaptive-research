@@ -9519,3 +9519,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   4386, BanRep be_1171/be_890, BCRP 2021, Redalyc, Mendeley) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R725 (not an item; no item added)
+- 2026-12-11 R725 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Turkish lira" 3 files (day-of-week, Fed/ECB shocks -> TRY; never as an
+  EUR/USD predictor), "Argentine" 0. Angles: (a) Turkish lira moves -> next-day EUR/USD; (b) Argentine peso shocks -> next-day
+  EUR/USD. Two standard searches. (a) Opened FXStreet/LMAX 13 Aug 2018: two-sentence commentary on the 2018 lira collapse (risk-off,
+  USD safe-haven demand), no test. (b) Opened IMF WP 99/29 (Choueiri 1999) abstract: theoretical contagion model calibrated to 1995
+  Argentina, pre-euro, no FX-return test. Other hits (UCL Akdogan IJFE 2025, dergipark PDFs, PMC9756040, EUR thesis 43304, IfW
+  Beckmann JoF 2023, FXStreet 2018 "USDTRY blows up the world", Asia Times, VSU, MPRA 28546, NBER w15478, IWH, USP) not opened,
+  not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
