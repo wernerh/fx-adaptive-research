@@ -3884,3 +3884,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [FXStreet](https://www.fxstreet.com/news/romanian-leu-managed-stability-and-real-appreciation-ing-202610200811) (opened 2026-12-11 R729).
 - **Design/finding:** Qualitative commentary on NBR's managed EUR/RON and competitiveness; cites EUR/RON levels only. No EUR/USD link, no statistics, no OOS, no costs.
 - **Relevance:** **None** for Romanian leu / NBR intervention -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Szekér, "Media as a Signal: Evaluating the Contribution of Economic News Sentiment to Predicting EUR/HUF Movements", CEU MA thesis, 2025 (logged 2026-12-11 R730)
+- **Link:** [CEU ETD](https://www.etd.ceu.edu/2025/szeker_zita.htm) (opened 2026-12-11 R730, abstract page).
+- **Design/finding:** EUR/HUF only; news-sentiment features in a sliding-window evaluation 2014-2024; no significant improvement in predictive power. No EUR/USD, no forint -> other-pair lagged test, no costs.
+- **Relevance:** **None** for Hungarian forint moves -> next-day EUR/USD. **Status:** VERIFIED (opened, abstract page).
+
+### Khodjayev, "Tracking the Kazakh tenge rally", IntelliNews, 2026-08-26 (logged 2026-12-11 R730)
+- **Link:** [IntelliNews](https://www.intellinews.com/tracking-the-kazakh-tenge-rally-463720) (opened 2026-12-11 R730).
+- **Design/finding:** Commentary on 2026 KZT/USD appreciation (oil, trade surplus, carry inflows, exporter tax-date FX sales). No EUR/USD link, no statistics, no OOS, no costs.
+- **Relevance:** **None** for Kazakh tenge -> next-day EUR/USD. **Status:** VERIFIED (opened).

@@ -9575,3 +9575,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Romania Insider, BNR rate pages, Bloomberg 2019-12-03, ZF) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-11 R730 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Hungarian forint" 0, "Kazakh tenge" 0. Angles: (a) Hungarian forint
+  moves -> next-day EUR/USD; (b) Kazakh tenge moves -> next-day EUR/USD. Two standard searches. (a) Opened CEU ETD abstract of
+  Szekér 2025 MA thesis: EUR/HUF news-sentiment forecasting, no significant gain, no EUR/USD/costs. (b) Opened IntelliNews
+  2026-08-26 tenge note: commentary, no test. Other hits (NYU V-Lab USDHUF/HUF volatility pages, CEU galambos_lajos.pdf,
+  nationalbank.kz downloads, xe.com, dev.to dataset, bcc.kz, tradingeconomics) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
