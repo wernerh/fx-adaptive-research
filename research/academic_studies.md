@@ -3874,3 +3874,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IMF](https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026045.pdf.md) (opened 2026-12-11 R728).
 - **Design/finding:** Monthly 2007M1-2025M9 Bayesian VAR of naira/USD pass-through to Nigerian CPI, 2023 unification. No EUR/USD outcome, in-sample impulse responses only, no OOS, no costs.
 - **Relevance:** **None** for Nigerian naira devaluations -> EUR/USD. **Status:** VERIFIED (opened).
+
+### Bouoiyour, Emonnot & Rey, "Régimes de change intermédiaires dans les économies émergentes: le cas du Maroc", 2005 (MPRA 30215) (logged 2026-12-11 R729)
+- **Link:** [MPRA](https://mpra.ub.uni-muenchen.de/30215) (abstract page opened 2026-12-11 R729).
+- **Design/finding:** Monthly 1973-2003 estimates of currency weights in the Moroccan dirham basket; policy shift after the euro. No EUR/USD outcome, no lagged predictive test, no OOS, no costs. Mechanism note: the dirham is a function of EUR and USD, so dirham moves are mechanically driven by EUR/USD, not a leading indicator of it.
+- **Relevance:** **None** for Moroccan dirham -> next-day EUR/USD. **Status:** VERIFIED (opened, abstract page).
+
+### Tataru (ING), "Romanian leu: managed stability and real appreciation", FXStreet, 2026-10-20 (logged 2026-12-11 R729)
+- **Link:** [FXStreet](https://www.fxstreet.com/news/romanian-leu-managed-stability-and-real-appreciation-ing-202610200811) (opened 2026-12-11 R729).
+- **Design/finding:** Qualitative commentary on NBR's managed EUR/RON and competitiveness; cites EUR/RON levels only. No EUR/USD link, no statistics, no OOS, no costs.
+- **Relevance:** **None** for Romanian leu / NBR intervention -> next-day EUR/USD. **Status:** VERIFIED (opened).

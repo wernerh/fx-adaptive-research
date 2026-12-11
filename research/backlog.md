@@ -9566,3 +9566,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-11 R729 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Moroccan dirham" 0, "Romanian leu" 0. Angles: (a) Moroccan dirham
+  (EUR/USD basket peg) -> next-day EUR/USD; (b) Romanian leu / NBR intervention -> next-day EUR/USD. Two standard searches.
+  (a) Opened MPRA 30215 (Bouoiyour-Emonnot-Rey 2005): monthly dirham basket weights, no EUR/USD/OOS/costs; dirham is a mechanical
+  function of EUR/USD, so no leading channel. (b) Opened FXStreet/ING 2026-10-20 leu note: commentary, no test. Other hits
+  (CORE 2755271, IMF WP 18/27, centralbanking.com, Yahoo/Fox Business peg notes, BKAM framework pages, Banca Transilvania,
+  Romania Insider, BNR rate pages, Bloomberg 2019-12-03, ZF) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
