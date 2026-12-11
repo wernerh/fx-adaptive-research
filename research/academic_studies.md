@@ -3769,3 +3769,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [page](https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/) (opened 2026-12-11 R717).
 - **Design/finding:** two monthly indices (level of activity, momentum) built from 24 US labour-market variables. No FX or exchange-rate analysis, no forecasting evaluation.
 - **Relevance:** **None** for LMCI release -> EUR/USD (monthly, ~12 events/yr below power floor; no evidence of an FX reaction). **Status:** VERIFIED (page opened).
+
+### Weller (2026), "Forex Seasonality – August 2026: GBP/USD's Most Bearish Month", FOREX.com / StoneX (logged 2026-12-11 R718)
+- **Link:** [page](https://www.forex.com/en-uk/news-and-analysis/forex-seasonality-august-2026-gbp-usd-s-most-bearish-month/?amp=true) (opened 2026-12-11 R718).
+- **Design/finding:** analyst commentary from a TradingView seasonal chart; EUR/USD August called "mixed", average return -0.1% over "50+ years" (window not stated). No hit rate, no sample size, no significance test, no costs.
+- **Relevance:** **None** for an August / European-summer-holiday EUR/USD drift (no test; ~5 dev Augusts far below power floor). **Status:** VERIFIED (page opened).
+
+### Russell Investments (2026), "The Holiday Trading Effect", Russell Research, Nov 2026 (logged 2026-12-11 R718)
+- **Link:** [page](https://russellinvestments.com/content/ri/us/en/insights/russell-research/2026/11/holiday-trading-effect.html) (opened 2026-12-11 R718).
+- **Design/finding:** descriptive volume/liquidity note across asset classes; FX volume around Christmas Eve / Boxing Day about 20-30% of normal; costs described qualitatively. No pair-level returns, no EUR/USD, no trading test; internal inconsistency on late-December FX volume (50-80% vs 30-50% below normal).
+- **Relevance:** **None** for a Boxing Day / holiday-thin-liquidity EUR/USD direction test (liquidity only, ~5 dev events). **Status:** VERIFIED (page opened).

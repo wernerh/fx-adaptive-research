@@ -9435,3 +9435,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Dong-Tremblay 2019, Colorado zine) not opened, not cited. New entry in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; weather angle has a verified null). 0 trials used (dev 262,
   val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R718 (not an item; no item added)
+- 2026-12-11 R718 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Ferragosto" 0, "summer liquidity" 0, "Boxing Day" 1; commodity, holiday,
+  witching, rebalancing, rating, Eurogroup, debt-brake and Asian-holiday angles already had entries. Angles: (a) August / European
+  summer-holiday seasonality -> EUR/USD; (b) Boxing Day / late-December thin liquidity -> EUR/USD direction. Two standard searches.
+  (a) Opened Weller FOREX.com Aug 2026 seasonality: commentary, EUR/USD August mean -0.1%, no test/costs. (b) Opened Russell
+  Investments "Holiday Trading Effect" Nov 2026: volume/liquidity description only, no EUR/USD returns or test. Other hits
+  (forex.com 2024/2025 variants, investing.com, Pepperstone, Advisor Perspectives reprint) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; both angles ~5 dev events, below power floor). 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
