@@ -3734,3 +3734,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [RePEc record](https://ideas.repec.org/p/ags/aaea88/270442.html) (opened 2026-12-11 R713).
 - **Design/finding:** effect of CME live-cattle futures trading on Omaha daily cash-price variability. No exchange rates at all.
 - **Relevance:** **None** (no FX). **Status:** VERIFIED (record page opened).
+
+### Candelaria, Lopez & Spiegel (2010), "Bond Currency Denomination and the Yen Carry Trade", FRBSF WP 2010-04 (logged 2026-12-11 R714)
+- **Link:** [PDF](https://www.frbsf.org/wp-content/uploads/wp10-04bk.pdf) (opened 2026-12-11 R714).
+- **Design/finding:** deal-level logit of firms' bond currency choice (Samurai / Euro-yen, 1990-2010); yen issuance above trend 2003-2007 during the carry trade. No exchange-rate outcome test, no lags, no EUR/USD, no OOS, no costs; uridashi not covered.
+- **Relevance:** **None** (issuance choice, not an FX predictor). **Status:** VERIFIED (PDF opened).
+
+### Setser (2019), "What Does Taiwan's Hidden Forward Book Mean for Taiwan's Financial Stability and U.S. Currency Policy?", CFR blog, 15 Oct 2019 (logged 2026-12-11 R714)
+- **Link:** [page](https://www.cfr.org/blog/what-does-taiwans-hidden-forward-book-mean-taiwans-financial-stability-and-us-currency-policy) (opened 2026-12-11 R714).
+- **Design/finding:** commentary on Taiwan central-bank intervention, TWD and life insurers' USD hedging costs. No test; the euro is never mentioned.
+- **Relevance:** **None** (no insurer-flow -> EUR/USD evidence). **Status:** VERIFIED (page opened).

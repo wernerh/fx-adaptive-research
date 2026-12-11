@@ -9387,3 +9387,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R714 (not an item; no item added)
+- 2026-12-11 R714 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Formosa bond" 0, "Kawase" 0, "Samurai" 1, "toshin" 1, "Mrs Watanabe" 1;
+  ~120 other commodity, currency, holiday, release and indicator keywords already had entries. Angles: (a) Taiwanese life-insurer
+  FX hedging / Formosa-bond flows -> EUR/USD; (b) Japanese retail uridashi / Samurai bond issuance -> EUR/USD. Two standard
+  searches. (a) Opened Setser, CFR blog 15 Oct 2019: TWD/USD hedging commentary, no test, no euro. (b) Opened Candelaria-Lopez-
+  Spiegel FRBSF WP 2010-04: bond-currency-choice logit, no FX outcome test, no EUR/USD. Other hits (Bloomberg Law, Risk.net,
+  Insurance Journal/Business, Springer s00181-016-1075-7, BIS WP 971, NY Fed CI 3-8, Wikipedia, creditwritedowns, core.ac.uk) not
+  opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).
