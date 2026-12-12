@@ -4044,3 +4044,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [nepjol.info](https://www.nepjol.info/index.php/jnmr/article/view/88977) (abstract page opened 2026-12-12 R745).
 - **Design/finding:** monthly NPR/USD (n=271), volatility measures and an ETS(M,Ad,N) forecast. No EUR/USD, no lagged cross-currency test, no OOS/costs.
 - **Relevance:** **None** for Nepalese rupee moves -> next-day EUR/USD (NPR is pegged to INR; INR angle not new). **Status:** VERIFIED (abstract page opened).
+
+### Castillo-Maldonado & Pérez-Macal, "Assessment of Models to Forecast Exchange Rates: The Quetzal-U.S. Dollar Exchange Rate", Journal of Applied Economics XVI(1):71-99 (2013) (logged 2026-12-12 R746)
+- **Link:** [ucema.edu.ar PDF](https://ucema.edu.ar/publicaciones/download/volume16/castillo.pdf) (opened 2026-12-12 R746).
+- **Design/finding:** quarterly GTQ/USD 1995-2009; PPP, UIP, monetary, portfolio-balance and BEER models vs random walk, rolling/recursive OOS up to 8 quarters (Diebold-Mariano, direction of change). Models beat RW only 1-2 quarters ahead. No EUR/USD, no daily/lagged cross-currency test, no costs.
+- **Relevance:** **None** for Guatemalan quetzal moves -> next-day EUR/USD (quarterly, wrong target). **Status:** VERIFIED (opened).
+
+### Trading Economics, EUR/HNL quote page (logged 2026-12-12 R746)
+- **Link:** [tradingeconomics.com/eurhnl:cur](https://tradingeconomics.com/eurhnl:cur) (opened 2026-12-12 R746).
+- **Design/finding:** quote page with undocumented model projections for EUR/HNL; no statistical study, no EUR/USD test.
+- **Relevance:** **None** for Honduran lempira moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
