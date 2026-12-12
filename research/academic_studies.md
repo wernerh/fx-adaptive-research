@@ -4095,3 +4095,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com/usdrwf:cur](https://tradingeconomics.com/usdrwf:cur) (opened 2026-12-12 R750).
 - **Design/finding:** quote page with undocumented model projections; no statistical study.
 - **Relevance:** **None** for Rwandan franc moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, EUR/SZL quote page (logged 2026-12-12 R751)
+- **Link:** [tradingeconomics.com/eurszl:cur](https://tradingeconomics.com/eurszl:cur) (opened 2026-12-12 R751).
+- **Design/finding:** quote page with undocumented model projections; no statistical study (SZL is pegged at par to ZAR; ZAR covered R723).
+- **Relevance:** **None** for Eswatini lilangeni moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Joof (2024), exchange market pressure index for The Gambia, MPRA 121534 (logged 2026-12-12 R751)
+- **Link:** [mpra.ub.uni-muenchen.de/121534](https://mpra.ub.uni-muenchen.de/121534/1/MPRA_paper_121534.pdf) (opened 2026-12-12 R751).
+- **Design/finding:** monthly 2002M1-2023M12 Eichengreen-style EMP index for dalasi/USD; crisis episodes flagged descriptively; no lagged predictive test, no OOS, no costs; EUR/USD not a target.
+- **Relevance:** **None** for Gambian dalasi moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
