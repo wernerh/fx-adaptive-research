@@ -4054,3 +4054,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com/eurhnl:cur](https://tradingeconomics.com/eurhnl:cur) (opened 2026-12-12 R746).
 - **Design/finding:** quote page with undocumented model projections for EUR/HNL; no statistical study, no EUR/USD test.
 - **Relevance:** **None** for Honduran lempira moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Audi, "The Impact of Exchange Rate Volatility on Long-term Economic Growth: Insights from Lebanon", MPRA Paper 121634 (2024) (logged 2026-12-12 R747)
+- **Link:** [mpra.ub.uni-muenchen.de PDF](https://mpra.ub.uni-muenchen.de/121634/1/MPRA_paper_121634.pdf) (opened 2026-12-12 R747).
+- **Design/finding:** annual Lebanese data 1980-2023 (World Bank); ADF, ARDL bounds test and ECM of exchange-rate volatility on growth. In-sample only; no EUR/USD, no daily/lagged cross-currency test, no OOS/costs.
+- **Relevance:** **None** for Lebanese pound moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Trading Economics, Uzbekistan currency (USD/UZS) quote page (logged 2026-12-12 R747)
+- **Link:** [tradingeconomics.com/uzbekistan/currency](https://tradingeconomics.com/uzbekistan/currency) (opened 2026-12-12 R747).
+- **Design/finding:** quote page with undocumented model projections; EUR/USD only as a market-snapshot row; no statistical study.
+- **Relevance:** **None** for Uzbek som moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
