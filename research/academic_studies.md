@@ -4105,3 +4105,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [mpra.ub.uni-muenchen.de/121534](https://mpra.ub.uni-muenchen.de/121534/1/MPRA_paper_121534.pdf) (opened 2026-12-12 R751).
 - **Design/finding:** monthly 2002M1-2023M12 Eichengreen-style EMP index for dalasi/USD; crisis episodes flagged descriptively; no lagged predictive test, no OOS, no costs; EUR/USD not a target.
 - **Relevance:** **None** for Gambian dalasi moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Jackson (2020), SLL/US$ exchange rate dynamics, Box-Jenkins ARIMA, MPRA 97965 (logged 2026-12-12 R752)
+- **Link:** [econpapers.repec.org/RePEc:pra:mprapa:97965](https://econpapers.repec.org/RePEc:pra:mprapa:97965) (opened 2026-12-12 R752).
+- **Design/finding:** univariate ARIMA [1,4,7] on SLL/US$ (frequency not stated on the record); twelve out-of-sample forecasts for 2020; no costs; EUR/USD not a target, no cross-market lagged test.
+- **Relevance:** **None** for Sierra Leonean leone moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Cooray & Gonzales Martinez (2025), Laos 2022 exchange rate crisis, arXiv 2503.13308 (logged 2026-12-12 R752)
+- **Link:** [arxiv.org/abs/2503.13308v1](https://arxiv.org/abs/2503.13308v1) (opened 2026-12-12 R752).
+- **Design/finding:** dynamic factor model on Lao macro indicators explaining the kip's fall against USD and inflation; no lagged predictive test, no OOS, no costs; EUR/USD not mentioned.
+- **Relevance:** **None** for Lao kip moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).

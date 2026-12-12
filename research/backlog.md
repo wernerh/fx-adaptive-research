@@ -9805,3 +9805,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   xtransfer, tradingeconomics pair pages, World Bank microdata) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; SZL/GMD daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R752 (not an item; no item added)
+- 2026-12-12 R752 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Sierra Leone" 0, "leone" 0, "Laos" 0. Angles: (a) Sierra Leonean leone
+  moves -> next-day EUR/USD; (b) Lao kip moves -> next-day EUR/USD. Two standard searches. (a) Opened Jackson MPRA 97965 (2020)
+  EconPapers record: univariate SLL/US$ ARIMA, 12 OOS forecasts, no EUR/USD/cross-market lagged test/costs. (b) Opened Cooray &
+  Gonzales Martinez arXiv 2503.13308 (2025): dynamic factor model of the 2022 kip crisis, no EUR/USD/lagged test/OOS/costs. Other
+  hits (Bank of Sierra Leone indicative-rate PDFs, tradingeconomics, FRED, theglobaleconomy, tci-thaijo PDFs, Shudo repository PDF)
+  not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; SLL/LAK daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
