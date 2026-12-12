@@ -9710,3 +9710,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; PYG/BOB daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R743 (not an item; no item added)
+- 2026-12-12 R743 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Jamaican" 0, "Dominican peso" 0. Angles: (a) Jamaican dollar moves ->
+  next-day EUR/USD; (b) Dominican peso moves -> next-day EUR/USD. Two standard searches. (a) Opened Trading Economics JMD/USD
+  quote page: no test. (b) Opened Penson CEN 3(1) 2019: daily ECM, local implicit EUR/USD converges to the international rate
+  (EUR/USD leads; wrong direction), no OOS/costs. Other hits (xe.com, xtransfer, coincodex, poundsterlinglive,
+  bestexchangerates, infobae, tradersunion, other tradingeconomics pair pages) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; JMD/DOP daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

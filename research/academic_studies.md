@@ -4014,3 +4014,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [imf.org](https://www.imf.org/en/news/articles/2025/01/28/pr25018-bolivia-imf-executive-board-concludes-2024-article-iv-consultation-with-bolivia) (opened 2026-12-12 R742).
 - **Design/finding:** policy press release; overvalued official rate (6.9 BOB/USD), parallel-market pressure, recommends step devaluation and crawling peg. No EUR/USD analysis, no predictive/statistical test, no OOS/costs.
 - **Relevance:** **None** for Bolivian boliviano peg pressure -> next-day EUR/USD (BOB official rate is fixed to USD, so it carries no daily signal). **Status:** VERIFIED (opened).
+
+### Penson, "Dinámica de cointegración en la paridad implícita del eurodólar en la República Dominicana", Ciencia, Economía y Negocios 3(1) 87-106 (2019) (logged 2026-12-12 R743)
+- **Link:** [revistas.intec.edu.do](https://revistas.intec.edu.do/index.php/ciene/article/download/1510/2115) (opened 2026-12-12 R743).
+- **Design/finding:** daily 2008-2018 (~2,700 obs); implicit local EUR/USD (DOP/EUR / DOP/USD, BCRD) vs international EUR/USD (FRED); Engle-Granger cointegration + ECM; local cross rate converges to the international rate (half-life ~5 days pre-2012, ~20 days after inflation targeting). EUR/USD is the benchmark, not the target (wrong direction); no OOS, costs explicitly set aside.
+- **Relevance:** **None** for Dominican peso moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Trading Economics, JMD/USD quote page (logged 2026-12-12 R743)
+- **Link:** [tradingeconomics.com](https://tradingeconomics.com/jmdusd:cur) (opened 2026-12-12 R743).
+- **Design/finding:** quote page (rate, daily/monthly/yearly change, cross rates, model forecast). No statistical test, no JMD -> EUR/USD link, no OOS/costs.
+- **Relevance:** **None** for Jamaican dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
