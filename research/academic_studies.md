@@ -3924,3 +3924,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [HNB PDF](https://hnb.hr/repec/hnb/survey/pdf/s-038.pdf) (opened 2026-12-12 R733).
 - **Design/finding:** descriptive survey of Croatian central bank P&L from FX revaluation, annual 2003-2018. No econometric test, no EUR/USD prediction, no OOS, no costs.
 - **Relevance:** **None** for Croatian kuna / HNB intervention -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Mohammad & Lal, "The Euro Dollar Exchange Rate & Pakistan Economy", MPRA Paper 106865, 2010 (logged 2026-12-12 R734)
+- **Link:** [IDEAS/RePEc](https://ideas.repec.org/p/pra/mprapa/106865.html) (abstract page opened 2026-12-12 R734).
+- **Design/finding:** VAR / impulse responses of Pakistani GDP, CPI and money supply to EUR/USD; no significant impact. Direction is EUR/USD -> Pakistan macro; no PKR -> EUR/USD test, no lagged daily test, no OOS, no costs.
+- **Relevance:** **None** for Pakistani rupee moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### BIS, "Market volatility and foreign exchange intervention in EMEs: what has changed?", BIS Papers No. 73, 2013 (logged 2026-12-12 R734)
+- **Link:** [BIS PDF](https://www.bis.org/publ/bppdf/bispap73v.pdf) (opened 2026-12-12 R734; summary pages).
+- **Design/finding:** Deputy Governors' meeting volume on EME FX intervention; no Saudi riyal / forward-points analysis, no predictive test of EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for Saudi riyal forward points (peg pressure) -> next-day EUR/USD. **Status:** VERIFIED (opened).

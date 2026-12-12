@@ -9612,3 +9612,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R734 (not an item; no item added)
+- 2026-12-12 R734 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Pakistani rupee" 0, "Saudi riyal" 0. Angles: (a) Pakistani rupee
+  moves -> next-day EUR/USD; (b) Saudi riyal forward points / peg pressure -> next-day EUR/USD. Two standard searches. (a) Opened
+  Mohammad-Lal MPRA 106865 2010 abstract: VAR, EUR/USD -> Pakistan macro, wrong direction, no lagged/OOS/costs. (b) Opened BIS
+  Papers 73 2013: EME intervention meeting volume, no riyal forward analysis, no test. Other hits (UMT JFAR, Dawn, SBP rate
+  sheets, Frontiers FAMS 2022, Bloomberg/MEED/Euromoney/The National/Gulf News riyal-forward news, SAMA WP, EBC note) not
+  opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; USD/SAR forwards also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
