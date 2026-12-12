@@ -4004,3 +4004,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com](https://tradingeconomics.com/namibia/currency) (opened 2026-12-12 R741).
 - **Design/finding:** data page; states the Namibian dollar is pegged to the South African rand at par; USD/NAD model forecasts only. No EUR/USD predictive test, no OOS/costs. NAD/USD is mechanically ZAR/USD, and ZAR -> next-day EUR/USD was already reviewed at R723 (no OOS/costs evidence).
 - **Relevance:** **None** for Namibian dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### MercoPress, "US dollar at bay in Paraguay but expected to grow" (2 Dec 2024) (logged 2026-12-12 R742)
+- **Link:** [en.mercopress.com](https://en.mercopress.com/2024/12/02/us-dollar-at-bay-in-paraguay-but-expected-to-grow) (opened 2026-12-12 R742).
+- **Design/finding:** news report; USD/PYG fell 1.2% in Nov 2024 after BCP interventions; analyst year-end forecasts. No statistical test, no EUR/USD link, no forecast evaluation, no costs. Not peer reviewed.
+- **Relevance:** **None** for Paraguayan guarani moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### IMF Press Release No. 25/018, "IMF Executive Board Concludes 2024 Article IV Consultation with Bolivia" (28 Jan 2025) (logged 2026-12-12 R742)
+- **Link:** [imf.org](https://www.imf.org/en/news/articles/2025/01/28/pr25018-bolivia-imf-executive-board-concludes-2024-article-iv-consultation-with-bolivia) (opened 2026-12-12 R742).
+- **Design/finding:** policy press release; overvalued official rate (6.9 BOB/USD), parallel-market pressure, recommends step devaluation and crawling peg. No EUR/USD analysis, no predictive/statistical test, no OOS/costs.
+- **Relevance:** **None** for Bolivian boliviano peg pressure -> next-day EUR/USD (BOB official rate is fixed to USD, so it carries no daily signal). **Status:** VERIFIED (opened).
