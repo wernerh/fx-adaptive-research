@@ -9689,3 +9689,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   fixed EUR peg, so BAM/USD is mechanically EUR/USD; no independent signal exists.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; MDL/BAM daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R741 (not an item; no item added)
+- 2026-12-12 R741 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Mauritian" 0, "Namibian" 0. Angles: (a) Mauritian rupee moves ->
+  next-day EUR/USD; (b) Namibian dollar moves -> next-day EUR/USD. Two standard searches. (a) Opened NYU V-Lab USD/MUR EGARCH
+  page: univariate volatility model, no EUR/USD/lagged test/OOS/costs. (b) Opened Trading Economics Namibia currency page: NAD
+  pegged to ZAR at par, no test (ZAR angle already covered at R723). Other hits (tradingeconomics pair pages, other V-Lab GARCH
+  variants, coincodex, wise.com, exchange-rates.org) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; MUR/NAD daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

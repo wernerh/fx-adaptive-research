@@ -3994,3 +3994,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [BIS PDF/abstract](https://www.bis.org/publ/bppdf/bispap17e.pdf) (opened 2026-12-12 R740; abstract-level content only).
 - **Design/finding:** central-bank meeting volume on currency boards/dollarisation/regional currency areas (relevant to the Bosnian convertible-mark board); policy discussion, no EUR/USD return test, no lagged/OOS/costs.
 - **Relevance:** **None** for Bosnian convertible mark / currency-board pressure -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### NYU Stern V-Lab, "US Dollar to Mauritian Rupee EGARCH Volatility Analysis" (logged 2026-12-12 R741)
+- **Link:** [vlab.stern.nyu.edu](https://vlab.stern.nyu.edu/volatility/VOL.USDMUR:FOREX-R.EGARCH) (opened 2026-12-12 R741).
+- **Design/finding:** univariate EGARCH volatility model of USD/MUR (data from Apr 1995), volatility forecasts and news-impact curve only. No cross-currency test, no lagged EUR/USD relation, no OOS evaluation, no costs. Not peer reviewed.
+- **Relevance:** **None** for Mauritian rupee moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Trading Economics, "Namibian Dollar" currency page (logged 2026-12-12 R741)
+- **Link:** [tradingeconomics.com](https://tradingeconomics.com/namibia/currency) (opened 2026-12-12 R741).
+- **Design/finding:** data page; states the Namibian dollar is pegged to the South African rand at par; USD/NAD model forecasts only. No EUR/USD predictive test, no OOS/costs. NAD/USD is mechanically ZAR/USD, and ZAR -> next-day EUR/USD was already reviewed at R723 (no OOS/costs evidence).
+- **Relevance:** **None** for Namibian dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
