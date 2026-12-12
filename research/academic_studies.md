@@ -3964,3 +3964,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS RePEc](https://ideas.repec.org/a/sae/fbbsrw/v14y2025i2p217-232.html) (abstract page opened 2026-12-12 R737).
 - **Design/finding:** annual 1972-73 to 2017-18 taka/USD across fixed, semi-fixed and managed-float regimes vs macro factors; descriptive desk study. No EUR/USD, no daily data, no lagged test, no OOS, no costs.
 - **Relevance:** **None** for Bangladeshi taka moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Batjargal, Doojav & Purevdorj, "The macroeconomic effects of exchange rate movements in a commodity-exporting developing economy", International Economics, 2024 (logged 2026-12-12 R738)
+- **Link:** [Bank of Mongolia research page](https://www.mongolbank.mn/mn/research/1149) (opened 2026-12-12 R738).
+- **Design/finding:** structural Bayesian VAR for Mongolia with a debt-weighted exchange rate and NEER; macro transmission of togrog moves. No EUR/USD, no lagged predictive FX test, no OOS, no costs.
+- **Relevance:** **None** for Mongolian togrog moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Al Hadidi, "Jordan's dollar peg: Anchor or obstacle?", Jordan Times opinion (date not shown on page) (logged 2026-12-12 R738)
+- **Link:** [Jordan Times](https://jordantimes.com/opinion/faris-al-hadidi/jordans-dollar-peg-anchor-or-obstacle) (opened 2026-12-12 R738).
+- **Design/finding:** opinion piece on whether Jordan should keep its USD peg vs a basket/crawling peg; no data test, euro not mentioned. Not peer reviewed.
+- **Relevance:** **None** for Jordanian dinar peg pressure -> next-day EUR/USD. **Status:** VERIFIED (opened).

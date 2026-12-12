@@ -9656,3 +9656,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; GEL/BDT daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R738 (not an item; no item added)
+- 2026-12-12 R738 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Mongolian" 0, "Jordanian dinar" 0. Angles: (a) Mongolian togrog
+  moves -> next-day EUR/USD; (b) Jordanian dinar peg pressure -> next-day EUR/USD. Three standard searches. (a) Opened Bank of
+  Mongolia research page for Batjargal-Doojav-Purevdorj Int. Econ. 2024: SBVAR macro transmission, no EUR/USD/lagged test/OOS/
+  costs. (b) Opened Al Hadidi Jordan Times opinion: peg commentary, no test, euro not mentioned. Other hits (xe.com, wise.com,
+  tradingeconomics, MDPI JRFM 14(11) 529, med.gov.mn, news.mn, jordanfinance substack, fxnx, forecast sites) not opened, not
+  cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; MNT/JOD daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
