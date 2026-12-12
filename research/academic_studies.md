@@ -3974,3 +3974,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Jordan Times](https://jordantimes.com/opinion/faris-al-hadidi/jordans-dollar-peg-anchor-or-obstacle) (opened 2026-12-12 R738).
 - **Design/finding:** opinion piece on whether Jordan should keep its USD peg vs a basket/crawling peg; no data test, euro not mentioned. Not peer reviewed.
 - **Relevance:** **None** for Jordanian dinar peg pressure -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Zela, "Exchange rate forecasting with Artificial Intelligence", Smart Cities and Regional Development Journal 7(1), 65-70, 2023 (logged 2026-12-12 R739)
+- **Link:** [IDEAS/RePEc page](https://ideas.repec.org/a/pop/journl/v7y2023i1p65-70.html) (opened 2026-12-12 R739).
+- **Design/finding:** monthly EUR/ALL 2002-2022; ARIMA vs NAR neural net vs BATS vs exponential smoothing, ranked by MAPE. No EUR/USD, no lagged cross-market signal, no OOS stated, no costs.
+- **Relevance:** **None** for Albanian lek moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Sandoyan & Manukyan, "Exchange Rate Forecast: a New Approach for Armenian Dram", Transition Studies Review 20(2), 159-177, 2013 (logged 2026-12-12 R739)
+- **Link:** [IDEAS/RePEc page](https://ideas.repec.org/a/spr/trstrv/v20y2013i2p159-177.html) (opened 2026-12-12 R739; abstract only, full text paywalled).
+- **Design/finding:** Pareto-distribution trend approach for the dram; frequency and test design not stated in abstract. No EUR/USD, no OOS/costs stated.
+- **Relevance:** **None** for Armenian dram moves -> next-day EUR/USD. **Status:** VERIFIED (abstract opened; full text UNVERIFIED).

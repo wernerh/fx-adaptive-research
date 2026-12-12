@@ -9667,3 +9667,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; MNT/JOD daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R739 (not an item; no item added)
+- 2026-12-12 R739 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Albanian" 0, "Armenian dram" 0. Angles: (a) Albanian lek moves ->
+  next-day EUR/USD; (b) Armenian dram moves -> next-day EUR/USD. Two standard searches. (a) Opened IDEAS page for Zela SCRD 7(1)
+  2023: monthly EUR/ALL model comparison by MAPE, no EUR/USD/OOS/costs. (b) Opened IDEAS page for Sandoyan-Manukyan TSR 20(2)
+  2013: dram trend forecasting abstract, no EUR/USD/OOS/costs. Other hits (doaj, kent.ac.uk, albanica.al, univ-danubius, unite.edu.mk,
+  ceur-ws, springer, arar.sci.am, cyberleninka, financetp.fa.ru, tradingeconomics, capital.com) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; ALL/AMD daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
