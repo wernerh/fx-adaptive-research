@@ -4135,3 +4135,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [oxfordbusinessgroup.com/reports/myanmar/2019-report/...](https://oxfordbusinessgroup.com/reports/myanmar/2019-report/economy/steady-hand-sound-monetary-policy-prevented-rapid-inflation-in-2018-but-the-current-account-must-improve-to-prevent-another-slide) (opened 2026-12-12 R754; partly paywalled).
 - **Design/finding:** descriptive commentary on kyat depreciation vs USD 2014-2018 and CBM intervention; no statistical test, no EUR/USD, no lagged/OOS/costs.
 - **Relevance:** **None** for Myanmar kyat moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Ura (2015), "Bhutan's Indian Rupee Shortage: Macroeconomic Causes and Cures", ADB South Asia WP 157 (logged 2026-12-12 R755)
+- **Link:** [adb.org/publications/bhutan-indian-rupee-shortage-macroeconomic-causes-and-cures](https://www.adb.org/publications/bhutan-indian-rupee-shortage-macroeconomic-causes-and-cures) (opened 2026-12-12 R755; landing page/abstract, PDF not opened).
+- **Design/finding:** macro account of the 2011 Indian-rupee liquidity crisis in Bhutan (money growth, inflation differential, terms of trade); BTN is pegged 1:1 to INR; no EUR/USD, no lagged predictive test, no OOS, no costs.
+- **Relevance:** **None** for Bhutanese ngultrum moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Semeleer (2009), "To dollarize or not to dollarize - the Central Bank of Aruba's point of view", BIS central bankers' speech (logged 2026-12-12 R755)
+- **Link:** [bis.org/review/r091216e.pdf](https://www.bis.org/review/r091216e.pdf) (opened 2026-12-12 R755; metadata/description only retrieved).
+- **Design/finding:** policy speech on dollarization vs the fixed AWG/USD peg; no data, no statistical test, no EUR/USD, no lagged/OOS/costs.
+- **Relevance:** **None** for Aruban florin moves -> next-day EUR/USD (AWG is a fixed USD peg). **Status:** VERIFIED (opened; not evidence).
