@@ -9623,3 +9623,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; USD/SAR forwards also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R735 (not an item; no item added)
+- 2026-12-12 R735 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Kenyan shilling" 0, "Ghanaian cedi" 0. Angles: (a) Kenyan shilling
+  moves -> next-day EUR/USD; (b) Ghanaian cedi depreciation -> next-day EUR/USD. Two standard searches. (a) Opened Thugge-Koech-
+  Nyaoma CBK WP/1/26 2026: descriptive KSh/USD vulnerability, QPM scenarios, no EUR/USD/test/OOS/costs. (b) Opened Osei-Dwomoh
+  et al. Research Square rs-8179542 v1: monthly VECM cedi/USD-petroleum, no EUR/USD/daily/OOS/costs. Other hits (Strathmore
+  theses, CBK WP 379928439, NCBA notes, xe.com, tradingeconomics, myjoyonline/ghanaweb news, preprints.org PDF) not opened,
+  not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; KES/GHS daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

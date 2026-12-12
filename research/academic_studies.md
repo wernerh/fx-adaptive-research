@@ -3934,3 +3934,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [BIS PDF](https://www.bis.org/publ/bppdf/bispap73v.pdf) (opened 2026-12-12 R734; summary pages).
 - **Design/finding:** Deputy Governors' meeting volume on EME FX intervention; no Saudi riyal / forward-points analysis, no predictive test of EUR/USD, no OOS, no costs.
 - **Relevance:** **None** for Saudi riyal forward points (peg pressure) -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Thugge, Koech & Nyaoma, "Exchange Rate Vulnerability in African Economies: Recent Experience and Lessons from Kenya", CBK WP/1/26, 2026 (logged 2026-12-12 R735)
+- **Link:** [CBK PDF](https://www.centralbank.go.ke/uploads/working_papers_series/459441440_Exchange-Rate-Vulnerability-in-African-Economies-Recent-Experience-and-Lessons-from-Kenya.pdf) (opened 2026-12-12 R735).
+- **Design/finding:** descriptive trend analysis of KSh/USD (annual/quarterly/monthly; daily only as a chart), NEER/REER, QPM scenario simulations. No estimated predictive test, no EUR/USD series, no OOS, no costs.
+- **Relevance:** **None** for Kenyan shilling moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Osei-Dwomoh, Nkuah & Forkuo, "Cedi Depreciation and Petroleum Price Shocks: Economic Interlinkages and Macroeconomic Implications", Research Square preprint rs-8179542 v1 (year not stated on page) (logged 2026-12-12 R735)
+- **Link:** [Research Square](https://assets-eu.researchsquare.com/files/rs-8179542/v1/11749b8b8bd67d11fa341fdb.html) (opened 2026-12-12 R735).
+- **Design/finding:** monthly 2014M01-2023M12 VECM (cedi/USD, petroleum prices, macro). No EUR/USD, no daily data, no lagged next-day test, no OOS, no costs. Preprint, not peer reviewed.
+- **Relevance:** **None** for Ghanaian cedi moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
