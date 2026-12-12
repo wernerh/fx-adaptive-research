@@ -9634,3 +9634,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; KES/GHS daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R736 (not an item; no item added)
+- 2026-12-12 R736 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Tunisian dinar" 0, "Sri Lankan rupee" 0. Angles: (a) Tunisian dinar
+  (euro/dollar basket) moves -> next-day EUR/USD; (b) Sri Lankan rupee moves -> next-day EUR/USD. Two standard searches. (a) Opened
+  IDEAS page for Gritli MPRA 83937 2018: univariate ARIMA EUR/TND forecast, no EUR/USD/cross-currency/OOS/costs. (b) Opened
+  Thevakumar-Jayathilaka PLoS ONE 17(6) 2022 (PMC9202912): monthly USD/LKR in-sample GARCH/ARDL, no EUR/USD/OOS/costs. Other hits
+  (MPRA PDF, tradingeconomics, xe.com, CEIC, allafrica/tunisienumerique news, jml.um.edu.my, dl.lib.uom.lk theses, CBSL staff
+  studies, Daily Mirror) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; TND/LKR daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

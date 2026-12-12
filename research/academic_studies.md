@@ -3944,3 +3944,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Research Square](https://assets-eu.researchsquare.com/files/rs-8179542/v1/11749b8b8bd67d11fa341fdb.html) (opened 2026-12-12 R735).
 - **Design/finding:** monthly 2014M01-2023M12 VECM (cedi/USD, petroleum prices, macro). No EUR/USD, no daily data, no lagged next-day test, no OOS, no costs. Preprint, not peer reviewed.
 - **Relevance:** **None** for Ghanaian cedi moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Gritli, "Quel avenir du dinar tunisien face à l'euro ? Prévision avec le modèle ARIMA", MPRA Paper 83937, 2018 (logged 2026-12-12 R736)
+- **Link:** [IDEAS RePEc](https://ideas.repec.org/p/pra/mprapa/83937.html) (abstract page opened 2026-12-12 R736).
+- **Design/finding:** univariate ARIMA(0,1,1) (with/without structural break) forecast of EUR/TND; frequency/sample not stated on page. No EUR/USD, no lagged cross-currency predictor, no OOS procedure described, no costs.
+- **Relevance:** **None** for Tunisian dinar moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Thevakumar & Jayathilaka, "Exchange rate sensitivity influencing the economy: The case of Sri Lanka", PLoS ONE 17(6), 2022 (logged 2026-12-12 R736)
+- **Link:** [PMC9202912](https://pmc.ncbi.nlm.nih.gov/articles/PMC9202912) (opened 2026-12-12 R736).
+- **Design/finding:** monthly USD/LKR 2009M01-2021M05; ARIMA, GARCH/EGARCH, ARDL bounds tests with macro variables; in-sample only. No EUR/USD, no lagged next-day test, no OOS, no costs.
+- **Relevance:** **None** for Sri Lankan rupee moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
