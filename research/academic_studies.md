@@ -4115,3 +4115,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [arxiv.org/abs/2503.13308v1](https://arxiv.org/abs/2503.13308v1) (opened 2026-12-12 R752).
 - **Design/finding:** dynamic factor model on Lao macro indicators explaining the kip's fall against USD and inflation; no lagged predictive test, no OOS, no costs; EUR/USD not mentioned.
 - **Relevance:** **None** for Lao kip moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Metzgen (2012), Central Bank of Belize working paper on the BZD/USD peg, Central Banking news item (logged 2026-12-12 R753)
+- **Link:** [centralbanking.com/central-banking/research/2231261/belize-paper-evaluates-value-of-currency-peg](https://www.centralbanking.com/central-banking/research/2231261/belize-paper-evaluates-value-of-currency-peg) (opened 2026-12-12 R753; news item, rest paywalled; the paper itself not opened).
+- **Design/finding:** cost-benefit discussion of the fixed 2:1 BZD/USD peg (since 1976); data frequency not stated; no EUR/USD, no lagged predictive test, no OOS, no costs.
+- **Relevance:** **None** for Belize dollar moves -> next-day EUR/USD (BZD is a fixed USD peg). **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, Maldivian rufiyaa (USD/MVR) currency page (logged 2026-12-12 R753)
+- **Link:** [tradingeconomics.com/maldives/currency](https://tradingeconomics.com/maldives/currency) (opened 2026-12-12 R753).
+- **Design/finding:** quote page; USD/MVR unchanged over 12 months (15.46); no regime statement, no model or test; no EUR/USD predictive content.
+- **Relevance:** **None** for Maldivian rufiyaa moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).

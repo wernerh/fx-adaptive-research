@@ -9816,3 +9816,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; SLL/LAK daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R753 (not an item; no item added)
+- 2026-12-12 R753 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Belize" 0, "Maldiv" 0. Angles: (a) Belize dollar moves -> next-day
+  EUR/USD; (b) Maldivian rufiyaa moves -> next-day EUR/USD. Two standard searches. (a) Opened Central Banking news item on
+  Metzgen (2012) CBB working paper: BZD/USD 2:1 peg cost-benefit, no EUR/USD/lagged test/OOS/costs. (b) Opened Trading Economics
+  Maldives currency page: quote page, USD/MVR flat, no test. Other hits (MNU saruna PDF, Statistics Maldives yearbook PDFs, FRED,
+  zenodo record, JHU currency-board PDF, theglobaleconomy, exchange-rates.org) not opened, not cited. Entries in
+  research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; BZD/MVR are near-fixed USD pegs and not in the repo's data).
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
