@@ -4034,3 +4034,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com](https://tradingeconomics.com/ethiopia/currency) (opened 2026-12-12 R744).
 - **Design/finding:** quote page (USDETB, EURETB and other crosses; the EURETB/USDETB ratio equals the EUR/USD quote). No statistical test, no ETB -> EUR/USD link, no OOS/costs.
 - **Relevance:** **None** for Ethiopian birr moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Orudzhev & Mammadova, "Prediction of EUR/AZN exchange rate dynamics on the basis of spectral characteristics", Journal of International Studies 13(2):242-258 (2020) (logged 2026-12-12 R745)
+- **Link:** [jois.eu](https://www.jois.eu/files/17_794_Orudzhev_Mammadova.pdf) (opened 2026-12-12 R745).
+- **Design/finding:** 360 daily EUR/AZN observations (Feb 2017 - Aug 2018), linear trend plus ~180 Fourier harmonics fitted in-sample (R^2 ~0.99996); one next-day point forecast from the same sample. No EUR/USD series, no lagged cross-currency test, no OOS, no costs.
+- **Relevance:** **None** for Azerbaijani manat moves -> next-day EUR/USD (AZN is managed vs USD, so EUR/AZN mostly mirrors EUR/USD). **Status:** VERIFIED (opened).
+
+### Shahi, "Exchange Rate Dynamics and Volatility of the Nepali Rupee (1998-2020)", Journal of Nepalese Management and Research 7(1):56-68 (2025) (logged 2026-12-12 R745)
+- **Link:** [nepjol.info](https://www.nepjol.info/index.php/jnmr/article/view/88977) (abstract page opened 2026-12-12 R745).
+- **Design/finding:** monthly NPR/USD (n=271), volatility measures and an ETS(M,Ad,N) forecast. No EUR/USD, no lagged cross-currency test, no OOS/costs.
+- **Relevance:** **None** for Nepalese rupee moves -> next-day EUR/USD (NPR is pegged to INR; INR angle not new). **Status:** VERIFIED (abstract page opened).
