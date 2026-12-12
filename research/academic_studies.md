@@ -4075,3 +4075,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com/madagascar/currency](https://tradingeconomics.com/madagascar/currency) (opened 2026-12-12 R748).
 - **Design/finding:** quote page with undocumented model projections; no statistical study.
 - **Relevance:** **None** for Malagasy ariary moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Mann & Meyer-Cirkel (2024), "Identifying Determinants of FX Stability in Mozambique", IMF Working Paper (logged 2026-12-12 R749)
+- **Link:** [imf.org WP landing page](https://www.imf.org/en/Publications/WP/Issues/2024/11/08/Identifying-Determinants-of-FX-Stability-in-Mozambique-557175) (opened 2026-12-12 R749; landing page only, PDF not opened).
+- **Design/finding:** market structure and drivers of metical (MZN/USD) stability since mid-2021; landing page gives no EUR/USD, lagged predictive, OOS or cost test.
+- **Relevance:** **None** for Mozambican metical moves -> next-day EUR/USD. **Status:** VERIFIED (landing page opened; not evidence).
+
+### Reserve Bank of Fiji, "Leading Fiji to Economic Success" page on the exchange rate regime (logged 2026-12-12 R749)
+- **Link:** [rbf.gov.fj/?p=6844](https://www.rbf.gov.fj/?p=6844) (opened 2026-12-12 R749).
+- **Design/finding:** descriptive; FJD pegged to an unpublished-weight basket (AUD, NZD, USD, JPY, GBP, EUR), FJD/USD fixed daily at 09:00; no empirical test.
+- **Relevance:** **None** for Fijian dollar moves -> next-day EUR/USD (FJD is a mechanical basket function incl. EUR and USD). **Status:** VERIFIED (opened; not evidence).
