@@ -9784,3 +9784,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   FRED, World Bank microdata) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; FJD/MZN daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R750 (not an item; no item added)
+- 2026-12-12 R750 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Rwandan" 0, "Ugandan" 0. Angles: (a) Rwandan franc moves -> next-day
+  EUR/USD; (b) Ugandan shilling moves -> next-day EUR/USD. Two standard searches. (a) Opened Trading Economics USD/RWF quote page:
+  quote page, no test (focus-economics page failed to load, not cited). (b) Opened UTM library DOAJ record of Etuk & Natamba (2015):
+  univariate Box-Jenkins fit of 180 daily UGX/USD obs, no EUR/USD/lagged test/OOS/costs. Other hits (xe.com, wise, tradingeconomics
+  pair pages, coincodex, mexc, strathmore/makerere repositories, aimspress) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; RWF/UGX daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

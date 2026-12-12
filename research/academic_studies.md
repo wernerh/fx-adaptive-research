@@ -4085,3 +4085,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [rbf.gov.fj/?p=6844](https://www.rbf.gov.fj/?p=6844) (opened 2026-12-12 R749).
 - **Design/finding:** descriptive; FJD pegged to an unpublished-weight basket (AUD, NZD, USD, JPY, GBP, EUR), FJD/USD fixed daily at 09:00; no empirical test.
 - **Relevance:** **None** for Fijian dollar moves -> next-day EUR/USD (FJD is a mechanical basket function incl. EUR and USD). **Status:** VERIFIED (opened; not evidence).
+
+### Etuk & Natamba (2015), "Daily Uganda Shilling/United States Dollar Exchange Rates Modeling by Box-Jenkins Techniques", Int. J. Management, Accounting and Economics (logged 2026-12-12 R750)
+- **Link:** [UTM library DOAJ record](https://libmast.utm.my/Record/doaj.art-2682c866f81f42a0a1c3e8fcec87d2af) (opened 2026-12-12 R750; record only, full text not opened).
+- **Design/finding:** univariate seasonal Box-Jenkins fit of 180 daily UGX/USD observations (25 Aug 2014 - 20 Feb 2015); no EUR/USD, no lagged cross-currency test, no OOS or cost evaluation stated.
+- **Relevance:** **None** for Ugandan shilling moves -> next-day EUR/USD. **Status:** VERIFIED (record opened; not evidence).
+
+### Trading Economics, USD/RWF quote page (logged 2026-12-12 R750)
+- **Link:** [tradingeconomics.com/usdrwf:cur](https://tradingeconomics.com/usdrwf:cur) (opened 2026-12-12 R750).
+- **Design/finding:** quote page with undocumented model projections; no statistical study.
+- **Relevance:** **None** for Rwandan franc moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
