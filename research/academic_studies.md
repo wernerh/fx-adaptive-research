@@ -4125,3 +4125,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com/maldives/currency](https://tradingeconomics.com/maldives/currency) (opened 2026-12-12 R753).
 - **Design/finding:** quote page; USD/MVR unchanged over 12 months (15.46); no regime statement, no model or test; no EUR/USD predictive content.
 - **Relevance:** **None** for Maldivian rufiyaa moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, Bahraini dinar (USD/BHD) currency page (logged 2026-12-12 R754)
+- **Link:** [tradingeconomics.com/bahrain/currency](https://tradingeconomics.com/bahrain/currency) (opened 2026-12-12 R754).
+- **Design/finding:** quote page; USD/BHD 0.3772, +0.05% over 12 months (near-fixed); no regime statement, no model or test; no EUR/USD predictive content.
+- **Relevance:** **None** for Bahraini dinar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Oxford Business Group, Myanmar 2019 report, monetary policy chapter (logged 2026-12-12 R754)
+- **Link:** [oxfordbusinessgroup.com/reports/myanmar/2019-report/...](https://oxfordbusinessgroup.com/reports/myanmar/2019-report/economy/steady-hand-sound-monetary-policy-prevented-rapid-inflation-in-2018-but-the-current-account-must-improve-to-prevent-another-slide) (opened 2026-12-12 R754; partly paywalled).
+- **Design/finding:** descriptive commentary on kyat depreciation vs USD 2014-2018 and CBM intervention; no statistical test, no EUR/USD, no lagged/OOS/costs.
+- **Relevance:** **None** for Myanmar kyat moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
