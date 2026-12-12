@@ -9678,3 +9678,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; ALL/AMD daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R740 (not an item; no item added)
+- 2026-12-12 R740 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/backlog.md, agent_logs/: "Moldovan" 0, "convertible mark" 0. Angles: (a) Moldovan leu moves ->
+  next-day EUR/USD; (b) Bosnian convertible mark / currency-board pressure -> next-day EUR/USD. Two standard searches. (a) Opened
+  NBM press release 29 Jul 2026 (euro as reference currency): descriptive, no test. (b) Opened BIS Papers 17 (2003): currency-
+  board policy discussion, no EUR/USD test. Other hits (tradingeconomics, xe.com, mappr, real.mtak.hu, reference-global, unibl,
+  uns.ac.rs, imf.org CR, worldbank microdata) not opened, not cited. Entries in research/academic_studies.md. Note: BAM is a
+  fixed EUR peg, so BAM/USD is mechanically EUR/USD; no independent signal exists.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; MDL/BAM daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

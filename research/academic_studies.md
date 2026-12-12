@@ -3984,3 +3984,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS/RePEc page](https://ideas.repec.org/a/spr/trstrv/v20y2013i2p159-177.html) (opened 2026-12-12 R739; abstract only, full text paywalled).
 - **Design/finding:** Pareto-distribution trend approach for the dram; frequency and test design not stated in abstract. No EUR/USD, no OOS/costs stated.
 - **Relevance:** **None** for Armenian dram moves -> next-day EUR/USD. **Status:** VERIFIED (abstract opened; full text UNVERIFIED).
+
+### National Bank of Moldova, "Effects of adopting the euro as reference currency: citizens and businesses saved approximately EUR 21.8 million", press release, 29 Jul 2026 (logged 2026-12-12 R740)
+- **Link:** [bnm.md](https://bnm.md/en/content/effects-adopting-euro-reference-currency-citizens-and-businesses-saved-approximately-eur-218) (opened 2026-12-12 R740).
+- **Design/finding:** descriptive release on the 1 Jan 2025 switch of the leu's reference currency to EUR: narrower euro bid-ask spreads, estimated customer savings, reserve valuation effect that depends on EUR/USD. No statistical test, no lagged EUR/USD relation, no OOS/costs. Not peer reviewed.
+- **Relevance:** **None** for Moldovan leu moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### BIS Papers No. 17, "Regional currency areas and the use of foreign currencies", May 2003 (logged 2026-12-12 R740)
+- **Link:** [BIS PDF/abstract](https://www.bis.org/publ/bppdf/bispap17e.pdf) (opened 2026-12-12 R740; abstract-level content only).
+- **Design/finding:** central-bank meeting volume on currency boards/dollarisation/regional currency areas (relevant to the Bosnian convertible-mark board); policy discussion, no EUR/USD return test, no lagged/OOS/costs.
+- **Relevance:** **None** for Bosnian convertible mark / currency-board pressure -> next-day EUR/USD. **Status:** VERIFIED (opened).
