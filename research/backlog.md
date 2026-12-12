@@ -9602,3 +9602,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
   BLOCKED notice already sent at R601; not resent (protocol: once).
+### Refill note R733 (not an item; no item added)
+- 2026-12-12 R733 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Norwegian krone" 0, "Croatian kuna" 0. Angles: (a) Norwegian krone
+  moves -> next-day EUR/USD; (b) Croatian kuna / HNB intervention -> next-day EUR/USD. Two standard searches. (a) Opened
+  Risstad et al. JRFM 16(7) 308 2023: weekly/monthly EURNOK forecasting, most predictors fail OOS, no EUR/USD/costs. (b) Opened
+  Ljubaj HNB Survey S-38 2020: descriptive central-bank P&L survey, no test. Other hits (NBER w17998, EUR/NTNU/CBS theses, SSB
+  DP981, FXStreet EUR/NOK notes, hrcak 270695, HNB/HINA/IntelliNews/N1 intervention news, Egert interventions PDF) not opened,
+  not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271). PIPELINE
+  BLOCKED notice already sent at R601; not resent (protocol: once).

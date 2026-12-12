@@ -3914,3 +3914,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [DOAJ](https://doaj.org/article/bda82b0baa784f1f98f22a40166dc8e8), DOI 10.3846/jbem.2024.22518 (DOAJ abstract page opened 2026-12-11 R732).
 - **Design/finding:** TVP-VAR dynamic connectedness among RUB, CZK, PLN, HUF, SEK, BGN, DKK, RON, UAH, TRY and commodities. No EUR/USD, no lagged/predictive signed-return test, no OOS, no costs.
 - **Relevance:** **None** for Ukrainian hryvnia shocks -> next-day EUR/USD. **Status:** VERIFIED (abstract page opened).
+
+### Risstad-Thodesen-Thune-Westgaard, "On the Exchange Rate Dynamics of the Norwegian Krone", JRFM 16(7) 308, 2023 (logged 2026-12-12 R733)
+- **Link:** [MDPI](https://mdpi.com/1911-8074/16/7/308) (opened 2026-12-12 R733).
+- **Design/finding:** weekly/monthly EURNOK returns 2003-2022 on oil, asset prices and risk aversion; rolling OOS vs historical mean; most predictors fail OOS, weekly OSEBX/Stoxx 600 show some predictability for EURNOK. No EUR/USD target, no daily lagged EUR/USD test, no costs.
+- **Relevance:** **None** for Norwegian krone moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Ljubaj, "International Reserves, Exchange Rate Differences and the CNB's Financial Result", HNB Surveys S-38, 2020 (logged 2026-12-12 R733)
+- **Link:** [HNB PDF](https://hnb.hr/repec/hnb/survey/pdf/s-038.pdf) (opened 2026-12-12 R733).
+- **Design/finding:** descriptive survey of Croatian central bank P&L from FX revaluation, annual 2003-2018. No econometric test, no EUR/USD prediction, no OOS, no costs.
+- **Relevance:** **None** for Croatian kuna / HNB intervention -> next-day EUR/USD. **Status:** VERIFIED (opened).
