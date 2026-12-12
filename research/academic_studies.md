@@ -4145,3 +4145,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [bis.org/review/r091216e.pdf](https://www.bis.org/review/r091216e.pdf) (opened 2026-12-12 R755; metadata/description only retrieved).
 - **Design/finding:** policy speech on dollarization vs the fixed AWG/USD peg; no data, no statistical test, no EUR/USD, no lagged/OOS/costs.
 - **Relevance:** **None** for Aruban florin moves -> next-day EUR/USD (AWG is a fixed USD peg). **Status:** VERIFIED (opened; not evidence).
+
+### IMF MCM (2025), Tonga: technical assistance report to the National Reserve Bank of Tonga (FX, interest-rate corridor), mission 27 Jan-7 Feb 2025 (logged 2026-12-12 R756)
+- **Link:** [imf.org/-/media/files/publications/tar/2025/english/tarea2025065-print-pdf.pdf](https://www.imf.org/-/media/files/publications/tar/2025/english/tarea2025065-print-pdf.pdf) (opened 2026-12-12 R756 via its .md rendering; first ~100k characters read).
+- **Design/finding:** TOP is pegged to an undisclosed basket (USD, NZD, FJD, AUD; USD intervention currency, +/-5% monthly band); in-sample monthly 2006-2024 import-price pass-through regression and minimum-variance basket-weight optimisation; no EUR/USD, no lagged predictive test, no OOS, no costs.
+- **Relevance:** **None** for Tongan pa'anga moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### IMF (2017), Djibouti: Staff Report for the 2016 Article IV Consultation, Country Report 17/87 (logged 2026-12-12 R756)
+- **Link:** [imf.org/-/media/files/publications/cr/2017/cr1787.pdf](https://www.imf.org/-/media/files/publications/cr/2017/cr1787.pdf) (opened 2026-12-12 R756 via its .md rendering).
+- **Design/finding:** currency board, DJF fixed at 177.721 per USD; projections and stress tests only; euro mentioned only qualitatively; no EUR/USD test, no lagged/OOS/costs.
+- **Relevance:** **None** for Djiboutian franc moves -> next-day EUR/USD (DJF is a fixed USD currency board). **Status:** VERIFIED (opened; not evidence).
