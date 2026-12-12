@@ -3954,3 +3954,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [PMC9202912](https://pmc.ncbi.nlm.nih.gov/articles/PMC9202912) (opened 2026-12-12 R736).
 - **Design/finding:** monthly USD/LKR 2009M01-2021M05; ARIMA, GARCH/EGARCH, ARDL bounds tests with macro variables; in-sample only. No EUR/USD, no lagged next-day test, no OOS, no costs.
 - **Relevance:** **None** for Sri Lankan rupee moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Mzhavanadze, "Short-Term Swings of the Georgian Lari: A Guessing Game with High Stakes", ISET Economist Blog, 27 May 2019 (logged 2026-12-12 R737)
+- **Link:** [ISET-PI blog](https://iset-pi.ge/en/blog/119-laris-moklevadiani-meryeoba-gamotsnobobanas-tamashi-maghali-psonebit) (opened 2026-12-12 R737).
+- **Design/finding:** blog commentary on GEL/USD short-term depreciation drivers; Table 1 lists lari correlations with ~40 currencies (lags 1 day to 2 quarters) and argues common dollar/oil factors drive them. No EUR/USD outcome test, no OOS, no costs. Not peer reviewed.
+- **Relevance:** **None** for Georgian lari moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Goswami, Rahman & Barai, "Changes in Exchange Rate Regimes and Some Macro Factors: Their Impacts on the Valuation of Bangladeshi Taka", FIIB Business Review 14(2), 2025, 217-232 (logged 2026-12-12 R737)
+- **Link:** [IDEAS RePEc](https://ideas.repec.org/a/sae/fbbsrw/v14y2025i2p217-232.html) (abstract page opened 2026-12-12 R737).
+- **Design/finding:** annual 1972-73 to 2017-18 taka/USD across fixed, semi-fixed and managed-float regimes vs macro factors; descriptive desk study. No EUR/USD, no daily data, no lagged test, no OOS, no costs.
+- **Relevance:** **None** for Bangladeshi taka moves -> next-day EUR/USD. **Status:** VERIFIED (opened).

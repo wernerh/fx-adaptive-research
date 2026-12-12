@@ -9645,3 +9645,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   studies, Daily Mirror) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; TND/LKR daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R737 (not an item; no item added)
+- 2026-12-12 R737 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Georgian lari" 0, "Bangladeshi taka" 0. Angles: (a) Georgian lari
+  moves -> next-day EUR/USD; (b) Bangladeshi taka moves -> next-day EUR/USD. Two standard searches. (a) Opened Mzhavanadze
+  ISET Economist Blog 27 May 2019: GEL/USD correlation commentary, no EUR/USD test/OOS/costs. (b) Opened IDEAS page for Goswami-
+  Rahman-Barai FIIB Bus. Rev. 14(2) 2025: annual taka/USD regime study, no EUR/USD/daily/OOS/costs. Other hits (tradingeconomics,
+  wise.com, xtransfer, xe.com, investing.com, NBG rates page and Monetary Economics PDF, par.nsf.gov 10073391, HKS policy brief)
+  not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; GEL/BDT daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
