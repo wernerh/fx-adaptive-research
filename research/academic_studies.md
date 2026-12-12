@@ -4065,3 +4065,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** quote page with undocumented model projections; EUR/USD only as a market-snapshot row; no statistical study.
 - **Relevance:** **None** for Uzbek som moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
 
+
+### Modelling Cambodia's Foreign Exchange Rate Dynamics: A Markov-Switching Autoregressive Model (IJEFI, Dec 2024; logged 2026-12-12 R748)
+- **Link:** [doaj.org/article/30c8375239f74056877a4a975dd67b4b](https://doaj.org/article/30c8375239f74056877a4a975dd67b4b) (DOAJ record opened 2026-12-12 R748; authors, volume/issue not shown on the record).
+- **Design/finding:** daily KHR/USD 2005-01-04 to 2024-08-22 (4,989 days), MS(2)-AR(1) in-sample regime fit; no out-of-sample forecast, no EUR/USD, no lagged cross-currency test, no costs.
+- **Relevance:** **None** for Cambodian riel moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, Madagascar currency (USD/MGA) quote page (logged 2026-12-12 R748)
+- **Link:** [tradingeconomics.com/madagascar/currency](https://tradingeconomics.com/madagascar/currency) (opened 2026-12-12 R748).
+- **Design/finding:** quote page with undocumented model projections; no statistical study.
+- **Relevance:** **None** for Malagasy ariary moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).

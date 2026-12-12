@@ -9763,3 +9763,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   core.ac.uk 228084569, FRED, theglobaleconomy, exchange-rates.org) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; LBP/UZS daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R748 (not an item; no item added)
+- 2026-12-12 R748 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Cambodian" 0 ("riel" 3 files, substring hits, not a KHR angle), "Malagasy" 0,
+  "ariary" 0. Angles: (a) Cambodian riel moves -> next-day EUR/USD; (b) Malagasy ariary moves -> next-day EUR/USD. Two standard
+  searches. (a) Opened DOAJ record of IJEFI Dec 2024 MS-AR study: daily KHR/USD in-sample regime fit, no EUR/USD/lagged test/OOS/
+  costs. (b) Opened Trading Economics Madagascar currency page: quote page, no test. Other hits (xe.com, wise, revolut,
+  tradingeconomics pair pages, investing.com, lib.cas.cz catalogue copy, itc.edu.kh journal page) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; KHR/MGA daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
