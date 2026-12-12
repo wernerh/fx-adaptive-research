@@ -4024,3 +4024,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com](https://tradingeconomics.com/jmdusd:cur) (opened 2026-12-12 R743).
 - **Design/finding:** quote page (rate, daily/monthly/yearly change, cross rates, model forecast). No statistical test, no JMD -> EUR/USD link, no OOS/costs.
 - **Relevance:** **None** for Jamaican dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened).
+
+### Naumovski, "Economic Integration Between North Macedonia and the Euro Area: Costs of Joining the Euro", MA thesis, Central European University (2022) (logged 2026-12-12 R744)
+- **Link:** [etd.ceu.edu](https://www.etd.ceu.edu/2022/naumovski_nikola.pdf) (opened 2026-12-12 R744).
+- **Design/finding:** annual Maastricht/OCA indicators (2001-2020), quarterly output gaps, monthly G-PPP cointegration (2009-2021) of MKD/HRK/RSD vs the euro; MKD held near 61.5 per euro since 2001. No EUR/USD analysis, no short-horizon/predictive test, no OOS/costs.
+- **Relevance:** **None** for Macedonian denar moves -> next-day EUR/USD (MKD is a de facto EUR peg, so MKD/USD is mechanically EUR/USD). **Status:** VERIFIED (opened).
+
+### Trading Economics, Ethiopian birr currency page (logged 2026-12-12 R744)
+- **Link:** [tradingeconomics.com](https://tradingeconomics.com/ethiopia/currency) (opened 2026-12-12 R744).
+- **Design/finding:** quote page (USDETB, EURETB and other crosses; the EURETB/USDETB ratio equals the EUR/USD quote). No statistical test, no ETB -> EUR/USD link, no OOS/costs.
+- **Relevance:** **None** for Ethiopian birr moves -> next-day EUR/USD. **Status:** VERIFIED (opened).

@@ -9721,3 +9721,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; JMD/DOP daily series also not in the repo's data). 0 trials
   used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R744 (not an item; no item added)
+- 2026-12-12 R744 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Ethiopian" 0, "birr" 0, "Macedonian" 0 ("denar" 2 hits, Serbian dinar
+  context). Angles: (a) Ethiopian birr moves -> next-day EUR/USD; (b) Macedonian denar moves -> next-day EUR/USD. Two standard
+  searches. (a) Opened Trading Economics Ethiopia currency page: quote page, no test. (b) Opened Naumovski CEU MA thesis 2022:
+  annual/quarterly/monthly euro-convergence study, MKD de facto EUR peg, no EUR/USD/predictive test/OOS/costs. Other hits (xe.com,
+  other tradingeconomics pair pages, theses.cz, NBRM tables and WP, UNU-CRIS WP, cb.is panel slides) not opened, not cited.
+  Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; ETB/MKD daily series also not in the repo's data). 0 trials
+  used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
