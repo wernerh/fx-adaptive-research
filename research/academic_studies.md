@@ -4296,3 +4296,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [digitalcommons.fiu.edu AAI9942544](https://digitalcommons.fiu.edu/dissertations/AAI9942544) (opened 2026-12-13 R770).
 - **Design/finding:** CGE/SAM simulation of Nicaragua's crawling-peg devaluation policy; no forecasting test, no EUR/USD, no lagged cross-market predictor.
 - **Relevance:** **None** for Nicaraguan cordoba moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Pinder, "The Bahamas' Fixed Exchange Rate Regime: Can the Currency Peg Survive?" (Central Bank of The Bahamas, 15 Jul 2021) (logged 2026-12-13 R771)
+- **Link:** [centralbankbahamas.com PDF](https://www.centralbankbahamas.com/viewPDF/documents/2021-08-16-07-04-16-Can-the-Currency-Peg-Survive.pdf) (opened 2026-12-13 R771).
+- **Design/finding:** descriptive policy paper; BSD pegged 1:1 to USD since 1966; no forecasting test, no EUR/USD, no lagged predictor, no OOS, no costs.
+- **Relevance:** **None** for Bahamian dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Diah, Cheikh Tourad, Lamrani Alaoui, Nanne & Beddi, "How Does the Mauritanian Exchange Rate React During a Crisis? The Case of COVID-19" (JRFM 18(10) 589, 2025) (logged 2026-12-13 R771)
+- **Link:** [IDEAS RePEc page](https://ideas.repec.org/a/gam/jjrfmx/v18y2025i10p589-d1773448.html) (opened 2026-12-13 R771).
+- **Design/finding:** GARCH/EGARCH/GJR-GARCH volatility models of EUR/MRU and USD/MRU, 2017-2021; out-of-sample volatility backtest only; no EUR/USD, no lagged directional test, no costs.
+- **Relevance:** **None** for Mauritanian ouguiya moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
