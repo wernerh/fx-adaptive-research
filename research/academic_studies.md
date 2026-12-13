@@ -4226,3 +4226,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [doaj.org/article/42325fae362640b7b67d5443d7b417b9](https://doaj.org/article/42325fae362640b7b67d5443d7b417b9) (opened 2026-12-13 R763).
 - **Design/finding:** unrestricted VAR of exchange-rate volatility vs Liberian real GDP; no significant short-run link; no EUR/USD, no OOS, no costs.
 - **Relevance:** **None** for Liberian dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Central Banking, "Solomon Islands increases flexibility of currency", 6 Jul 2015 (logged 2026-12-13 R764)
+- **Link:** [centralbanking.com/.../2416396](https://www.centralbanking.com/central-banking/official-record/2416396/solomon-islands-increases-flexibility-of-currency) (opened 2026-12-13 R764; paywall-truncated).
+- **Design/finding:** news item on CBSI annual report: SBD basket peg (AUD, GBP, JPY, NZD, USD; no EUR), wider band from 2014; no statistical test.
+- **Relevance:** **None** for Solomon Islands dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Ali, IJEFI 11(2) 2021, pp. 35-39 (logged 2026-12-13 R764)
+- **Link:** [ideas.repec.org/a/eco/journ1/2021-02-5.html](https://ideas.repec.org/a/eco/journ1/2021-02-5.html) (opened 2026-12-13 R764).
+- **Design/finding:** monthly 1950-2010 Somali shilling/USD GARCH/EGARCH volatility models; no EUR/USD, no lagged prediction, no OOS, no costs.
+- **Relevance:** **None** for Somali shilling moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).

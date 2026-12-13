@@ -9929,3 +9929,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; neither VUV nor LRD is in the repo's data). 0 trials used
   (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R764 (not an item; no item added)
+- 2026-12-13 R764 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Solomon Islands" 0 (one unrelated "Solomon" hit), "Somali" 0. Angles: (a)
+  Solomon Islands dollar moves -> next-day EUR/USD; (b) Somali shilling moves -> next-day EUR/USD. Two standard searches. (a) Opened
+  Central Banking 2015 news item: SBD basket peg without EUR, no test. (b) Opened Ali (2021) IJEFI IDEAS page: monthly SOS/USD GARCH,
+  no EUR/USD, no lagged prediction/OOS/costs. Other hits (CBSI pages, ADBI WP524, wise, theglobaleconomy, ekb.eg, frontiersin,
+  core.ac.uk, libmast, DOAJ Cogent record) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; neither SBD nor SOS is in the repo's data). 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
