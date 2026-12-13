@@ -9858,3 +9858,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; TOP is a basket peg without EUR and DJF a USD currency board;
   neither is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not
   resent (protocol: once).
+
+### Refill note R757 (not an item; no item added)
+- 2026-12-13 R757 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/backlog.md: "Samoa" 0, "Macau" 0. Angles: (a) Samoan tala moves -> next-day EUR/USD; (b) Macanese
+  pataca moves -> next-day EUR/USD. Two standard searches. (a) Opened Central Bank of Samoa Exchange Rate Report Dec 2020: basket
+  (USD/EUR/NZD/AUD), descriptive, no test. (b) Opened Trading Economics Macao currency page: quote page, no test. Other hits (CBS
+  stats pages and other monthly reports, ADBI WP 524, coincodex, stats.gov.cn, ProQuest 202826119) not opened, not cited. Entries
+  in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; WST is a basket containing EUR and USD, MOP tracks HKD/USD;
+  neither is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not
+  resent (protocol: once).

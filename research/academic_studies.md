@@ -4155,3 +4155,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [imf.org/-/media/files/publications/cr/2017/cr1787.pdf](https://www.imf.org/-/media/files/publications/cr/2017/cr1787.pdf) (opened 2026-12-12 R756 via its .md rendering).
 - **Design/finding:** currency board, DJF fixed at 177.721 per USD; projections and stress tests only; euro mentioned only qualitatively; no EUR/USD test, no lagged/OOS/costs.
 - **Relevance:** **None** for Djiboutian franc moves -> next-day EUR/USD (DJF is a fixed USD currency board). **Status:** VERIFIED (opened; not evidence).
+
+### Central Bank of Samoa (2020), Exchange Rate Report, December 2020 (logged 2026-12-13 R757)
+- **Link:** [cbs.gov.ws/assets/Uploads/DMS-8/8921December-2020-Exchange-Rate-Report.pdf](https://cbs.gov.ws/assets/Uploads/DMS-8/8921December-2020-Exchange-Rate-Report.pdf) (opened 2026-12-13 R757).
+- **Design/finding:** monthly descriptive report; tala managed against a basket of USD, EUR, NZD, AUD (weights not given); outlook and forecast table only; no regression/correlation/lagged test, no OOS/costs.
+- **Relevance:** **None** for Samoan tala moves -> next-day EUR/USD (WST is a basket function that includes EUR and USD). **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, Macao currency page (logged 2026-12-13 R757)
+- **Link:** [tradingeconomics.com/macao/currency](https://tradingeconomics.com/macao/currency) (opened 2026-12-13 R757).
+- **Design/finding:** quote page (USD/MOP, EUR/MOP cross rates and changes); no statistical test, no peg description.
+- **Relevance:** **None** for Macanese pataca moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
