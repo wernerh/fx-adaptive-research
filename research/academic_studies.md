@@ -4165,3 +4165,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com/macao/currency](https://tradingeconomics.com/macao/currency) (opened 2026-12-13 R757).
 - **Design/finding:** quote page (USD/MOP, EUR/MOP cross rates and changes); no statistical test, no peg description.
 - **Relevance:** **None** for Macanese pataca moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Curaçao Chronicle (2021-10-01), "CBCS publishes position paper on dollarization" (logged 2026-12-13 R758)
+- **Link:** [curacaochronicle.com/post/local/cbcs-publishes-position-paper-on-dollarization-no-convincing-case-significant-risks](https://www.curacaochronicle.com/post/local/cbcs-publishes-position-paper-on-dollarization-no-convincing-case-significant-risks) (opened 2026-12-13 R758).
+- **Design/finding:** news report of a CBCS position paper; guilder pegged to USD at NAf. 1.79 since 1971; reserve-coverage remark only; no EUR/USD data, no lagged/OOS test, no costs.
+- **Relevance:** **None** for Netherlands Antillean guilder moves -> next-day EUR/USD (ANG is a fixed USD peg). **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, Haiti currency page (logged 2026-12-13 R758)
+- **Link:** [tradingeconomics.com/haiti/currency](https://tradingeconomics.com/haiti/currency) (opened 2026-12-13 R758).
+- **Design/finding:** quote page (USD/HTG, cross rates, unexplained model forecast); no statistical test of any relation to EUR/USD.
+- **Relevance:** **None** for Haitian gourde moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).

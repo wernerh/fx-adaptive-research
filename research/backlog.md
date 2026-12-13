@@ -9869,3 +9869,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; WST is a basket containing EUR and USD, MOP tracks HKD/USD;
   neither is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not
   resent (protocol: once).
+
+### Refill note R758 (not an item; no item added)
+- 2026-12-13 R758 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "Curacao" 0, "gourde" 0. Angles: (a) Netherlands Antillean guilder moves
+  -> next-day EUR/USD; (b) Haitian gourde moves -> next-day EUR/USD. Two standard searches. (a) Opened Curaçao Chronicle 2021-10-01
+  (CBCS dollarization paper): USD peg at 1.79 since 1971, no test. (b) Opened Trading Economics Haiti currency page: quote page, no
+  test. Other hits (IMF CR 1CUWEA2021002, BIS r091216e, Wikipedia, cbaruba.org blob, xe, wise, poundsterlinglive, other Trading
+  Economics pages) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; ANG is a fixed USD peg and HTG is not in the repo's data).
+  0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
