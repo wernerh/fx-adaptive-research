@@ -4317,3 +4317,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS RePEc page](https://ideas.repec.org/p/hal/wpaper/hal-05029987.html) (opened 2026-12-13 R772; abstract page only).
 - **Design/finding:** CDF/USD fluctuations under exogenous shocks by political regime, 1998-2024; abstract gives no frequency, predictive test, OOS or costs; no EUR/USD.
 - **Relevance:** **None** for Congolese franc moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### FocusEconomics, "Afghanistan Exchange Rate" indicator page (logged 2026-12-13 R773)
+- **Link:** [FocusEconomics page](https://www.focus-economics.com/country-indicator/afghanistan/exchange-rate/) (opened 2026-12-13 R773).
+- **Design/finding:** AFN per USD history and analyst consensus forecast panel; no study, no predictive test, no EUR/USD.
+- **Relevance:** **None** for Afghan afghani moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Kochaji, Hazim & Jomaa, "The Impact of Exchange Rate Changes of the Syrian Pound on the Damascus Securities Exchange Index" (WPU Journal 3(2), 2025) (logged 2026-12-13 R773)
+- **Link:** [journal article page](https://wpu.edu.sy/wpuj/index.php/wpuh/article/view/138) (opened 2026-12-13 R773; abstract page only).
+- **Design/finding:** SYP rate vs DSE index 2011-2023 (unit root, cointegration, Granger, GARCH); frequency not stated; no OOS, costs or EUR/USD.
+- **Relevance:** **None** for Syrian pound moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).

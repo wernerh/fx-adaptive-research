@@ -10023,3 +10023,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   coincodex, iasj.rdd.edu.iq, World Bank microdata, allafrica, LinkedIn) not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; IQD is a managed USD peg; neither IQD nor CDF is in the
   repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+- 2026-12-13 R773 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "afghan" 0, "syrian" 0. Angles: (a) Afghan afghani moves -> next-day
+  EUR/USD; (b) Syrian pound moves -> next-day EUR/USD. Two standard searches. (a) Opened FocusEconomics Afghanistan exchange-rate
+  page: AFN/USD consensus forecast panel, no study/test/EUR/USD (Wikipedia afghani page fetch not permitted, not cited). (b) Opened
+  Kochaji-Hazim-Jomaa WPU Journal 3(2) 2025 page: SYP vs Damascus index, in-sample Granger/GARCH, no EUR/USD/OOS/costs. Other hits
+  (Trading Economics, IMF WP on Syria RER, Chatham House, tishreen.edu.sy, edamba) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; neither AFN nor SYP is in the repo's data). 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
