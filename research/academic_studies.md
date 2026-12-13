@@ -4185,3 +4185,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [fred.stlouisfed.org/series/XRNCUSBIA618NRUG](https://fred.stlouisfed.org/series/XRNCUSBIA618NRUG) (opened 2026-12-13 R759).
 - **Design/finding:** annual BIF per USD, 1960-2023; no daily data; no test of any relation to EUR/USD.
 - **Relevance:** **None** for Burundian franc moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, Mongolia currency page (logged 2026-12-13 R760)
+- **Link:** [tradingeconomics.com/mongolia/currency](https://tradingeconomics.com/mongolia/currency) (opened 2026-12-13 R760).
+- **Design/finding:** quote page (USD/MNT) with an unexplained model/analyst forecast; no peg/regime description, no statistical test.
+- **Relevance:** **None** for Mongolian tugrik moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Nakatani, R. (2018), "Adjustment to Negative Price Shocks by a Commodity Exporting Economy: Does Exchange Rate Flexibility Resolve a Balance of Payments Crisis?", MPRA Paper 87153 (logged 2026-12-13 R760)
+- **Link:** [mpra.ub.uni-muenchen.de/87153/1/MPRA_paper_87153.pdf](https://mpra.ub.uni-muenchen.de/87153/1/MPRA_paper_87153.pdf) (opened 2026-12-13 R760).
+- **Design/finding:** Papua New Guinea case study; two-period GE model, cointegration and panel regressions on annual data, counterfactual depreciation simulation; kina vs USD and REER only; no EUR/USD, no lagged prediction test, no OOS, no costs.
+- **Relevance:** **None** for kina moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
