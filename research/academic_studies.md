@@ -4236,3 +4236,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ideas.repec.org/a/eco/journ1/2021-02-5.html](https://ideas.repec.org/a/eco/journ1/2021-02-5.html) (opened 2026-12-13 R764).
 - **Design/finding:** monthly 1950-2010 Somali shilling/USD GARCH/EGARCH volatility models; no EUR/USD, no lagged prediction, no OOS, no costs.
 - **Relevance:** **None** for Somali shilling moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics EUR/LSL quote page (logged 2026-12-13 R765)
+- **Link:** [tradingeconomics.com/eurlsl:cur](https://tradingeconomics.com/eurlsl:cur) (opened 2026-12-13 R765).
+- **Design/finding:** quote page (EUR/LSL level, daily change, a site forecast); no regression, correlation or predictive test; no EUR/USD analysis.
+- **Relevance:** **None** for Lesotho loti moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Wang, Farhan, Shanghavi, Ronci & Takebe, IMF WP 08/118 (2008) (logged 2026-12-13 R765)
+- **Link:** [IMF WP 08/118 landing page](https://www.imf.org/en/Publications/WP/Issues/2016/12/31/The-Choice-of-Monetary-and-Exchange-Rate-Arrangements-for-a-Small-Open-Low-Income-Economy-21922) (opened 2026-12-13 R765).
+- **Design/finding:** choice of exchange-rate regime and anchor currency for Sao Tome and Principe; recommends a hard peg; no lagged prediction of EUR/USD, no OOS, no costs stated.
+- **Relevance:** **None** for Sao Tome dobra moves -> next-day EUR/USD. **Status:** VERIFIED (landing page opened; not evidence).
