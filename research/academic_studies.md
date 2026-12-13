@@ -4216,3 +4216,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [en.wikipedia.org/wiki/Eritrean_nakfa](https://en.wikipedia.org/wiki/Eritrean_nakfa) (opened 2026-12-13 R762).
 - **Design/finding:** fixed USD peg at ERN 15 (previously 13.50), not fully convertible; descriptive, no test.
 - **Relevance:** **None** for Eritrean nakfa moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### IMF, "Vanuatu: Technical Assistance Report - Currency Basket Framework and FX Market Operations" (2026) (logged 2026-12-13 R763)
+- **Link:** [imf.org TA report landing page](https://www.imf.org/en/publications/technical-assistance-reports/issues/2026/04/17/vanuatu-technical-assistance-report-currency-basket-framework-and-fx-market-operations-575369) (opened 2026-12-13 R763).
+- **Design/finding:** TA on reviewing RBV basket weights (trade invoicing, CPI) and FX operations; basket composition not given on page; no predictive test.
+- **Relevance:** **None** for Vanuatu vatu moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Gbatu, Wang, Wesseh & Tutdel, IJEFI 7(4) 2017, pp. 119-131 (logged 2026-12-13 R763)
+- **Link:** [doaj.org/article/42325fae362640b7b67d5443d7b417b9](https://doaj.org/article/42325fae362640b7b67d5443d7b417b9) (opened 2026-12-13 R763).
+- **Design/finding:** unrestricted VAR of exchange-rate volatility vs Liberian real GDP; no significant short-run link; no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for Liberian dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).

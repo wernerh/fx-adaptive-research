@@ -9919,3 +9919,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; neither TMT nor ERN is in the repo's data). 0 trials used
   (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R763 (not an item; no item added)
+- 2026-12-13 R763 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "vanuatu" 0, "liberian" 0. Angles: (a) Vanuatu vatu moves -> next-day
+  EUR/USD; (b) Liberian dollar moves -> next-day EUR/USD. Two standard searches. (a) Opened IMF 2026 Vanuatu TA report landing page:
+  basket-weight review, no test. (b) Opened Gbatu et al. (2017) IJEFI DOAJ record: VAR of FX volatility vs GDP, no EUR/USD, no lagged
+  prediction/OOS/costs. Other hits (xe, wise, ofx, CEIC, RBV pages, FRED, Trading Economics, focus-economics, core.ac.uk, ramapo.edu)
+  not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; neither VUV nor LRD is in the repo's data). 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
