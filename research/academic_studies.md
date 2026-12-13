@@ -4206,3 +4206,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** pegged official LYD rate; exchange-market-pressure index for Libya; no EUR/USD, no daily lagged prediction test, no OOS, no costs.
 - **Relevance:** **None** for Libyan dinar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
 
+
+### Trading Economics, "Turkmenistan Manat" currency page (logged 2026-12-13 R762)
+- **Link:** [tradingeconomics.com/turkmenistan/currency](https://tradingeconomics.com/turkmenistan/currency) (opened 2026-12-13 R762).
+- **Design/finding:** quote page (USD/TMT 3.50, flat) with cross-rate table and unexplained forecast; no test.
+- **Relevance:** **None** for Turkmen manat moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Wikipedia, "Eritrean nakfa" (logged 2026-12-13 R762)
+- **Link:** [en.wikipedia.org/wiki/Eritrean_nakfa](https://en.wikipedia.org/wiki/Eritrean_nakfa) (opened 2026-12-13 R762).
+- **Design/finding:** fixed USD peg at ERN 15 (previously 13.50), not fully convertible; descriptive, no test.
+- **Relevance:** **None** for Eritrean nakfa moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
