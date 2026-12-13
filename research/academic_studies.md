@@ -4286,3 +4286,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [journals.ekb.eg article 352835](https://journals.ekb.eg/article_352835.html) (opened 2026-12-13 R769).
 - **Design/finding:** three-state Markov chain on daily YER/USD direction, in-sample description; no EUR/USD, no lagged cross-market predictor, no OOS, no costs.
 - **Relevance:** **None** for Yemeni rial moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Ahmed, "Factors affecting the exchange rate in Sudan during the period from 1992-2022" (FMIR 7(3), 2023) (logged 2026-12-13 R770)
+- **Link:** [essuir.sumdu.edu.ua handle 123456789/93243](https://essuir.sumdu.edu.ua/handle/123456789/93243), DOI 10.61093/fmir.7(3).122-135.2023 (landing page opened 2026-12-13 R770).
+- **Design/finding:** annual determinants of the Sudanese pound (GDP, reserves, trade); no forecasting test, no EUR/USD, no lagged cross-market predictor, no OOS, no costs.
+- **Relevance:** **None** for Sudanese pound moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Larios, "An evaluation of exchange rate policy and economic adjustment in Nicaragua, 1993-1995" (FIU dissertation) (logged 2026-12-13 R770)
+- **Link:** [digitalcommons.fiu.edu AAI9942544](https://digitalcommons.fiu.edu/dissertations/AAI9942544) (opened 2026-12-13 R770).
+- **Design/finding:** CGE/SAM simulation of Nicaragua's crawling-peg devaluation policy; no forecasting test, no EUR/USD, no lagged cross-market predictor.
+- **Relevance:** **None** for Nicaraguan cordoba moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
