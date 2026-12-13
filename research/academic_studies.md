@@ -4175,3 +4175,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [tradingeconomics.com/haiti/currency](https://tradingeconomics.com/haiti/currency) (opened 2026-12-13 R758).
 - **Design/finding:** quote page (USD/HTG, cross rates, unexplained model forecast); no statistical test of any relation to EUR/USD.
 - **Relevance:** **None** for Haitian gourde moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Wikipedia, Comorian franc (logged 2026-12-13 R759)
+- **Link:** [en.wikipedia.org/wiki/Comorian_franc](https://en.wikipedia.org/wiki/Comorian_franc) (opened 2026-12-13 R759).
+- **Design/finding:** encyclopedia entry; KMF fixed to EUR at 491.96775 per euro since 1999; no statistical test of any relation to EUR/USD.
+- **Relevance:** **None** for Comorian franc moves -> next-day EUR/USD (KMF is a fixed EUR peg, so KMF/USD is a mechanical function of EUR/USD). **Status:** VERIFIED (opened; not evidence).
+
+### FRED XRNCUSBIA618NRUG, Burundi exchange rate (Penn World Table 11.0) (logged 2026-12-13 R759)
+- **Link:** [fred.stlouisfed.org/series/XRNCUSBIA618NRUG](https://fred.stlouisfed.org/series/XRNCUSBIA618NRUG) (opened 2026-12-13 R759).
+- **Design/finding:** annual BIF per USD, 1960-2023; no daily data; no test of any relation to EUR/USD.
+- **Relevance:** **None** for Burundian franc moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
