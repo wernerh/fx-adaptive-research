@@ -9971,3 +9971,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; hard USD pegs carry no independent information about EUR/USD;
   neither XCD nor QAR is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
   R601; not resent (protocol: once).
+
+### Refill note R768 (not an item; no item added)
+- 2026-12-13 R768 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "bermud" 0, "falkland" 0. Angles: (a) Bermudian dollar moves -> next-day
+  EUR/USD; (b) Falkland Islands pound moves -> next-day EUR/USD. Two standard searches. (a) Opened Wikipedia Bermudian dollar: BMD
+  pegged to USD at par since 1972, no test. (b) Opened Wise FKP page: quote page, FKP at par with GBP, no test (Wikipedia Falkland
+  pound page not fetched: permission request timed out; not cited). Other hits (Royal Gazette, FRED, xe, wise history pages,
+  theglobaleconomy, wikiwand, IPFS mirror) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; a hard peg carries no independent information about EUR/USD;
+  neither BMD nor FKP is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
+  R601; not resent (protocol: once).

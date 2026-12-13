@@ -4266,3 +4266,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [JHU IAE PDF](https://sites.krieger.jhu.edu/iae/files/2017/04/Carpenter-H-ECCB.pdf) (opened 2026-12-13 R767).
 - **Design/finding:** ECCB balance-sheet / currency-board tests; EC$ fixed at EC$2.70 = US$1 since 1976; no EUR/USD, no lagged prediction, no OOS, no costs.
 - **Relevance:** **None** for East Caribbean dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Wikipedia, "Bermudian dollar" (logged 2026-12-13 R768)
+- **Link:** [Wikipedia Bermudian dollar](https://en.wikipedia.org/wiki/Bermudian_dollar) (opened 2026-12-13 R768).
+- **Design/finding:** encyclopedia page; BMD pegged to USD at par since 31 July 1972, both circulate 1:1; no statistical test, no EUR/USD, no lagged prediction, no OOS, no costs.
+- **Relevance:** **None** for Bermudian dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Wise, "Falkland Islands Pound (FKP)" currency page (logged 2026-12-13 R768)
+- **Link:** [Wise FKP page](https://wise.com/gb/currency-converter/currencies/fkp-falkland-islands-pound) (opened 2026-12-13 R768).
+- **Design/finding:** quote page; FKP/GBP at about 1.000 (par with sterling); point rates only, no statistical test, no EUR/USD lagged prediction, no OOS, no costs.
+- **Relevance:** **None** for Falkland Islands pound moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
