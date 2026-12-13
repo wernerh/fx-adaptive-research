@@ -4256,3 +4256,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [JHU IAE PDF](https://sites.krieger.jhu.edu/iae/files/2017/04/Cayman-Islands-Li.pdf) (opened 2026-12-13 R766).
 - **Design/finding:** currency-board history and balance-sheet tests; KYD fixed at CI$1 = US$1.20 since 1974; no EUR/USD, no lagged prediction, no OOS, no costs.
 - **Relevance:** **None** for Cayman Islands dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Trading Economics, "Qatari Riyal" currency quote page (logged 2026-12-13 R767)
+- **Link:** [Trading Economics Qatar currency](https://tradingeconomics.com/qatar/currency) (opened 2026-12-13 R767).
+- **Design/finding:** quote page (USD/QAR spot near 3.64-3.65, cross-rate table, short forecast); no statistical test, no EUR/USD lagged prediction, no OOS, no costs.
+- **Relevance:** **None** for Qatari riyal moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Carpenter, "The Eastern Caribbean Central Bank: Probably Not a Currency Board", JHU IAE Studies in Applied Economics No. 54 (2016) (logged 2026-12-13 R767)
+- **Link:** [JHU IAE PDF](https://sites.krieger.jhu.edu/iae/files/2017/04/Carpenter-H-ECCB.pdf) (opened 2026-12-13 R767).
+- **Design/finding:** ECCB balance-sheet / currency-board tests; EC$ fixed at EC$2.70 = US$1 since 1976; no EUR/USD, no lagged prediction, no OOS, no costs.
+- **Relevance:** **None** for East Caribbean dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
