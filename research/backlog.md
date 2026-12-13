@@ -9949,3 +9949,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not opened, not cited. Entries in research/academic_studies.md.
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; neither LSL nor STN is in the repo's data). 0 trials used
   (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+
+### Refill note R766 (not an item; no item added)
+- 2026-12-13 R766 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "cfp franc|xpf" 0, "cayman" 0. Angles: (a) CFP franc moves -> next-day
+  EUR/USD; (b) Cayman Islands dollar moves -> next-day EUR/USD. Two standard searches. (a) Opened Trading Economics New Caledonia
+  currency page: quote page, no test (Wikipedia CFP franc page not fetched: permission request timed out; not cited). (b) Opened Li
+  (2016) JHU IAE No. 61: KYD hard USD peg since 1974, currency-board tests, no EUR/USD lagged test/OOS/costs. Other hits (wise, xe,
+  ofx, coinbase, capital.com, babypips, remitly, localazy, wikiwand) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; a hard peg carries no independent information about EUR/USD;
+  neither XPF nor KYD is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
+  R601; not resent (protocol: once).

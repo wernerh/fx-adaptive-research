@@ -4246,3 +4246,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IMF WP 08/118 landing page](https://www.imf.org/en/Publications/WP/Issues/2016/12/31/The-Choice-of-Monetary-and-Exchange-Rate-Arrangements-for-a-Small-Open-Low-Income-Economy-21922) (opened 2026-12-13 R765).
 - **Design/finding:** choice of exchange-rate regime and anchor currency for Sao Tome and Principe; recommends a hard peg; no lagged prediction of EUR/USD, no OOS, no costs stated.
 - **Relevance:** **None** for Sao Tome dobra moves -> next-day EUR/USD. **Status:** VERIFIED (landing page opened; not evidence).
+
+### Trading Economics, New Caledonia currency (XPF) quote page (logged 2026-12-13 R766)
+- **Link:** [tradingeconomics.com/new-caledonia/currency](https://tradingeconomics.com/new-caledonia/currency) (opened 2026-12-13 R766).
+- **Design/finding:** quote page (USD/XPF, cross rates, an unexplained analyst forecast); does not state the XPF regime; no test of lagged prediction of EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for CFP franc moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Li, "The Cayman Islands Currency Board and the Cayman Islands Monetary Authority", JHU IAE Studies in Applied Economics No. 61 (2016) (logged 2026-12-13 R766)
+- **Link:** [JHU IAE PDF](https://sites.krieger.jhu.edu/iae/files/2017/04/Cayman-Islands-Li.pdf) (opened 2026-12-13 R766).
+- **Design/finding:** currency-board history and balance-sheet tests; KYD fixed at CI$1 = US$1.20 since 1974; no EUR/USD, no lagged prediction, no OOS, no costs.
+- **Relevance:** **None** for Cayman Islands dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
