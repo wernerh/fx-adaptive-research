@@ -4196,3 +4196,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** Papua New Guinea case study; two-period GE model, cointegration and panel regressions on annual data, counterfactual depreciation simulation; kina vs USD and REER only; no EUR/USD, no lagged prediction test, no OOS, no costs.
 - **Relevance:** **None** for kina moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
 
+### Trading Economics, EUR/AOA quote page (logged 2026-12-13 R761)
+- **Link:** [tradingeconomics.com/euraoa:cur](https://tradingeconomics.com/euraoa:cur) (opened 2026-12-13 R761).
+- **Design/finding:** quote page (EUR/AOA, cross rates) with an unexplained model/analyst forecast; no statistical test.
+- **Relevance:** **None** for Angolan kwanza moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### IMF (2024), "Libya: Selected Issues", IMF Country Report (logged 2026-12-13 R761)
+- **Link:** [imf.org/en/publications/cr/issues/2024/07/11/libya-selected-issues-551684](https://www.imf.org/en/publications/cr/issues/2024/07/11/libya-selected-issues-551684) (opened 2026-12-13 R761).
+- **Design/finding:** pegged official LYD rate; exchange-market-pressure index for Libya; no EUR/USD, no daily lagged prediction test, no OOS, no costs.
+- **Relevance:** **None** for Libyan dinar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
