@@ -9982,3 +9982,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; a hard peg carries no independent information about EUR/USD;
   neither BMD nor FKP is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at
   R601; not resent (protocol: once).
+
+### Refill note R769 (not an item; no item added)
+- 2026-12-13 R769 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "guyanese" 0, "yemen" 0. Angles: (a) Guyanese dollar moves -> next-day
+  EUR/USD; (b) Yemeni rial moves -> next-day EUR/USD. Two standard searches. (a) Opened Khemraj-Pasha MPRA 38187: G$/US$
+  stability study, no forecasting test, no EUR/USD. (b) Opened Ali et al. J. Al-Azhar Univ. Eng. Sector 19(71) 2024 page: in-sample
+  Markov chain on daily YER/USD, no EUR/USD/lagged test/OOS/costs. Other hits (IMF WP 22/224, Trading Economics, capital.com,
+  bestexchangerates, xe, scribd) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; neither GYD nor YER is in the repo's data). 0 trials used
+  (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

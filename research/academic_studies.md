@@ -4276,3 +4276,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Wise FKP page](https://wise.com/gb/currency-converter/currencies/fkp-falkland-islands-pound) (opened 2026-12-13 R768).
 - **Design/finding:** quote page; FKP/GBP at about 1.000 (par with sterling); point rates only, no statistical test, no EUR/USD lagged prediction, no OOS, no costs.
 - **Relevance:** **None** for Falkland Islands pound moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Khemraj & Pasha, "Analysis of an unannounced foreign exchange regime change" (MPRA 38187, 2011; Economic Systems 2012) (logged 2026-12-13 R769)
+- **Link:** [MPRA 38187](https://mpra.ub.uni-muenchen.de/38187) (opened 2026-12-13 R769).
+- **Design/finding:** explains the unusual stability of G$/US$ since 2004 (market concentration, capital inflows, bank asset holdings); volatility econometrics, no forecasting test, no EUR/USD, no OOS, no costs.
+- **Relevance:** **None** for Guyanese dollar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Ali et al., "AI-Enhanced Insights into Yemen Riyal's Exchange Rate ... Markov Chain Analysis" (J. Al-Azhar Univ. Eng. Sector 19(71), 2024) (logged 2026-12-13 R769)
+- **Link:** [journals.ekb.eg article 352835](https://journals.ekb.eg/article_352835.html) (opened 2026-12-13 R769).
+- **Design/finding:** three-state Markov chain on daily YER/USD direction, in-sample description; no EUR/USD, no lagged cross-market predictor, no OOS, no costs.
+- **Relevance:** **None** for Yemeni rial moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
