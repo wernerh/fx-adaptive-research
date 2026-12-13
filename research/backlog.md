@@ -10013,3 +10013,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: no verified signed, lagged EUR/USD evidence; a hard USD peg carries no independent information about
   EUR/USD; neither BSD nor MRU is in the repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already
   sent at R601; not resent (protocol: once).
+
+### Refill note R772 (not an item; no item added)
+- 2026-12-13 R772 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Keyword checks first (case-
+  insensitive) over research/, knowledge/, agent_logs/: "iraqi" 0, "congolese" 0. Angles: (a) Iraqi dinar moves -> next-day
+  EUR/USD; (b) Congolese franc moves -> next-day EUR/USD. Two standard searches. (a) Opened Ahmed-Othman-Abdullah Qalaai Zanist
+  10(4) 2025 PDF: monthly IQD/USD univariate ARIMA, no holdout, no EUR/USD/lagged test/costs. (b) Opened Kongolo Tshisuaka HAL
+  hal-05029987 2025 IDEAS page: CDF/USD regime/shock study, no EUR/USD/predictive test/OOS/costs. Other hits (Trading Economics,
+  coincodex, iasj.rdd.edu.iq, World Bank microdata, allafrica, LinkedIn) not opened, not cited. Entries in research/academic_studies.md.
+- No item added (rule 3: no verified signed, lagged EUR/USD evidence; IQD is a managed USD peg; neither IQD nor CDF is in the
+  repo's data). 0 trials used (dev 262, val 9, total 271). PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).

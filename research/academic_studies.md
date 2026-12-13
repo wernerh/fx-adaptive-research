@@ -4307,3 +4307,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** GARCH/EGARCH/GJR-GARCH volatility models of EUR/MRU and USD/MRU, 2017-2021; out-of-sample volatility backtest only; no EUR/USD, no lagged directional test, no costs.
 - **Relevance:** **None** for Mauritanian ouguiya moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
 
+
+### Ahmed, Othman & Abdullah, "Forecasting IQD/USD Exchange Rate in Iraq Using the ARIMA Model" (Qalaai Zanist Scientific Journal 10(4), 2025) (logged 2026-12-13 R772)
+- **Link:** [EPU staff PDF](https://academicstaff.epu.edu.iq/directory/syamnd.abdullah/research/2335_research_1_20260531113004831710.pdf) (opened 2026-12-13 R772).
+- **Design/finding:** univariate ARIMA(1,1,0) on monthly IQD/USD 2019-01..2024-06 (67 obs); no holdout split; no EUR/USD, no lagged cross-market test, no costs.
+- **Relevance:** **None** for Iraqi dinar moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### Kongolo Tshisuaka, "Fluctuation du taux de change face aux chocs exogènes en RDC : une analyse par régime politique. 1998-2024" (HAL hal-05029987, 2025) (logged 2026-12-13 R772)
+- **Link:** [IDEAS RePEc page](https://ideas.repec.org/p/hal/wpaper/hal-05029987.html) (opened 2026-12-13 R772; abstract page only).
+- **Design/finding:** CDF/USD fluctuations under exogenous shocks by political regime, 1998-2024; abstract gives no frequency, predictive test, OOS or costs; no EUR/USD.
+- **Relevance:** **None** for Congolese franc moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
