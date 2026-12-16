@@ -4337,3 +4337,4 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS page](https://ideas.repec.org/a/fau/fauart/v76y2026i2p191-228.html) (opened 2026-12-16 R774; abstract page only).
 - **Design/finding:** 1-minute EUR/USD around 1,868 ECB inter-meeting statements, 2008-2016; no systematic intraday drift, cumulative abnormal returns within a few basis points; modest temporary variance compression. No OOS test or costs reported.
 - **Relevance:** evidence **against** a post-statement drift line. **Status:** VERIFIED (abstract only).
+- **Correction (2026-12-16 R774), NFCI article above:** read together with the earlier Fossati-Lu WP 2025-06 entry (NFCI informs uncertainty, not direction); probably its published version (UNVERIFIED). Not a pending lead.

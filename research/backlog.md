@@ -10042,3 +10042,7 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - No item added (rule 3: (a) has no visible signed EUR/USD result, (b) is a null). To reconsider (a), the full text is needed.
   0 trials used (dev 262, val 9, total 271). Header total corrected from 270 to 271 to match its own components (bookkeeping only).
   PIPELINE BLOCKED notice already sent at R601; not resent (protocol: once).
+- 2026-12-16 R774 correction: the NFCI angle in (a) was not new. Fossati-Lu (U. Alberta WP 2025-06, logged earlier in
+  research/academic_studies.md) tested weekly NFCI on nine USD pairs incl. EUR and found no point-forecast gain over the random walk.
+  The 2026 article looks like its published version (same topic and nine currencies; authorship not checked, UNVERIFIED), so (a) is
+  not a pending lead and obtaining its full text is low priority.
