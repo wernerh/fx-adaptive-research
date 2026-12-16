@@ -4327,3 +4327,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [journal article page](https://wpu.edu.sy/wpuj/index.php/wpuh/article/view/138) (opened 2026-12-13 R773; abstract page only).
 - **Design/finding:** SYP rate vs DSE index 2011-2023 (unit root, cointegration, Granger, GARCH); frequency not stated; no OOS, costs or EUR/USD.
 - **Relevance:** **None** for Syrian pound moves -> next-day EUR/USD. **Status:** VERIFIED (opened; not evidence).
+
+### "Exchange rate predictability and financial conditions" (Empirical Economics, 2026) (logged 2026-12-16 R774)
+- **Link:** [article page](https://link.springer.com/article/10.1007/s00181-026-02971-w) (opened 2026-12-16 R774; abstract and metadata only, full text paywalled).
+- **Design/finding:** NFCI (including a real-time version) as predictor for nine currencies, one day to four weeks ahead; EUR out-of-sample forecasts start in 2008. The abstract claims useful short-term OOS information. No EUR/USD sign, effect size or costs visible.
+- **Relevance:** possible lead for a financial-conditions line, **not admissible yet**: EUR/USD sign and size unseen. **Status:** VERIFIED (abstract only).
+
+### "ECB Monetary Policy Communication: An Event Study on Intraday Returns and Volatility in the EUR/USD FX Market" (Czech J. Econ. Finance 76(2), 2026) (logged 2026-12-16 R774)
+- **Link:** [IDEAS page](https://ideas.repec.org/a/fau/fauart/v76y2026i2p191-228.html) (opened 2026-12-16 R774; abstract page only).
+- **Design/finding:** 1-minute EUR/USD around 1,868 ECB inter-meeting statements, 2008-2016; no systematic intraday drift, cumulative abnormal returns within a few basis points; modest temporary variance compression. No OOS test or costs reported.
+- **Relevance:** evidence **against** a post-statement drift line. **Status:** VERIFIED (abstract only).
