@@ -10148,3 +10148,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) New: Goel 2026 (entry in research/academic_studies.md): predicts the size of CPI surprises, no FX return. (b) New: BIS WP 1406 (entry there;
   landing page only): CLS volumes around April 2025, no return result seen. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R787 (not an item; no item added)
+- 2026-12-16 R787 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) currency-hedged ETF flows -> EUR/USD (R686, R443); (b) natural gas / TTF price shocks -> EUR/USD (R227).
+- (a) New: Bräuer 2025 (entry in research/academic_studies.md): lagged hedged/unhedged ETF holdings predict pooled currency returns, but no EUR/USD
+  result was seen, the dollar-timing Sharpe after costs is about zero, and the data are Bloomberg/LSEG. Marsh-Miao 2012 already logged (R144); its PDF
+  was blocked today. (b) Nothing opened: the hits were broker commentary or not about EUR/USD returns. Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence on data we have). 0 trials used (dev 262, val 9, total 271).

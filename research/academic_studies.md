@@ -4425,3 +4425,10 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** Kalshi contract ladders 60 minutes before US CPI, NFP and GDP releases; 45 headline-CPI releases in the primary sample.
 - **Finding:** implied dispersion predicts the size of the CPI surprise; the implied median's sign hit-rate is 57%. No exchange rate or other asset return tested.
 - **Relevance:** **Low.** Predicts surprise size, not EUR/USD direction; the sample starts after dev. Does not unblock B6. **Status:** VERIFIED (summary read).
+
+### Bräuer, "Exchange Rate Expectations and Currency Demand", working paper, 19 November 2025 (added 2026-12-16 R787)
+- **Link:** [AFA paper viewer](https://afajof.org/management/viewp.php?n=197400) (opened via web-fetch in two parts; model-extracted summary; figures not checked against the tables).
+- **Design:** expectations implied by investors' holdings of 350 hedged/unhedged ETF pairs on US indices, six currency areas (AUD, CAD, CHF, EUR, GBP, JPY), January 2014 - June 2025; lagged predictor of currency excess returns.
+- **Finding:** pooled coefficient positive at one month (1.006, SE 0.275); a footnote reports a one-day-ahead t-statistic of 2.081 without a size. Sharpe after the paper's 0.7 bp round-trip cost: cross-sectional 0.56, time-series 0.17, dollar -0.00.
+  No EUR/USD-specific predictive result and no out-of-sample test found in the text returned.
+- **Relevance:** **Low.** The profit is in ranking currencies, not in the dollar direction a EUR/USD-only test needs; the ETF data come from Bloomberg/LSEG, which the batch workflow cannot download. **Status:** VERIFIED (summary read).
