@@ -10141,3 +10141,10 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   already logged: pooled volume-conditioned reversal, no EUR/USD result in the part read, family tested in E033. Ranaldo-Wrampelmeyer 2009 draft:
   only a landing-page summary was returned; the later version is already logged (R322), no directional test seen. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R786 (not an item; no item added)
+- 2026-12-16 R786 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks for new
+  2026 papers: (a) prediction-market probabilities (Kalshi/Polymarket) -> EUR/USD (R276); (b) US tariff announcements -> later EUR/USD (R264).
+- (a) New: Goel 2026 (entry in research/academic_studies.md): predicts the size of CPI surprises, no FX return. (b) New: BIS WP 1406 (entry there;
+  landing page only): CLS volumes around April 2025, no return result seen. Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).

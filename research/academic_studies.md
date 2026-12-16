@@ -4412,3 +4412,16 @@ US session. That is unproven, which is exactly why E001 comes first.
   115,413 characters; figures not checked against the tables).
 - **Design:** daily reversal-strategy returns on cryptocurrency pairs against USD, 1 March 2017 - 1 March 2022. No EUR/USD analysis in the part read.
 - **Relevance:** **None.** Other asset class; volume-conditioned reversal in EUR/USD was already tested (E033). **Status:** VERIFIED (partial read).
+
+### Robbert, Sushko & Westermann, "When a tariff announcement is not a trade shock: evidence from FX trading around the 'Liberation Day'", BIS Working Paper 1406, 14 December 2026 (added 2026-12-16 R786)
+- **Link:** [BIS landing page](https://www.bis.org/publications/working-paper-1406-when-tariff-announcement-is-not-trade-shock-evidence-fx-trading-around-the-liberation-day) (opened via
+  web-fetch; landing page only, the 41-page PDF was not opened).
+- **Design:** daily CLS spot volumes across currency pairs; event study and difference-in-differences around the April 2025 tariff announcement.
+- **Finding:** per the landing page, the volume surge faded before the 9 April pause and was not larger for tariff-hit currencies. Volumes, not returns; no EUR/USD return result seen.
+- **Relevance:** **Low.** One 2025 episode, outside dev and val; proprietary volume data. **Status:** VERIFIED (landing page only).
+
+### Goel, "Measuring macroeconomic surprise magnitude with prediction markets: Market-implied dispersion from Kalshi", International Review of Economics and Finance 110 (2026) 105577 (added 2026-12-16 R786)
+- **Link:** [Glasgow ePrints PDF](https://eprints.gla.ac.uk/390184/1/390184.pdf) (opened via web-fetch; model-extracted summary; figures not checked against the tables).
+- **Design:** Kalshi contract ladders 60 minutes before US CPI, NFP and GDP releases; 45 headline-CPI releases in the primary sample.
+- **Finding:** implied dispersion predicts the size of the CPI surprise; the implied median's sign hit-rate is 57%. No exchange rate or other asset return tested.
+- **Relevance:** **Low.** Predicts surprise size, not EUR/USD direction; the sample starts after dev. Does not unblock B6. **Status:** VERIFIED (summary read).
