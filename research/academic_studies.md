@@ -4456,3 +4456,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** EUR/USD 5-minute strategy on HistData minute bars, 2001 - August 2025. The entry logic is deliberately not disclosed.
 - **Finding:** balance curves and the author's own claims; the page states there is no walk-forward or time-based out-of-sample test.
 - **Relevance:** **None.** Undisclosed rules cannot be pre-registered or reproduced. **Status:** VERIFIED (summary read).
+
+### Barzykin, "Market Making and Transient Impact in Spot FX", arXiv 2601.13421, 17 Jan 2026 (added 2026-12-16 R790)
+- **Link:** [arXiv](https://arxiv.org/pdf/2601.13421) (opened via web-fetch; model-extracted summary).
+- **Design:** theoretical and numerical dealer market-making model with transient impact; illustrative parameters, simulated paths, no historical data.
+- **Finding:** no empirical EUR/USD estimate of impact size or decay; no trading rule, out-of-sample or cost test in the text returned.
+- **Relevance:** **Low.** Mechanism background only; it uses dealer flow, which this project does not have. **Status:** VERIFIED (summary read).

@@ -10173,3 +10173,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   UCF WP 2026-01 (GBP/USD baseline, monthly) and the CXO summary of Breedon-Ranaldo (home-hours effect, tested in E017). EXFormer already logged (R260).
   Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged, reproducible EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R790 (not an item; no item added)
+- 2026-12-16 R790 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Three standard searches:
+  (a) US T+1 settlement -> late-NY EUR/USD (re-check); (b) stablecoin flows -> EUR/USD (re-check); (c) dealer internalisation / inventory -> spot reversal (term new to the repo).
+- (a) Only practitioner and press hits, not opened, not cited. The May 2024 change falls after val ends (2023-06-30), so it cannot be tested on dev or val.
+  (b) Top hits BIS WP 1340 (R265) and IMF WP 2026/056 (R689) already logged; other hits not opened, not cited.
+  (c) New: Barzykin 2026 (entry in research/academic_studies.md): theory and simulation only. Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
