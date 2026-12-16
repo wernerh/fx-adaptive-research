@@ -10091,3 +10091,10 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   returns. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence that holds in the dev period). 0 trials used (dev 262, val 9, total 271).
 - 2026-12-16 R779 correction: Pombo (2022) was not new; it was already opened and assessed in R134 (research/backlog.md, R134 refill note). R779 therefore found no new evidence. Outcome unchanged: no item added, 0 trials.
+
+### Refill note R780 (not an item; no item added)
+- 2026-12-16 R780 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) currency-futures expiry/roll -> spot EUR/USD (R180); (b) LLM news sentiment -> next-day EUR/USD (R605).
+- (a) Rentzler-Tandon-Yu (JFM 2006) Montclair abstract re-opened, already logged, no change. (b) Kirtac arXiv 2609.23703 re-opened, already
+  logged (US equities only), no change. Other hits not opened, not cited (arXiv 2510.26228 has no entry in the repo).
+- No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
