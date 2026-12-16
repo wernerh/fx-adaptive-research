@@ -10098,3 +10098,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Rentzler-Tandon-Yu (JFM 2006) Montclair abstract re-opened, already logged, no change. (b) Kirtac arXiv 2609.23703 re-opened, already
   logged (US equities only), no change. Other hits not opened, not cited (arXiv 2510.26228 has no entry in the repo).
 - No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R781 (not an item; no item added)
+- 2026-12-16 R781 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches: (a) US Treasury
+  coupon settlement days -> EUR/USD; (b) TIC cross-border portfolio flows -> EUR/USD ("TIC flows", "coupon settlement": no earlier text matches in the repo).
+- (a) No settlement-day study among the hits. Re-opened, already logged, no change: Graziano-Phillot 2023 (R670; G10 panel, no OOS, no costs) and
+  Krohn et al. BoC SWP 2025-29 (auction demand shocks, already tested as E039, NONE). (b) Riddiough-Zhang 2022 re-opened, already logged: M&A flows,
+  monthly cross-section, no separate EUR/USD result seen. Partial web-fetch reads. Other hits not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
