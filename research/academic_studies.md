@@ -4338,3 +4338,16 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design/finding:** 1-minute EUR/USD around 1,868 ECB inter-meeting statements, 2008-2016; no systematic intraday drift, cumulative abnormal returns within a few basis points; modest temporary variance compression. No OOS test or costs reported.
 - **Relevance:** evidence **against** a post-statement drift line. **Status:** VERIFIED (abstract only).
 - **Correction (2026-12-16 R774), NFCI article above:** read together with the earlier Fossati-Lu WP 2025-06 entry (NFCI informs uncertainty, not direction); probably its published version (UNVERIFIED). Not a pending lead.
+
+### Data-source candidates for US release times (B6/B12), not evidence of any FX effect (logged 2026-12-16 R775)
+- All opened 2026-12-16 R775 via web-fetch (model-extracted dataset cards, some from stored copies; no data file downloaded or checked).
+- **ZipLime/us-economic-events** ([dataset card](https://huggingface.co/datasets/ZipLime/us-economic-events)): card states 197 Employment Situation releases from 2010-02-05, 842 DOL
+  claims releases from 2010-01-07, `release_at` read from each release's embargo line, point-in-time actuals, agency archives (BLS, ETA,
+  Census, BEA) as source, parquet, licence tag apache-2.0, underlying works public domain. No consensus (`forecast` always null);
+  38 releases quarantined. **Status:** VERIFIED (card only); dates and completeness UNVERIFIED.
+- **XOOMAR/us-economic-release-calendar** ([dataset card](https://huggingface.co/datasets/XOOMAR/us-economic-release-calendar)): starts
+  2021-01-27, so no dev coverage; no actuals or consensus. Possible val cross-check only.
+- **Ehsanrs2/Forex_Factory_Calendar** ([dataset card](https://huggingface.co/datasets/Ehsanrs2/Forex_Factory_Calendar)): 2007 to 2025-04,
+  has forecasts, but the card itself says the MIT tag does not establish rights in the Forex Factory content, and warns of look-ahead.
+- **superpilot69/fred-us-macro-open-data** ([repo page](https://github.com/superpilot69/fred-us-macro-open-data)): consensus taken from
+  Investing.com with no stated licence for it; partial coverage.

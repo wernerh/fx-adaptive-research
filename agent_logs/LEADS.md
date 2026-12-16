@@ -17,3 +17,9 @@ _No leads yet._
 - Decision needed (human): (1) pause or slow the hourly schedule; (2) change refill admission rules (SPEC section 11 first);
   (3) supply new data (e.g. calendar with consensus for B6); or (4) approve OOS use for a parked item; or (5) close the project line.
 
+
+### 2026-12-16 R775: update to the R601 notice (new option, not a new notification)
+- Option (3) now has a concrete candidate for **B12/E015 (NFP continuation)**: the public dataset
+  [ZipLime/us-economic-events](https://huggingface.co/datasets/ZipLime/us-economic-events) (official US release times, 2010+, no key).
+  Only its description page was read; the data are unchecked. It has no consensus values, so B6 stays blocked.
+- Decision needed (human): approve or refuse this third-party source for B12, given that BLS refused our runner (R024).

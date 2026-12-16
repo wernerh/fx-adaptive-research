@@ -10046,3 +10046,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   research/academic_studies.md) tested weekly NFCI on nine USD pairs incl. EUR and found no point-forecast gain over the random walk.
   The 2026 article looks like its published version (same topic and nine currencies; authorship not checked, UNVERIFIED), so (a) is
   not a pending lead and obtaining its full text is low priority.
+
+### Refill note R775 (not an item; no item added)
+- 2026-12-16 R775 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Angle: a release-date/consensus
+  source for the blocked items B6 and B12 (asked for in B6 and R105), instead of more currency pairs. Two searches, five pages opened;
+  data-source entries in research/academic_studies.md. DNB WP 850 re-opened, already logged (R139), no change.
+- **B12 (NFP, E015):** candidate found: the ZipLime dataset (release times from official agency archives, 2010+, no API key). B12 stays
+  `blocked`: its source rule says dates come from BLS pages or a source a human sanctions, and BLS refused our runner (R024), so using a
+  third-party copy is the human's decision. If approved: add a data-rule note, download on the runner, check 12 releases per year and
+  a sample against BLS pages, then run E015 phase 2 with its decision rule unchanged (1 dev trial).
+- **B6 (surprise strategy):** stays `blocked`. Both sources with consensus carry third-party content without clear rights.
+- No item added (rule 3: a calendar is data, not signed EUR/USD evidence; calendar-free release continuation was already NONE in E026).
+  0 trials used (dev 262, val 9, total 271).
