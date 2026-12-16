@@ -4379,3 +4379,4 @@ US session. That is unproven, which is exactly why E001 comes first.
   at 1.386 units, mostly earned in the first decade. The author says the average return was almost negligible after the first eight years and
   the predictability may no longer exist.
 - **Relevance:** **Low.** The gains mostly predate our dev block, at a 1-minute hold where bar fills are least reliable (SPEC 4). **Status:** VERIFIED (partial read).
+- **Correction (R779):** this source was already assessed in R134 (research/backlog.md); it is not new evidence.

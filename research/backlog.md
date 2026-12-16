@@ -10090,3 +10090,4 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Krohn-Mueller-Whelan AEA 2020 re-opened, already logged, no change. (b) Lahaye-Neely 2014-034 re-opened, already logged: volatility, not
   returns. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence that holds in the dev period). 0 trials used (dev 262, val 9, total 271).
+- 2026-12-16 R779 correction: Pombo (2022) was not new; it was already opened and assessed in R134 (research/backlog.md, R134 refill note). R779 therefore found no new evidence. Outcome unchanged: no item added, 0 trials.
