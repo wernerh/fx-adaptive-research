@@ -10181,3 +10181,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Top hits BIS WP 1340 (R265) and IMF WP 2026/056 (R689) already logged; other hits not opened, not cited.
   (c) New: Barzykin 2026 (entry in research/academic_studies.md): theory and simulation only. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R791 (not an item; no item added)
+- 2026-12-16 R791 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches:
+  (a) aggregate US earnings announcements -> EUR/USD (re-check of earlier earnings-season passes); (b) rough volatility / fractional models -> EUR/USD direction ("rough vol" term new to the repo).
+- (a) No earnings study among the hits; nothing opened, not cited.
+  (b) Opened two hits earlier passes had left unread (entries in research/academic_studies.md): Garcin arXiv 2105.09140 (R359): one week of 1-minute data,
+  about 0.3 bp gross per one-hour forecast, below costs; Nishat SSRN 7405518 (R260): one test window, inside our locked OOS period, Sharpe 0.36.
+- No item added: (b) gross effect too small for SPEC 4 costs, or no usable dev/val evidence. 0 trials used (dev 262, val 9, total 271).

@@ -4462,3 +4462,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** theoretical and numerical dealer market-making model with transient impact; illustrative parameters, simulated paths, no historical data.
 - **Finding:** no empirical EUR/USD estimate of impact size or decay; no trading rule, out-of-sample or cost test in the text returned.
 - **Relevance:** **Low.** Mechanism background only; it uses dealer flow, which this project does not have. **Status:** VERIFIED (summary read).
+
+### Garcin, "Forecasting with fractional Brownian motion: a financial perspective", arXiv 2105.09140 (added 2026-12-16 R791; supersedes the UNVERIFIED mention in the R359 refill note)
+- **Link:** [ar5iv](https://ar5iv.labs.arxiv.org/html/2105.09140) (opened via web-fetch in parts; model-extracted summary; parts of the text not read).
+- **Design:** fBm covariance predictor of the next one-hour return from past returns; 1-minute EURUSD, EURGBP, GBPUSD, one week (23-28 June 2019, inside dev).
+- **Finding (Table 5, EURUSD):** naive lags: mean return 2.82e-5, hit ratio 54.6%; optimal lags: 1.52e-5, 54.3%; with no-trade threshold: 1.37e-5. No transaction costs or out-of-sample design seen in the parts read.
+- **Relevance:** **Low.** One week of overlapping data; gross effect of about 0.3 bp per forecast leaves nothing after SPEC 4 costs. **Status:** VERIFIED (summary read).
+
+### Nishat, "Mitigating Transaction-Cost Degradation in Financial Forecasting via Volatility-Gated Inference", SSRN 7405518 mirror, undated (added 2026-12-16 R791)
+- **Link:** [PDF mirror](https://pjtmgspukcuqswukozrh.supabase.co/storage/v1/object/public/mukisoft-media/research/b0e49f0e-5117-469a-a224-1ccebf4fc46b/1788670648049-ssrn-7405518.pdf) (opened via web-fetch; model-extracted summary).
+- **Design:** daily EUR/USD, Jan 2019 - Aug 2026; model on close and 14-day ATR; flat when standardised ATR > 1 sigma; chronological 1,584 / 396-day split; 1 bp per switch.
+- **Finding:** test return -1.46% ungated vs +3.46% gated, Sharpe -0.13 vs +0.36; one test window, no significance test seen.
+- **Relevance:** **Low.** Weak single-window result; ML-on-price family already NONE (E051). The test window lies inside this project's locked OOS period, so it must not guide a design here. **Status:** VERIFIED (summary read).
