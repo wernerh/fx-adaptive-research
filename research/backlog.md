@@ -10164,3 +10164,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   and Albrizio et al. 2022 (summary read), entries in research/academic_studies.md: both study FX-swap pricing, no spot EUR/USD return result seen.
   Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R789 (not an item; no item added)
+- 2026-12-16 R789 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) dividend payment / repatriation flows -> EUR/USD; (b) new 2026 papers on lagged EUR/USD return predictability after costs.
+- (a) New: CME Group year-end dollar article (entry in research/academic_studies.md): December seasonality, 6 events on dev, no EUR/USD figures seen.
+  Zheng 2023 and ECB WP 3017 already logged. (b) New: Euro Macromechanica backtest page (entry there): rules undisclosed. Re-opened, already logged:
+  UCF WP 2026-01 (GBP/USD baseline, monthly) and the CXO summary of Breedon-Ranaldo (home-hours effect, tested in E017). EXFormer already logged (R260).
+  Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged, reproducible EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).

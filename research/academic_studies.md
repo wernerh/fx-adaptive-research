@@ -4444,3 +4444,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** nine ECB euro liquidity line announcements, 2008-2020, for seven non-euro countries; difference-in-differences on the FX swap basis.
 - **Finding:** the basis falls by about 76 basis points around announcements. No spot-rate result, EUR/USD result, out-of-sample or cost test found in the text returned.
 - **Relevance:** **Low.** Swap basis of non-euro currencies; nine events. **Status:** VERIFIED (summary read).
+
+### Burbau, "Seasonal dynamics of the US dollar at year-end", CME Group article, 25 Nov 2026 (added 2026-12-16 R789)
+- **Link:** [CME Group](https://www.cmegroup.com/news/2026/seasonal-dynamics-of-the-us-dollar-at-year-end.html) (opened via web-fetch; model-extracted summary; title taken from the URL).
+- **Design:** monthly performance of G5 FX futures (EUR, GBP, JPY, CAD, AUD) against the dollar since 2000.
+- **Finding:** describes December dollar weakness as consistent. No EUR/USD figure, date window, significance test, cost or out-of-sample test found in the text returned.
+- **Relevance:** **Low.** Practitioner article; one December per year gives 6 events on dev, far below the R090 power floor. **Status:** VERIFIED (summary read).
+
+### "Euro Macromechanica (EMM) Backtest", author-published web page (added 2026-12-16 R789)
+- **Link:** [GitHub Pages](https://euro-macromechanica-backtest.github.io) (opened via web-fetch; model-extracted summary; linked result files not opened).
+- **Design:** EUR/USD 5-minute strategy on HistData minute bars, 2001 - August 2025. The entry logic is deliberately not disclosed.
+- **Finding:** balance curves and the author's own claims; the page states there is no walk-forward or time-based out-of-sample test.
+- **Relevance:** **None.** Undisclosed rules cannot be pre-registered or reproduced. **Status:** VERIFIED (summary read).
