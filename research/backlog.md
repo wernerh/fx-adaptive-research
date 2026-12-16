@@ -10156,3 +10156,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   result was seen, the dollar-timing Sharpe after costs is about zero, and the data are Bloomberg/LSEG. Marsh-Miao 2012 already logged (R144); its PDF
   was blocked today. (b) Nothing opened: the hits were broker commentary or not about EUR/USD returns. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence on data we have). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R788 (not an item; no item added)
+- 2026-12-16 R788 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) foreign-currency corporate bond issuance / reverse Yankee -> EUR/USD (R397); (b) central bank swap line announcements -> EUR/USD spot (R268).
+- (a) Nothing opened: the only hits were language versions of one ECB June 2025 box, apparently the one already logged in R397. (b) New: Duijm-Schellekens 2025 (abstract only)
+  and Albrizio et al. 2022 (summary read), entries in research/academic_studies.md: both study FX-swap pricing, no spot EUR/USD return result seen.
+  Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).

@@ -4432,3 +4432,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Finding:** pooled coefficient positive at one month (1.006, SE 0.275); a footnote reports a one-day-ahead t-statistic of 2.081 without a size. Sharpe after the paper's 0.7 bp round-trip cost: cross-sectional 0.56, time-series 0.17, dollar -0.00.
   No EUR/USD-specific predictive result and no out-of-sample test found in the text returned.
 - **Relevance:** **Low.** The profit is in ranking currencies, not in the dollar direction a EUR/USD-only test needs; the ETF data come from Bloomberg/LSEG, which the batch workflow cannot download. **Status:** VERIFIED (summary read).
+
+### Duijm & Schellekens, "Effectiveness of Central Bank Swap Lines in Alleviating the Mispricing of FX Swaps at the Start of the COVID-19 Pandemic", Applied Finance Letters 14, May 2025 (added 2026-12-16 R788)
+- **Link:** [DOAJ record](https://doaj.org/article/ec8605f106984d5586ba2e166bc398e8) (opened via web-fetch; abstract only).
+- **Design:** EUR/USD FX-swap mispricing around the ECB and Federal Reserve swap line interventions of 15 March 2020.
+- **Finding:** mispricing partly reduced, with a limited announcement effect and a larger effect near implementation. No spot EUR/USD return result in the abstract.
+- **Relevance:** **Low.** One episode; swap pricing, not spot direction. **Status:** VERIFIED (abstract only).
+
+### Albrizio, Kataryniuk, Molina & Schäfer, "ECB Euro Liquidity Lines", draft, August 2022 (added 2026-12-16 R788)
+- **Link:** [Riksbank conference PDF](https://www.riksbank.se/globalassets/media/konferenser/2022/1-sept-2022/paper-albrizio-kataryniuk-molina-schafer.pdf) (opened via web-fetch; model-extracted summary; figures not checked against the tables).
+- **Design:** nine ECB euro liquidity line announcements, 2008-2020, for seven non-euro countries; difference-in-differences on the FX swap basis.
+- **Finding:** the basis falls by about 76 basis points around announcements. No spot-rate result, EUR/USD result, out-of-sample or cost test found in the text returned.
+- **Relevance:** **Low.** Swap basis of non-euro currencies; nine events. **Status:** VERIFIED (summary read).
