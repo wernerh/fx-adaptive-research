@@ -4380,3 +4380,13 @@ US session. That is unproven, which is exactly why E001 comes first.
   the predictability may no longer exist.
 - **Relevance:** **Low.** The gains mostly predate our dev block, at a 1-minute hold where bar fills are least reliable (SPEC 4). **Status:** VERIFIED (partial read).
 - **Correction (R779):** this source was already assessed in R134 (research/backlog.md); it is not new evidence.
+
+### Mizuno, Kurihara, Takayasu & Takayasu, "Time-scale dependence of correlations among foreign currencies", arXiv cond-mat/0303306 (added 2026-12-16 R782)
+- **Link:** [arXiv PDF](https://arxiv.org/pdf/cond-mat/0303306) (opened via web-fetch; model-extracted summary, figures not checked against the paper).
+- **Design/finding:** Reuters tick data, about March-July 2002. EUR/USD moves about 10 seconds ahead of CHF/USD; delay under a minute. No trading or cost test.
+- **Relevance:** **None for a new item.** EUR/USD is the leader, not the predicted pair; the lag is below our 1-minute bars. **Status:** VERIFIED (summary read).
+
+### Anic, Barbon, Seiz & Zarattini, "ChatGPT in Systematic Investing", arXiv:2510.26228v1 (added 2026-12-16 R782)
+- **Link:** [arXiv HTML](https://arxiv.org/html/2510.26228v1) (opened via web-fetch; model-extracted summary).
+- **Finding:** LLM news overlay on S&P 500 momentum, Oct 2019 - Mar 2025; no currency pair tested.
+- **Relevance:** **None.** Closes the "no entry in the repo" remark in R780. **Status:** VERIFIED (summary read).

@@ -10106,3 +10106,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Krohn et al. BoC SWP 2025-29 (auction demand shocks, already tested as E039, NONE). (b) Riddiough-Zhang 2022 re-opened, already logged: M&A flows,
   monthly cross-section, no separate EUR/USD result seen. Partial web-fetch reads. Other hits not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R782 (not an item; no item added)
+- 2026-12-16 R782 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Three standard searches: (a) LLM news
+  sentiment -> next-day EUR/USD, following up arXiv 2510.26228 left unopened in R780; (b) drift/reversal after the ECB press conference;
+  (c) EUR crosses leading EUR/USD at minute horizons.
+- (a) arXiv 2510.26228 opened: US equities only. Zhang arXiv 2505.16136 re-opened, already logged (R166), no change. (b) Valentin 2022 (R395) and
+  Fanta IES WP 23/2025 (R216) re-opened, already logged, no change: no FX return, and no lasting directional move. (c) New: Mizuno et al.
+  (cond-mat/0303306): EUR/USD leads CHF/USD by about 10 seconds, the wrong direction and below our bar size. Other hits not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
