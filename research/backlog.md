@@ -10058,3 +10058,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **B6 (surprise strategy):** stays `blocked`. Both sources with consensus carry third-party content without clear rights.
 - No item added (rule 3: a calendar is data, not signed EUR/USD evidence; calendar-free release continuation was already NONE in E026).
   0 trials used (dev 262, val 9, total 271).
+
+### Refill note R776 (not an item; no item added)
+- 2026-12-16 R776 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two searches: (a) 2026 intraday
+  EUR/USD predictability papers with out-of-sample tests and costs; (b) FX option expiry at the 10:00 NY cut.
+- (a) Three hits re-opened, all already in research/academic_studies.md: Gaona et al. Frontiers 2026 (R623; EUR/USD loses after
+  costs), Kim-Hansen arXiv 2607.09426 (R623; crypto only), EXFormer arXiv 2512.12727 (R260). The other hits were not opened.
+  (b) No expiry-effect study among the hits (daily expiry lists and KMW fixing papers); angle already covered in R108, R136, R164.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
