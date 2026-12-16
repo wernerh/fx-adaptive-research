@@ -10132,3 +10132,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   move size, not direction. (b) Banco de España WP 2431 re-opened (first third only), already logged: no EUR/USD result in the part read.
   Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence on data we have). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R785 (not an item; no item added)
+- 2026-12-16 R785 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) cross-currency basis / CIP deviations -> later spot EUR/USD; (b) liquidity provision and illiquidity -> EUR/USD short-term reversal.
+- (a) Nothing opened: the hits recognised (ECB WP 3017, Ahelegbey et al., arXiv 2605.20137) are already logged and do not forecast spot; other hits
+  not opened, not cited. (b) New: Bianchi et al. 2022 (entry in research/academic_studies.md), crypto only. Cespa et al. WP-EMG-01-2021 re-opened,
+  already logged: pooled volume-conditioned reversal, no EUR/USD result in the part read, family tested in E033. Ranaldo-Wrampelmeyer 2009 draft:
+  only a landing-page summary was returned; the later version is already logged (R322), no directional test seen. Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).

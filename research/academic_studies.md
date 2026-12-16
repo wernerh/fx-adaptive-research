@@ -4406,3 +4406,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Finding:** high volume precedes USD appreciation only when dealer balance-sheet constraints are high; nothing before 2008. Results are pooled
   across currencies; no separate EUR/USD coefficient, out-of-sample test or cost analysis seen.
 - **Relevance:** **Low.** Needs two dealers' proprietary volume, which we do not have. **Status:** VERIFIED (partial read).
+
+### Bianchi, Babiak & Dickerson, "Trading Volume and Liquidity Provision in Cryptocurrency Markets", CERGE-EI Working Paper 730, June 2022 (added 2026-12-16 R785)
+- **Link:** [CERGE-EI PDF](https://www.cerge-ei.cz/pdf/wp/Wp730.pdf) (opened via web-fetch; model-extracted summary of the first 100,000 of
+  115,413 characters; figures not checked against the tables).
+- **Design:** daily reversal-strategy returns on cryptocurrency pairs against USD, 1 March 2017 - 1 March 2022. No EUR/USD analysis in the part read.
+- **Relevance:** **None.** Other asset class; volume-conditioned reversal in EUR/USD was already tested (E033). **Status:** VERIFIED (partial read).
