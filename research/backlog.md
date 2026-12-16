@@ -10066,3 +10066,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   costs), Kim-Hansen arXiv 2607.09426 (R623; crypto only), EXFormer arXiv 2512.12727 (R260). The other hits were not opened.
   (b) No expiry-effect study among the hits (daily expiry lists and KMW fixing papers); angle already covered in R108, R136, R164.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R777 (not an item; no item added)
+- 2026-12-16 R777 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches: (a) weekend
+  trading of 24/7 perpetuals -> Monday open in EUR/USD; (b) lagged 2-year yield differential / bond futures -> EUR/USD (re-check).
+- (a) Two sources opened (arXiv 2611.41257, Crypto.com Research): equities and commodities only, no FX, samples start Oct 2025 or later,
+  so no dev or val coverage. (b) arXiv 2605.20137 opened: CIP deviations, not spot returns. Krohn-Mueller-Whelan "UIP in High Frequency"
+  re-opened, already logged, no change. Other hits (incl. Orebro WP 10/2025) not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).

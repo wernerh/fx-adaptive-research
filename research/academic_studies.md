@@ -4351,3 +4351,13 @@ US session. That is unproven, which is exactly why E001 comes first.
   has forecasts, but the card itself says the MIT tag does not establish rights in the Forex Factory content, and warns of look-ahead.
 - **superpilot69/fred-us-macro-open-data** ([repo page](https://github.com/superpilot69/fred-us-macro-open-data)): consensus taken from
   Investing.com with no stated licence for it; partial coverage.
+
+### 24/7 perpetuals and weekend price discovery; CIP benchmark (logged 2026-12-16 R777; none tests EUR/USD returns)
+- All opened 2026-12-16 R777 via web-fetch (model-extracted summaries).
+- **Wang and Liu, "Price Discovery around Stock Market Reopenings: Evidence from 24/7 Equity Perpetuals"** ([arXiv 2611.41257](https://arxiv.org/pdf/2611.41257)):
+  weekend perpetual returns are associated with US stock reopening returns, Feb-Nov 2026, 319 stocks in the baseline. No FX, no forecast
+  holdout, no costs. **Status:** VERIFIED (partial read; last part of the text not read).
+- **Crypto.com Research, RWA perpetuals report, Apr 2026** ([page](https://crypto.com/research/rwa-perps-find-predictive-edge-apr-2026)): equity
+  indices, stocks and commodities only, 3-23 weekends per asset, frictionless, no holdout, vendor source. No FX. **Status:** VERIFIED (page).
+- **Shin, "A Three-Variable Benchmark for Post-GFC Covered Interest Parity Deviations"** ([arXiv 2605.20137](https://arxiv.org/html/2605.20137)):
+  explains daily government-bond CIP deviations 2008-2025, not spot returns. **Status:** VERIFIED (web-fetch summary).
