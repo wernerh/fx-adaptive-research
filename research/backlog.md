@@ -10115,3 +10115,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Fanta IES WP 23/2025 (R216) re-opened, already logged, no change: no FX return, and no lasting directional move. (c) New: Mizuno et al.
   (cond-mat/0303306): EUR/USD leads CHF/USD by about 10 seconds, the wrong direction and below our bar size. Other hits not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R783 (not an item; no item added)
+- 2026-12-16 R783 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks that
+  follow up hits left unopened: (a) pretrained time-series foundation models -> EUR/USD (R440); (b) path signatures / path dependence -> EUR/USD (R441).
+- (a) Nothing opened: the relevant hits (arXiv 2606.27100, 2507.07296) are already logged; other hits not opened, not cited. (b) New: Dias-Peters 2019
+  (entry in research/academic_studies.md): no significant daily or weekly EUR/USD dependence, pooled currency strategy negative after costs.
+  arXiv 2505.05332 opened: Chinese futures pairs, no FX. Petric CFA blog re-opened, already logged, no change.
+- No item added (rule 3: the new EUR/USD evidence is a null at our horizons). 0 trials used (dev 262, val 9, total 271).

@@ -4390,3 +4390,11 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [arXiv HTML](https://arxiv.org/html/2510.26228v1) (opened via web-fetch; model-extracted summary).
 - **Finding:** LLM news overlay on S&P 500 momentum, Oct 2019 - Mar 2025; no currency pair tested.
 - **Relevance:** **None.** Closes the "no entry in the repo" remark in R780. **Status:** VERIFIED (summary read).
+
+### Dias & Peters, "A Non-parametric Test and Predictive Model for Signed Path Dependence", Computational Economics 2019, doi 10.1007/s10614-019-09934-7 (added 2026-12-16 R783)
+- **Link:** [UCL accepted PDF](https://discovery.ucl.ac.uk/10091507/1/A%20Non-parametric%20Test%20and%20Predictive%20Model%20for%20Signed%20Path%20Dependence.pdf) (opened via web-fetch; model-extracted
+  summary of the first 100,000 of 105,131 characters; figures not checked against the tables).
+- **Design:** trend/reversal dependence on the sign of the past n-period return; daily, weekly, monthly; 16 currencies, data to May 2017.
+- **Finding:** EUR/USD in the first half of the sample (to March 2008): daily rho -0.0112 and weekly 0.0312, not significant; monthly 0.1393, 5% level. No separate
+  EUR/USD out-of-sample result seen. Pooled currency strategies: no significant monthly alpha; net returns negative at 2-15 bps costs.
+- **Relevance:** **Low.** Null at the daily horizon; consistent with E019/E050 (NONE). A monthly hold gives ~72 dev observations. **Status:** VERIFIED (partial read).
