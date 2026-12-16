@@ -10123,3 +10123,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (entry in research/academic_studies.md): no significant daily or weekly EUR/USD dependence, pooled currency strategy negative after costs.
   arXiv 2505.05332 opened: Chinese futures pairs, no FX. Petric CFA blog re-opened, already logged, no change.
 - No item added (rule 3: the new EUR/USD evidence is a null at our horizons). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R784 (not an item; no item added)
+- 2026-12-16 R784 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches: (a) order imbalance /
+  dealer option hedging -> EUR/USD intraday; (b) central bank speeches and communication -> next-day EUR/USD.
+- (a) New: Wang 2026 thesis (entry in research/academic_studies.md): lagged dealer volume predicts the dollar only under dealer stress, pooled,
+  no out-of-sample or cost test seen, proprietary data. CME 2026 option term-structure article re-opened, already mentioned in this file: predicts
+  move size, not direction. (b) Banco de España WP 2431 re-opened (first third only), already logged: no EUR/USD result in the part read.
+  Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence on data we have). 0 trials used (dev 262, val 9, total 271).

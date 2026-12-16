@@ -4398,3 +4398,11 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Finding:** EUR/USD in the first half of the sample (to March 2008): daily rho -0.0112 and weekly 0.0312, not significant; monthly 0.1393, 5% level. No separate
   EUR/USD out-of-sample result seen. Pooled currency strategies: no significant monthly alpha; net returns negative at 2-15 bps costs.
 - **Relevance:** **Low.** Null at the daily horizon; consistent with E019/E050 (NONE). A monthly hold gives ~72 dev observations. **Status:** VERIFIED (partial read).
+
+### Wang, "Trading Activity, Financial Intermediation, and Price Formation in Foreign Exchange Markets", PhD thesis, University of Glasgow, 2026 (added 2026-12-16 R784)
+- **Link:** [Glasgow Theses PDF](https://theses.gla.ac.uk/86180/1/2026WangPhD.pdf) (opened via web-fetch; model-extracted summary of the first 300,000 of
+  332,456 characters; figures not checked against the tables).
+- **Design:** chapter 4 regresses dollar returns on lagged dealer FX volume; weekly, 11 currencies, about 2002-2012, plus daily G9 data 2018-2021.
+- **Finding:** high volume precedes USD appreciation only when dealer balance-sheet constraints are high; nothing before 2008. Results are pooled
+  across currencies; no separate EUR/USD coefficient, out-of-sample test or cost analysis seen.
+- **Relevance:** **Low.** Needs two dealers' proprietary volume, which we do not have. **Status:** VERIFIED (partial read).
