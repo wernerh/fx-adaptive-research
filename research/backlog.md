@@ -10074,3 +10074,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   so no dev or val coverage. (b) arXiv 2605.20137 opened: CIP deviations, not spot returns. Krohn-Mueller-Whelan "UIP in High Frequency"
   re-opened, already logged, no change. Other hits (incl. Orebro WP 10/2025) not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R778 (not an item; no item added)
+- 2026-12-16 R778 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Three standard searches: (a) turn-of-year /
+  January seasonality in EUR/USD; (b) order flow and cross-currency lead-lag at intraday horizons; (c) full text of the one new paper from (b).
+- (a) Only already-logged sources (Girardin-Salimi Namin, Cellini-Cuccia), re-opened, no change; dev has at most 6 Januaries, below the R090 power floor.
+  (b) New: Petrova-Vilhelmsson-Nordén (IJF 2026), abstract only: low predictability at 1-60 minutes, cross-currency variables add little, order
+  flow needs order book data. (c) No open full text found. Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence on data we have). 0 trials used (dev 262, val 9, total 271).

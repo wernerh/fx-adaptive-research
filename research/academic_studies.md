@@ -4361,3 +4361,12 @@ US session. That is unproven, which is exactly why E001 comes first.
   indices, stocks and commodities only, 3-23 weekends per asset, frictionless, no holdout, vendor source. No FX. **Status:** VERIFIED (page).
 - **Shin, "A Three-Variable Benchmark for Post-GFC Covered Interest Parity Deviations"** ([arXiv 2605.20137](https://arxiv.org/html/2605.20137)):
   explains daily government-bond CIP deviations 2008-2025, not spot returns. **Status:** VERIFIED (web-fetch summary).
+
+### Petrova, Vilhelmsson and Nordén, "Assessing cross-currency predictability in forex markets: Insights from limit order book data", International Journal of Forecasting 42(3), 937-953, 2026 (logged 2026-12-16 R778)
+- **Links:** [IDEAS](https://ideas.repec.org/a/eee/intfor/v42y2026i3p937-953.html), [Lund University record](https://lup.lub.lu.se/record/f5a4f35c-e4ec-4f46-a0a3-87591bbf894b),
+  doi:10.1016/j.ijforecast.2025.12.007 (both abstract pages opened via web-fetch; DOI and full text not opened).
+- **Design/finding (abstract, paraphrased):** limit order book data, horizons of 1 minute to 1 hour, factor-augmented regressions, LASSO and random
+  forest. Predictability is generally low; cross-currency variables add little; order flow has some short-term predictive power.
+- **Not stated on the pages:** currency pairs (EUR/USD UNVERIFIED), sample dates, sign, trading costs.
+- **Relevance:** **Low.** Published evidence against a GBP/USD or USD/JPY lead-lag item at our horizons; the order-flow part needs order book data,
+  which the repo does not have. **Status:** VERIFIED (abstract only).
