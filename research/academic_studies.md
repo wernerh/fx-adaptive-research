@@ -4370,3 +4370,12 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Not stated on the pages:** currency pairs (EUR/USD UNVERIFIED), sample dates, sign, trading costs.
 - **Relevance:** **Low.** Published evidence against a GBP/USD or USD/JPY lead-lag item at our horizons; the order-flow part needs order book data,
   which the repo does not have. **Status:** VERIFIED (abstract only).
+
+### Pombo, "Technical Analysis for Profitable Trading", MSc dissertation, Universidade Católica Portuguesa, June 2022 (logged 2026-12-16 R779)
+- **Link:** [repository PDF](https://repositorio.ucp.pt/server/api/core/bitstreams/7af09180-483d-4568-a5cb-df0ff4aeab3a/content) (opened via web-fetch; model-extracted
+  summary of the first ~100,000 of ~116,000 characters; figures below not checked against the tables).
+- **Design:** 1-minute holding-period return classifier, EUR/USD, USD/JPY, GBP/CHF; EUR/USD predictions 2003-05 to 2022-03, reported as out-of-sample.
+- **Finding:** base EUR/USD model loses almost all wealth after costs (average cost 0.615 bp). A stricter variant (0.6 bp label, 60% threshold) ends
+  at 1.386 units, mostly earned in the first decade. The author says the average return was almost negligible after the first eight years and
+  the predictability may no longer exist.
+- **Relevance:** **Low.** The gains mostly predate our dev block, at a 1-minute hold where bar fills are least reliable (SPEC 4). **Status:** VERIFIED (partial read).

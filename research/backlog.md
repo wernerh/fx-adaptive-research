@@ -10082,3 +10082,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) New: Petrova-Vilhelmsson-Nordén (IJF 2026), abstract only: low predictability at 1-60 minutes, cross-currency variables add little, order
   flow needs order book data. (c) No open full text found. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence on data we have). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R779 (not an item; no item added)
+- 2026-12-16 R779 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) same-time-of-day return periodicity in EUR/USD with OOS and costs; (b) realized semivariance / signed jumps -> next-day EUR/USD.
+- (a) New: Pombo (2022, MSc thesis; entry in research/academic_studies.md): 1-minute ML edge in EUR/USD mostly before dev, almost negligible later.
+  Krohn-Mueller-Whelan AEA 2020 re-opened, already logged, no change. (b) Lahaye-Neely 2014-034 re-opened, already logged: volatility, not
+  returns. Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence that holds in the dev period). 0 trials used (dev 262, val 9, total 271).
