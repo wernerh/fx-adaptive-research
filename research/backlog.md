@@ -10236,3 +10236,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   crowded-short episodes, sample overlaps our locked OOS period. UCLan 55052 (R158) is behind a bot check; not circumvented, not read.
   (b) Goudvis thesis re-opened, already logged (no EUR/USD pair, no costs). Other hits not opened, not cited.
 - No item added: (a) far below the R090 power floor and no significance test; (b) no EUR/USD evidence. 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R797 (not an item; no item added)
+- 2026-12-17 R797 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches:
+  (a) previous-day high/low breakout or reversal -> EUR/USD (S006); (b) pretrained time-series foundation models -> EUR/USD (re-check of R440).
+- (a) Nothing opened: several hits are already logged (Dao, Brunel overreactions, AEA 2019 paper); the rest, judged by title only, were not
+  opened and are not cited. (b) New: SNB slides 2026 (entry in research/academic_studies.md): no EUR/USD result seen. ForExAI
+  (Mathematics 14(13) 2319) and arXiv 2605.21504 re-opened, already logged: the first reports costs removing EUR profits for all strategies but
+  one (passive Kelly trend) on a 2024-2025 test inside our OOS period; the second has no EUR/USD. FinCast (arXiv 2508.19609) not opened.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).

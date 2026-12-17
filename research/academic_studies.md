@@ -4519,3 +4519,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** CFTC leveraged-fund net futures positions, Dec 2014 - Sep 2026, 612 weeks; index over the trailing 156 weeks (crowded at >= 90 or <= 10); returns from the Friday publication close.
 - **Finding (EUR/USD, 12 weeks later):** higher after 54.7% of crowded-long weeks (53), 40.0% of crowded-short weeks (40), 47.1% of all weeks. The euro crowded shorts form only 6 separate episodes. The author concludes extremes did not mark turning points. No significance test, costs or out-of-sample test seen.
 - **Relevance:** **Low.** Too few independent episodes, and the sample overlaps this project's locked OOS period, so it must not guide a design here. **Status:** VERIFIED (summary read).
+
+### Dass, Racheter, Scheufele, Stucki, Vollmer & Winter (SNB), "Real-Time Macroeconomic Forecasting with Time Series Foundation Models", slides 2026 (added 2026-12-17 R797)
+- **Link:** [Bank of England event PDF](https://www.bankofengland.co.uk/-/media/boe/files/events/2026/y-stucki-slides.pdf) (opened via web-fetch, stored copy; model-extracted summary).
+- **Design:** 11 daily series including EUR/USD, horizons 1-96 days, real-time evaluation since June 2025 (about 11 months); RMSFE relative to auto-ARIMA.
+- **Finding:** no EUR/USD-specific result seen; EUR/USD is not among the listed significant foundation-model wins. Pooled median relative RMSFE: random-walk family 1.000, TimeGPT 1.047. No directional result or costs.
+- **Relevance:** **None** for an item (no signed EUR/USD result; evaluation lies inside this project's locked OOS period). **Status:** VERIFIED (summary read).
