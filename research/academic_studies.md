@@ -4536,3 +4536,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [IDEAS page](https://ideas.repec.org:443/a/eee/finlet/v52y2023ics1544612322007474.html) (abstract page only; full paper not read).
 - **Finding (abstract):** a mixed-frequency time-varying-parameter FAVAR "outperforms the Random Walk and other structural models at all forecasting horizons". The page gives no sample, horizon, direction test or costs.
 - **Relevance:** **Low.** No stated sign, effect size or tradable rule; would need a real-time macro panel that is not in the pipeline. **Status:** VERIFIED (abstract only); results UNVERIFIED.
+
+### Krivan, "The elusive quest for preserved quantities in financial time series: making a case for intraday trading strategies", Krivan Capital Working Paper 01-16, April 2016 (added 2026-12-17 R801; practitioner paper)
+- **Link:** [forum-hosted PDF](https://c.mql5.com/forextsd/forum/176/the_elusive_quest_for_preserved_quantities_in_financial_time_series_-_making_a_case_for_intraday_tra.pdf) (opened via web-fetch, stored copy; model-extracted summary).
+- **Design:** EUR/USD 1-minute bid bars (Dukascopy, OANDA), Jul 2012 - Mar 2016; short-only from just before the European session to around the North American start, assumed spread about 0.0001.
+- **Finding:** negative mean drift in the European session, described as "at least marginally profitable on average". No tabulated effect size, p-value or out-of-sample test for the intraday rule; exact times not stated. Daily Naive Bayes on lagged returns: mean accuracy peaks at 0.512.
+- **Relevance:** **Low.** Same mechanism as B14 (home-hours depreciation), already tested: E017 WEAK on val, negative after SPEC 4 costs. **Status:** VERIFIED (summary read).

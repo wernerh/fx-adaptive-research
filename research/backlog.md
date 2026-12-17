@@ -10276,3 +10276,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   check; not circumvented, not read. Other hits already logged or not opened, not cited.
 - No item added: a monthly signal gives about 71 dev and 29 val observations (R795), below the SPEC 6 minimum of 80 val trades, and no new
   signed, lagged EUR/USD evidence was found (rule 3). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R801 (not an item; no item added)
+- 2026-12-17 R801 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) 2026 intraday EUR/USD predictability with costs; (b) quarter-end balance-sheet effects -> spot EUR/USD.
+- (a) New: Krivan 2016 (entry in research/academic_studies.md): European-session EUR weakness, no tabulated effect size or test. This is the
+  B14 mechanism (E017 WEAK on val, negative after costs); no re-test. Other hits already logged.
+- (b) Two Banxico-hosted versions of Kloks-Mattille-Ranaldo "Hunting for Dollars" opened (2025 version: first 100k of 172k characters): FX swaps
+  and cross-currency basis, no spot return forecast seen. Not evidence. Other hits already logged or not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
