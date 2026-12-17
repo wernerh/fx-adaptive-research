@@ -4525,3 +4525,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** 11 daily series including EUR/USD, horizons 1-96 days, real-time evaluation since June 2025 (about 11 months); RMSFE relative to auto-ARIMA.
 - **Finding:** no EUR/USD-specific result seen; EUR/USD is not among the listed significant foundation-model wins. Pooled median relative RMSFE: random-walk family 1.000, TimeGPT 1.047. No directional result or costs.
 - **Relevance:** **None** for an item (no signed EUR/USD result; evaluation lies inside this project's locked OOS period). **Status:** VERIFIED (summary read).
+
+### Riddiough & Sarno, "Business Cycles and Currency Returns", December 2017 version (added 2026-12-17 R800)
+- **Link:** [AEA 2018 preliminary paper](https://aeaweb.org/conference/2018/preliminary/paper/9eNeAQz9) (opened via web-fetch; model-extracted summary).
+- **Design:** output gap (industrial production vs trend) -> next-month USD excess returns, 27 countries, Oct 1983 - Jan 2016; real-time out-of-sample test from Dec 1999.
+- **Finding:** 7-9 of 26 bilateral pairs significant at 5% for excess returns, 3-6 for spot returns. Net Sharpe ratios 0.50 (cross-section) and 0.57 (time series) at 50% of quoted spreads. No EUR/USD result reported in the summary; euro members are modelled as their own currencies.
+- **Relevance:** **Low.** Monthly horizon, multi-currency portfolios, and no EUR/USD-specific evidence seen. **Status:** VERIFIED (summary read).
+
+### Yemba, Otunuga, Tang & Biswas (2023), "Nowcasting of the Short-run Euro-Dollar Exchange Rate with Economic Fundamentals and Time-varying Parameters", Finance Research Letters 52 (added 2026-12-17 R800)
+- **Link:** [IDEAS page](https://ideas.repec.org:443/a/eee/finlet/v52y2023ics1544612322007474.html) (abstract page only; full paper not read).
+- **Finding (abstract):** a mixed-frequency time-varying-parameter FAVAR "outperforms the Random Walk and other structural models at all forecasting horizons". The page gives no sample, horizon, direction test or costs.
+- **Relevance:** **Low.** No stated sign, effect size or tradable rule; would need a real-time macro panel that is not in the pipeline. **Status:** VERIFIED (abstract only); results UNVERIFIED.

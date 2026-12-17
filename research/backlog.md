@@ -10264,3 +10264,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) NY Fed SR1188 re-opened (partial read), already logged: US Treasury yields, no EUR/USD result seen. DNB WP 674 already logged, not
   re-opened. Other hits not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R800 (not an item; no item added)
+- 2026-12-17 R800 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches:
+  (a) terms of trade -> EUR/USD; (b) GDP nowcast / relative growth -> EUR/USD (re-check of R258).
+- (a) No terms-of-trade study among the hits. RBA RDP 2025-09 re-opened (first 100k of 260k characters) and Costantini et al. (Brunel 12673)
+  re-opened, both already logged: the first shows no EUR/USD result in the part read; the second is monthly, its gains are mostly at 6-12
+  months, and no costs are mentioned.
+- (b) New: Riddiough-Sarno 2017 (monthly, no EUR/USD result seen) and Yemba et al. 2023 (abstract only); entries in
+  research/academic_studies.md. ECB WP 1882 opened: US Treasury futures only, no exchange rate; not evidence. UEA 83326 is behind a bot
+  check; not circumvented, not read. Other hits already logged or not opened, not cited.
+- No item added: a monthly signal gives about 71 dev and 29 val observations (R795), below the SPEC 6 minimum of 80 val trades, and no new
+  signed, lagged EUR/USD evidence was found (rule 3). 0 trials used (dev 262, val 9, total 271).
