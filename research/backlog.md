@@ -10285,3 +10285,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b) Two Banxico-hosted versions of Kloks-Mattille-Ranaldo "Hunting for Dollars" opened (2025 version: first 100k of 172k characters): FX swaps
   and cross-currency basis, no spot return forecast seen. Not evidence. Other hits already logged or not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R802 (not an item; no item added)
+- 2026-12-17 R802 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) triangular / cross-rate information -> later EUR/USD (R232); (b) stop-loss and take-profit clustering -> intraday EUR/USD direction (B15).
+- (a) New: Trapletti-Geyer-Leisch 1999 (entry in research/academic_studies.md): USD/DEM 1-hour direction 53.1%, 1992-93, no EUR/USD. (b) New:
+  Osler-Savaser 2010 (entry there): tails, not direction. arXiv 2511.06177 and CESA WP 14 re-opened, already logged: US equities only.
+  Other hits already logged or not opened, not cited.
+- Why (a) is not an item: at 53.1% direction the gross edge is about 0.062 x the mean absolute hourly move, if hits and misses are equal in size,
+  so a 1-pip bar needs a mean absolute hourly move above about 16 pips. The E049 60-minute CI (half-width 0.38, n 5317) implies an SD near 14 pips and
+  a mean absolute move near 11, so even the full published hit rate falls short (planning figures under normality, not a result).
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).

@@ -4542,3 +4542,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** EUR/USD 1-minute bid bars (Dukascopy, OANDA), Jul 2012 - Mar 2016; short-only from just before the European session to around the North American start, assumed spread about 0.0001.
 - **Finding:** negative mean drift in the European session, described as "at least marginally profitable on average". No tabulated effect size, p-value or out-of-sample test for the intraday rule; exact times not stated. Daily Naive Bayes on lagged returns: mean accuracy peaks at 0.512.
 - **Relevance:** **Low.** Same mechanism as B14 (home-hours depreciation), already tested: E017 WEAK on val, negative after SPEC 4 costs. **Status:** VERIFIED (summary read).
+
+### Trapletti, Geyer & Leisch (1999), "Cointegration and Exchange Market Efficiency: An Analysis of High Frequency Data", SFB Working Paper 52 (added 2026-12-17 R802)
+- **Link:** [WU Vienna PDF](https://www.wu.ac.at/fileadmin/wu/d/i/ifr/coint-fx-sfb.pdf) (opened via web-fetch; model-extracted summary).
+- **Design:** USD/DEM, USD/JPY, DEM/JPY triangle, quotes from 1 Oct 1992 to 30 Sep 1993, one-hour steps in operational time; VAR forecasts 1-8 steps ahead, second half out of sample.
+- **Finding:** 1-hour forecast direction correct 53.1% for USD/DEM (significance mark not legible), 51.6% at 2 hours (10% level). Frequent trading was profitable before costs and negative after; a second rule with a stop-loss was positive net of quoted spreads.
+- **Relevance:** **Low.** One pre-euro year, no EUR/USD, operational (not clock) time. **Status:** VERIFIED (summary read).
+
+### Osler & Savaser (2010), "Extreme Returns: The Case of Currencies", Brandeis Working Paper (added 2026-12-17 R802)
+- **Link:** [Brandeis PDF](https://www.brandeis.edu/economics/RePEc/brd/doc/Brandeis_WP04.pdf) (opened via web-fetch, stored copy; model-extracted summary).
+- **Design:** 47,312 RBS stop-loss and take-profit orders, Sep 1999 - Sep 2002; EUR/USD, USD/JPY, GBP/USD; calibrated simulations.
+- **Finding:** order clustering helps explain fat tails (simulated one-hour EUR/USD excess kurtosis about 69% of observed). No test of return direction, no out-of-sample test, no costs.
+- **Relevance:** **None** for an item (tail frequency, not direction). **Status:** VERIFIED (summary read).
