@@ -10335,3 +10335,10 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   2006 and Roodbar 2018 (first 100k of 386k characters) re-opened, already logged: no forecast test seen. Other hits already logged.
 - (b) Only news pages listing daily expiries (Newsquawk, investingLive); not opened, not evidence. No empirical study among the hits.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R807 (not an item; no item added)
+- 2026-12-17 R807 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) prediction-market prices -> EUR/USD (R276, R786); (b) natural gas / TTF price shocks -> EUR/USD (R227, R313, R787).
+- (a) New: Bürgi-Deng-Whelan 2026 (entry in research/academic_studies.md): Kalshi contract pricing only. Goel 2026 re-opened, already logged: no FX result.
+  (b) New: Salisu et al. (entry there): energy uncertainty -> exchange rate volatility, not direction. Other hits not opened, not cited.
+- No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).

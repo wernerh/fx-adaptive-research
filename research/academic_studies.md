@@ -4594,3 +4594,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** EUR/USD, EUR/JPY, EUR/GBP, EUR/CHF intraday, 2009-2022; ECB press release and press conference windows, text sentiment.
 - **Finding:** absolute returns and volume only (EUR/USD absolute press-conference returns lower after 2015). In-sample; no signed forecast, no costs seen.
 - **Relevance:** **Low.** Volatility, not direction. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Salisu, Ogbonna, Gupta & Ji (undated), "Energy market uncertainties and exchange rate volatility: A GARCH-MIDAS approach" (added 2026-12-17 R807)
+- **Link:** [University of Pretoria repository PDF](https://repository.up.ac.za/server/api/core/bitstreams/e210abc0-8b8c-4041-b1ec-7d63168dd584/content) (opened via web-fetch, stored copy; model-extracted summary).
+- **Design:** daily USD exchange rate returns, data to September 2022; GARCH-MIDAS with energy-uncertainty indices, last 25% of observations out-of-sample, 20/60/120-day horizons.
+- **Finding:** euro-area volatility forecasts beat a realized-volatility benchmark for most indices, not for the GDP-weighted global index. Volatility only: no return direction, no costs seen.
+- **Relevance:** **Low.** Volatility, not direction. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Bürgi, Deng & Whelan (2026), "Makers and Takers: The Economics of the Kalshi Prediction Market", GWU WP 2026-001 (added 2026-12-17 R807)
+- **Link:** [GWU PDF](https://www2.gwu.edu/~forcpgm/2026-001.pdf) (opened via web-fetch, stored copy; model-extracted summary).
+- **Design:** Kalshi transaction-level data, 2021 launch to April 2025.
+- **Finding:** pricing of Kalshi contracts only; no exchange-rate return result seen.
+- **Relevance:** **Low.** Not evidence for EUR/USD. **Status:** VERIFIED (summary read).
