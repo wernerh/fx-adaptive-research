@@ -4474,3 +4474,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** daily EUR/USD, Jan 2019 - Aug 2026; model on close and 14-day ATR; flat when standardised ATR > 1 sigma; chronological 1,584 / 396-day split; 1 bp per switch.
 - **Finding:** test return -1.46% ungated vs +3.46% gated, Sharpe -0.13 vs +0.36; one test window, no significance test seen.
 - **Relevance:** **Low.** Weak single-window result; ML-on-price family already NONE (E051). The test window lies inside this project's locked OOS period, so it must not guide a design here. **Status:** VERIFIED (summary read).
+
+### Pinčák & Bartoš, "With string model to time series forecasting", arXiv 1511.00483, 2015 (added 2026-12-17 R792)
+- **Link:** [arXiv](https://arxiv.org/pdf/1511.00483) (opened via web-fetch; model-extracted summary).
+- **Design:** self-learning "string" (PMBCS) model trading OANDA EUR/USD tick quotes, main simulation 2010-07-15 to 2010-10-15; bid-ask spread included, commissions not.
+- **Finding:** NAV +4.33% over the three months vs +1.35% for MACD; no train/test split, significance test or directional accuracy seen.
+- **Relevance:** **Low.** One three-month window, parameters updated online; price-only family. **Status:** VERIFIED (summary read).
+
+### Ince & Molodtsova, "Real-Time Out-of-Sample Exchange Rate Predictability", Appalachian State WP 13-03, 2013 (added 2026-12-17 R792)
+- **Link:** [PDF](https://econ.appstate.edu/RePEc/pdf/wp1303.pdf) (opened via web-fetch; model-extracted summary).
+- **Design:** quarterly USD rates, real-time vs revised macro data; EMU-country currencies end 1998:Q4, so no EUR/USD.
+- **Finding:** at one quarter, Taylor-rule fundamentals beat a random walk for 8 of 16 currencies with real-time data, 6 of 16 with revised data; no trading or cost result seen.
+- **Relevance:** **Low.** No EUR/USD, quarterly horizon (about 24 dev observations). **Status:** VERIFIED (summary read).

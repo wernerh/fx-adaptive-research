@@ -10189,3 +10189,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Opened two hits earlier passes had left unread (entries in research/academic_studies.md): Garcin arXiv 2105.09140 (R359): one week of 1-minute data,
   about 0.3 bp gross per one-hour forecast, below costs; Nishat SSRN 7405518 (R260): one test window, inside our locked OOS period, Sharpe 0.36.
 - No item added: (b) gross effect too small for SPEC 4 costs, or no usable dev/val evidence. 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R792 (not an item; no item added)
+- 2026-12-17 R792 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Three standard searches:
+  (a) EU carbon allowance returns -> EUR/USD (re-check); (b) path signatures / topological data analysis -> EUR/USD direction (re-check);
+  (c) macro data revisions -> EUR/USD ("data revisions" term new to the repo).
+- (a) Nothing opened: titles concern carbon-price modelling, none names an FX-return test. (b) New: Pinčák-Bartoš 2015 (entry in research/academic_studies.md):
+  one three-month window, no train/test split. EXFormer re-opened, already logged. (c) New: Ince-Molodtsova 2013 (entry there): quarterly, no EUR/USD.
+  Laakkonen-Lanne MPRA 23718 already logged (volatility only). Other hits, including NY Fed Staff Report 581, not opened, not cited as evidence.
+- No item added (rule 3: no signed, lagged EUR/USD evidence usable on dev). 0 trials used (dev 262, val 9, total 271).
