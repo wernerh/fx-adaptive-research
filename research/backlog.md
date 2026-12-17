@@ -10296,3 +10296,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   so a 1-pip bar needs a mean absolute hourly move above about 16 pips. The E049 60-minute CI (half-width 0.38, n 5317) implies an SD near 14 pips and
   a mean absolute move near 11, so even the full published hit rate falls short (planning figures under normality, not a result).
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R803 (not an item; no item added)
+- 2026-12-17 R803 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Three standard searches, all re-checks:
+  (a) opening-range breakout on EUR/USD (R132); (b) variance ratio / intraday mean reversion -> EUR/USD (R199); (c) currency futures basis -> spot EUR/USD.
+- (a) Zarattini-Barbon-Aziz 2024 re-opened, already logged: US stocks only. (b) Bosnjak et al. 2025 and Cai-Zhang re-opened, already logged:
+  the first gives no sign or rule; the second is negative at half a basis point per trade. New: Moon-Velasco 2010 (entry in
+  research/academic_studies.md), no EUR/USD result. (c) Rosenberg-Traub SR262 and Han-Jiang-Yin 2019 (abstract only) re-opened, already logged.
+  Krohn-Mueller-Whelan UIP paper re-opened: EUR-specific slopes and means added to academic_studies.md; the unconditional 07:00 -> 17:00 NY long
+  stays off the backlog for the R074 reason (dev and most of val already seen; only locked OOS is clean).
+- Other hits already logged or not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on unseen dev/val data). 0 trials used (dev 262, val 9, total 271).

@@ -4554,3 +4554,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** 47,312 RBS stop-loss and take-profit orders, Sep 1999 - Sep 2002; EUR/USD, USD/JPY, GBP/USD; calibrated simulations.
 - **Finding:** order clustering helps explain fat tails (simulated one-hour EUR/USD excess kurtosis about 69% of observed). No test of return direction, no out-of-sample test, no costs.
 - **Relevance:** **None** for an item (tail frequency, not direction). **Status:** VERIFIED (summary read).
+
+### Moon & Velasco (2010), "The Forward Discount Puzzle: Identification of Economic Assumptions" (added 2026-12-17 R803)
+- **Link:** [conference PDF](https://icmaif.soc.uoc.gr/~icmaif/Year/2011/papers/paper_3_198.pdf) (opened via web-fetch; first 100k of 116k characters, model-extracted summary).
+- **Design:** weekly USD rates against pre-euro and other currencies, 1975-2009; excess returns on the forward discount, 1-12 month maturities, rank-based variance-ratio tests.
+- **Finding:** German mark one-month slope -1.62 (1% level), -1.11 and not significant without 1980-87. No EUR/USD result, no out-of-sample test, no costs seen.
+- **Relevance:** **None** for an item. **Status:** VERIFIED (summary read).
+
+### Krohn, Mueller & Whelan (2024 WP), "Uncovered Interest Parity in High Frequency": EUR detail (added 2026-12-17 R803; supplements the R074 entry above)
+- **Link:** as in the R074 entry; re-opened via web-fetch (stored copy, first 100k of 105k characters, model-extracted summary, two reads).
+- **EUR rows, 1999-2023:** Fama slope overnight +1.83 (t 2.57), intraday -2.09 (t -2.04); unconditional spot mean overnight -1.71 bp (t -3.59), intraday +2.03 bp (t 3.44) (Table A-II). Mid quotes; no cost analysis or out-of-sample test seen.
+- **Relevance:** unchanged (see R074 refill note): dev and most of val are already seen for these hours, so only the locked OOS block is clean. **Status:** VERIFIED (summary read; table values not checked by eye).
