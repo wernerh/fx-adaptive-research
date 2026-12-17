@@ -10408,3 +10408,15 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 ### B66v: Directional-change overshoot fade, val confirmation (signal test, val only) · `done` (2026-12-17 R813: closed unearned, 0 trials; B66 WEAK on dev (E053). Was: added 2026-12-17 R810; earned only if B66 returns SIGNAL on dev; 1 val trial when it runs)
 - Same code, parameters, exclusions and decision rule as B66, entries 2021-01-21..2023-06-30, state machine started at the first val bar.
 - Lead check: B66 and B66v both SIGNAL, and mean net > 0 at SPEC 4 costs and at x1.5 on both blocks. OOS stays locked.
+
+### Refill note R814 (not an item; no item added)
+- 2026-12-17 R814 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Angles with no earlier keyword entry:
+  (a) genetic-programming rules; (b) threshold autoregression (SETAR); (c) sign-sequence / symbolic patterns; (d) fuzzy-logic rules -> EUR/USD.
+- (a) Neely-Weller 2003 re-opened, already logged: no excess return after costs. Cirillo et al. (arXiv 1411.2153) re-opened: trades USD/JPY only.
+  (b), (c) No EUR/USD direction evidence that survives costs. One SETAR evaluation page refused access (bot check) and was not pursued;
+  the same paper's working-paper version was read instead.
+- (d) Closest candidate: the plain 1-minute moving-average crossover in Gradojevic-Gencay 2013 (signed, causal, EUR/USD). **Not added.**
+  On a random walk its five pairs average 60.4 flips a day, about 31 pips a day at the SPEC 4 cost recorded in E053 (slowest pair (5,200): about 13).
+  Source: backtests/validation_reports/R814_ma_crossover_turnover_synthetic.json (synthetic, no market data, not a trial). The paper reports about
+  4 bp a day, so a dev SIGNAL on mid prices could not become a lead. E053 also found the opposite (contrarian) sign positive at the 0.1% scale.
+- Entries for all new sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).

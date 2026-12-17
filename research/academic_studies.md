@@ -4636,3 +4636,19 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** EUR/USD and GBP/USD bid/ask ticks, Jan 2015 - Jun 2016; ten thresholds 0.01%-0.9%; spread paid, no commission or slippage.
 - **Finding:** Strategy 3 (buy at the ask when an UPTURN is confirmed, i.e. trend-following entry) EUR/USD profit factor 0.93-1.55 across thresholds, 1.08 at 0.1%. No significance test; all thresholds reported; period of each table not labelled.
 - **Relevance:** **Low.** Opposite entry sign to Bakhach et al. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Gradojevic & Gencay (2013), "Fuzzy logic, trading uncertainty and technical trading", Journal of Banking & Finance 37(2), 578-586 (added 2026-12-17 R814)
+- **Link:** [author-hosted PDF](https://www.bracil.net/Guests/Nikola.Gradojevic/Gradojevic-FuzzyTTR-JBankingFinance.pdf), [RePEc](https://econpapers.repec.org/RePEc:eee:jbfina:v:37:y:2013:i:2:p:578-586) (both opened via web-fetch; model-extracted summary).
+- **Design:** EBS EUR/USD transaction prices sampled at 1 minute, 10 Jan - 23 Dec 2005, two 25-week halves. Plain rule: buy when MA(short) >= MA(long), else sell, pairs (1,50), (1,200), (5,200), (2,200), (1,150), pooled. Fuzzy version scales the position.
+- **Finding:** plain-MA conditional mean daily returns (x 1e4) are positive in all ten weekday/half cells (0.91 to 6.07), stated net of 2 bp per one-way trade. No test of the plain rule against zero, no separate out-of-sample period, no trade counts.
+- **Concern:** turnover on a random walk is about 60 flips a day averaged over the five pairs ([script output](../backtests/validation_reports/R814_ma_crossover_turnover_synthetic.json)). At 2 bp one way that is about 240 bp of cost a day, which does not reconcile with a small positive net return. The paper's cost accounting or timing is therefore unclear to us.
+- **Relevance:** **Low.** Signed and EUR/USD-specific, but not viable at our costs. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Other sources opened in R814 (added 2026-12-17 R814; model-extracted summaries)
+- [Shabani, Nasiri & Nafardi, arXiv 2507.06383](https://arxiv.org/pdf/2507.06383): fuzzy RSI/CCI/Stochastic vote, EUR/USD, first half of 2022, profit factor 2.35. Bar frequency, costs and significance not stated; rules only partly listed. **Low.**
+- [Pelusi, Tivegna & Ippoliti 2014](https://link.springer.com/chapter/10.1007/978-3-319-02499-8_22): fuzzy / neuro-fuzzy moving-average crossover, hourly EUR/USD 1999-2012. Abstract page only: no figures, no costs. **Low.**
+- [Korczak, Hernes & Bac 2015](https://annals-csis.org/Volume_5/pliks/155.pdf): fuzzy agents, EUR/USD 1-minute, three days of April 2015. Mixed signs, no significance test. **Low.**
+- [Boero & Marrocu 2003](https://ageconsearch.umn.edu/record/269476/files/twerp663.pdf): SETAR on the daily euro *effective* rate; one-step MSFE ratio to AR 1.0025 over the full sample. No direction or trading result. **Low (negative).**
+- [Iovino & Sitzia 2008](https://mpra.ub.uni-muenchen.de/8661/1/MPRA_paper_8661.pdf): monthly threshold models; euro excluded. **Not relevant.**
+- [Ohira et al. 2001](https://ar5iv.labs.arxiv.org/html/cond-mat/0107074): USD/JPY tick reversal, not enough to cover actual costs. **Low (negative on costs).**
+- [Rechenthin & Street 2013](https://www.biz.uiowa.edu/faculty/nstreet/research/physicaa13.pdf): sign-sequence probabilities, SPY only. **Not relevant.**
