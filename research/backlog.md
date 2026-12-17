@@ -10245,3 +10245,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (Mathematics 14(13) 2319) and arXiv 2605.21504 re-opened, already logged: the first reports costs removing EUR profits for all strategies but
   one (passive Kelly trend) on a 2024-2025 test inside our OOS period; the second has no EUR/USD. FinCast (arXiv 2508.19609) not opened.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R798 (not an item; no item added)
+- 2026-12-17 R798 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) credit-index / CDS spreads -> EUR/USD (R339); (b) Treasury implied volatility (MOVE) -> next-day EUR/USD.
+- (a) One page opened (link.springer.com/10.1007/s11156-023-01127-6): CDX indices and US macro data, three-month horizon, no exchange rate; not evidence.
+  (b) Phylaktis-Yamani 2025 opened, already logged: monthly, pooled, null for developed currencies.
+  An NYU Shanghai thesis (.docx) returned no readable text, so it is not cited. Other hits already logged or not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
