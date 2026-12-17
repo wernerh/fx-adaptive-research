@@ -10253,3 +10253,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Phylaktis-Yamani 2025 opened, already logged: monthly, pooled, null for developed currencies.
   An NYU Shanghai thesis (.docx) returned no readable text, so it is not cited. Other hits already logged or not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R799 (not an item; no item added)
+- 2026-12-17 R799 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) FX trading volume -> next-day EUR/USD reversal; (b) euro-area sovereign auctions -> EUR/USD.
+- (a) Norges Bank copy of the Cespa-Gargano-Riddiough-Sarno volume paper
+  (https://www.norges-bank.no/contentassets/619c8b75e1ed4ba691e8ad6a006855e6/21-sarno-the-value-of-volume-in-exchange-rates.pdf)
+  opened, first 100k of 142k characters, model-extracted summary: pooled panel and cross-sectional evidence on 31 pairs, 2011-2016. The
+  mechanism was already tested on EUR/USD with a Dukascopy volume proxy (B28, E033 NONE on dev); no re-test.
+  (b) NY Fed SR1188 re-opened (partial read), already logged: US Treasury yields, no EUR/USD result seen. DNB WP 674 already logged, not
+  re-opened. Other hits not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
