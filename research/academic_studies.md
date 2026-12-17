@@ -4582,3 +4582,15 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** monthly spot rates of 25 currencies against USD, Oct 1983 - Oct 2020; next-month return on a Democratic-presidency dummy.
 - **Finding:** pooled slope -5.93 (SE 2.66), about % a year: USD rises under Democrats. EUR row is descriptive only (Table 1): -4.80% a year Democratic, +3.86% Republican; no separate EUR test. No out-of-sample test or transaction costs seen.
 - **Relevance:** **Low.** The signal changes once inside dev (Jan 2017), so it cannot be separated from a slow trend. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Deng (undated), "Impact of ECB communication on high frequency response of EUR-USD exchange rate" (added 2026-12-17 R806)
+- **Link:** [UC Berkeley undergraduate project PDF](https://www.stat.berkeley.edu/~aldous/Research/Ugrad/Jin_Deng_project.pdf) (opened via web-fetch; model-extracted summary).
+- **Design:** Dukascopy EUR/USD minute quotes, Jan 2004 - Jan 2014; 5/10/15-minute returns on ECB days regressed on the announced rate and a survey-based surprise.
+- **Finding:** same-window responses only (press release 5-min slope -0.0542, SE 0.0154). No lagged forecast, out-of-sample test or costs seen. Some table columns appear duplicated across subperiods, so the subperiod results are doubtful.
+- **Relevance:** **Low.** Not evidence for post-announcement drift. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Almbauer (2023), "Central bank announcements and foreign exchange rate movements", MSc thesis, Vienna (added 2026-12-17 R806)
+- **Link:** [University of Vienna PDF](https://utheses-gateway.univie.ac.at/api/document/get/file/68075) (opened via web-fetch, stored copy, first 100k of 105k characters; model-extracted summary).
+- **Design:** EUR/USD, EUR/JPY, EUR/GBP, EUR/CHF intraday, 2009-2022; ECB press release and press conference windows, text sentiment.
+- **Finding:** absolute returns and volume only (EUR/USD absolute press-conference returns lower after 2015). In-sample; no signed forecast, no costs seen.
+- **Relevance:** **Low.** Volatility, not direction. **Status:** VERIFIED (summary read; table values not checked by eye).

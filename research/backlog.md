@@ -10327,3 +10327,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   fund tracking only, no currency-return result. Other hits already logged or not opened, not cited.
 - No item added: the presidential signal changes once inside dev; tax dates and fund rebalancing have no signed EUR/USD evidence.
   0 trials used (dev 262, val 9, total 271).
+
+### Refill note R806 (not an item; no item added)
+- 2026-12-17 R806 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) EUR/USD drift or continuation after the ECB press conference (R395, R780 follow-up); (b) FX option-expiry pinning at the 10:00 NY cut (R108, R136, R164, R207).
+- (a) New: Deng (undated) and Almbauer 2023 (entries in research/academic_studies.md): neither has a signed, lagged EUR/USD forecast. Conrad-Lamla
+  2006 and Roodbar 2018 (first 100k of 386k characters) re-opened, already logged: no forecast test seen. Other hits already logged.
+- (b) Only news pages listing daily expiries (Newsquawk, investingLive); not opened, not evidence. No empirical study among the hits.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
