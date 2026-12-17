@@ -10377,6 +10377,7 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 
 ### B66: Directional-change overshoot fade, 0.1% threshold, EUR/USD (signal test, dev) → E053 · `running` (Added 2026-12-17 R810 refill; 1 dev trial when it runs)
 - 2026-12-17 R811: pre-registered as E053 (experiments/2026-12-17_E053_dc_overshoot/), rule unchanged, queued on research-batch; status `running`.
+- 2026-12-17 R812: run 50139002963 failed at the data download before E053 ran (no result, 0 trials); data step fixed, E053 unchanged, re-queued; still `running`.
 - **Mechanism [PUB, weak]:** Bakhach et al. (research/academic_studies.md): after a 0.1% reversal is confirmed and price overshoots further,
   fade the overshoot until the next opposite 0.1% confirmation. Reading: liquidity provision against short-run order-flow pressure.
   **Sign fixed now: contrarian.** Weak basis: gross of costs, seven months, no EUR/USD significance test; Ye et al. and one Zhao rule

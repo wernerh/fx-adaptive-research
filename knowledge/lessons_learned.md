@@ -488,3 +488,9 @@ Process and methodology lessons. Use templates/lessons_learned_template.md for e
   (rule 7, lesson R076). Cross-market daily signals with published edges below ~3 pips/day are low-value items on our sample sizes.
 - **Action:** B64 closed NONE (rejected_hypotheses.md); B65 closed unearned. No re-test with day-of-week subsets, |B| thresholds,
   other lags, other crypto or other hold times. Next: backlog refill.
+### 2026-12-17 R812: the raw-data cache is not durable storage
+- **Context:** research-batch run 50139002963 (E053), the first batch since 2026-11-20.
+- **Observation:** the raw-data cache was not found and Dukascopy answered HTTP 403 to the fresh download; the experiment never ran.
+- **Lesson:** after a gap between batches the cache may be gone and the source may refuse a re-download. The only known stored copy is
+  the E001 artifact, which expires 2027-02-05. A 403 stays a stop (R024).
+- **Action:** batches restore that artifact and verify it against the recorded quality report. A durable copy is needed before it expires.

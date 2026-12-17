@@ -1,7 +1,9 @@
 name: Research batch (queued experiments)
 
-# Runs the commands in .github/run-requests/batch.sh against the cached Dukascopy data
+# Runs the commands in .github/run-requests/batch.sh against the stored Dukascopy dataset
 # and commits everything written under backtests/ back to main.
+# Data: the eurusd-m1-parquet artifact of run 42391610826 (E001; expires 2027-02-05), checked against the recorded
+# quality report. Only if that artifact is unavailable: raw data cache, then a Dukascopy download.
 
 on:
   workflow_dispatch:
@@ -12,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: read   # read this repo's own dataset artifact
 
 concurrency:
   group: research-batch
@@ -20,6 +23,7 @@ concurrency:
 env:
   FROM_YEAR: "2015"
   TO_DATE: "2026-11-01"
+  DATASET_RUN_ID: "42391610826"
 
 jobs:
   batch:
@@ -37,15 +41,30 @@ jobs:
         run: pip install -e ".[dev]"
       - name: Tests must pass before any experiment
         run: pytest -q
+      - name: Restore stored dataset artifact
+        id: dataset
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: eurusd-m1-parquet
+          path: data/processed
+          run-id: ${{ env.DATASET_RUN_ID }}
+          github-token: ${{ github.token }}
+      - name: Verify stored dataset against the recorded quality report
+        if: steps.dataset.outcome == 'success'
+        run: python scripts/verify_dataset.py
       - name: Restore raw data cache
+        if: steps.dataset.outcome != 'success'
         uses: actions/cache@v4
         with:
           path: data/raw
           key: dukascopy-eurusd-m1-bidask-${{ env.FROM_YEAR }}-${{ env.TO_DATE }}-v1
           restore-keys: dukascopy-eurusd-m1-bidask-
       - name: Download any missing raw data
+        if: steps.dataset.outcome != 'success'
         run: bash scripts/download_dukascopy.sh
       - name: Ingest
+        if: steps.dataset.outcome != 'success'
         run: python scripts/ingest_dukascopy.py --dir data/raw
       - name: Run queued batch
         run: bash .github/run-requests/batch.sh
