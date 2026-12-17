@@ -4612,3 +4612,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** 13 currency pairs incl. EUR/USD, Thomson Reuters trades and quotes, Jan 1999 - Apr 2013; Lee-Ready signed order flow; weekly Thursday rule: buy (sell) if the week's order flow is positive (negative).
 - **Finding:** EUR order-flow rule beats buy-and-hold (t 5.03 for the difference). The text seen does not say whether the return is earned in the following week or the same week, so look-ahead cannot be excluded; captioned out-of-sample, but no train/test split seen; return units unclear.
 - **Relevance:** **Low.** Not usable as lagged evidence, and it needs signed trades, which Dukascopy quotes do not contain. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### McGroarty, ap Gwilym & Thomas (2006), "Microstructure effects, bid-ask spreads and volatility in the spot foreign exchange market pre and post-EMU", Global Finance Journal 17(1), 23-49 (added 2026-12-17 R809)
+- **Link:** [Southampton repository page](https://eprints.soton.ac.uk/58317) (opened via web-fetch, stored copy; landing page only, full paper not read).
+- **Design:** high-frequency inter-dealer transaction and quote data, EUR and DEM against USD, JPY and CHF; exact sample not on the page.
+- **Finding:** microstructure factors explain bid-ask spreads and volatility; no test of later price direction described.
+- **Relevance:** **Low.** Not evidence that the spread predicts EUR/USD direction. **Status:** landing page only.

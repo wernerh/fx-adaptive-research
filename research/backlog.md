@@ -10354,3 +10354,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   [Cenesizoglu-Dionne-Zhou 2014](https://depot.erudit.org/bitstream/003996dd/1/CIRPEE14-26.pdf) (two German stocks; first 100k of 127k).
   Other hits already logged or not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev with our data). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R809 (not an item; no item added)
+- 2026-12-17 R809 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches:
+  (a) FX correlation risk / implied correlation -> EUR/USD direction (re-check of R435); (b) bid-ask spread -> later EUR/USD direction.
+- (a) Della Corte-Jeanneret-Patelli re-opened (JFE 2023 copy, first 100k of 125k characters, and
+  [AEA 2021 draft](https://aeaweb.org/conference/2021/preliminary/paper/d5SS5dYZ), first 100k of 163k; model-extracted summaries), already
+  logged: it is signed, lagged USD/EUR evidence (one week to one year), but the signal needs dollar- and euro-denominated sovereign CDS
+  premia from IHS Markit, which the repo does not have. It is about credit risk, not correlation risk. No correlation result found.
+- (b) New: McGroarty et al. 2006 (entry in research/academic_studies.md): explains spreads, does not predict direction. Its DOI page
+  redirected and was not read. Other hits already logged or not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev with our data). 0 trials used (dev 262, val 9, total 271).
