@@ -4513,3 +4513,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [Chinn page PDF](https://users.ssc.wisc.edu/~mchinn/CIM_rebalancing.pdf) (opened via web-fetch, stored copy; model-extracted summary; full title and author list not checked).
 - **Design/finding:** quarterly US, Swiss and IMF COFER reserve shares (1997-2020) and an annual panel of about 70 economies, regressed on same-period valuation effects; finds partial rebalancing. No lagged exchange-rate forecast, out-of-sample or cost test.
 - **Relevance:** **None** for an item (describes reserve shares, not later EUR/USD returns). **Status:** VERIFIED (summary read).
+
+### FXStreet, "Does crowded positioning reverse? Twelve years of CFTC data on the major currencies", Dec 2026 (added 2026-12-17 R796; commentary, not a study)
+- **Link:** [FXStreet](https://www.fxstreet.com/analysis/does-crowded-positioning-reverse-twelve-years-of-cftc-data-on-the-major-currencies-202612072329) (opened via web-fetch; model-extracted summary).
+- **Design:** CFTC leveraged-fund net futures positions, Dec 2014 - Sep 2026, 612 weeks; index over the trailing 156 weeks (crowded at >= 90 or <= 10); returns from the Friday publication close.
+- **Finding (EUR/USD, 12 weeks later):** higher after 54.7% of crowded-long weeks (53), 40.0% of crowded-short weeks (40), 47.1% of all weeks. The euro crowded shorts form only 6 separate episodes. The author concludes extremes did not mark turning points. No significance test, costs or out-of-sample test seen.
+- **Relevance:** **Low.** Too few independent episodes, and the sample overlaps this project's locked OOS period, so it must not guide a design here. **Status:** VERIFIED (summary read).

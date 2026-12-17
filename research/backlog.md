@@ -10228,3 +10228,11 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   promoted. If the pooled R2 gain (0.03) held for EUR/USD on dev, a one-sided 5% sign-rule test would have power of only about 0.32 (normal approximation,
   planning figure, not a result). Pooled significance was also lost around 2010-2013, before dev.
 - No item added. 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R796 (not an item; no item added)
+- 2026-12-17 R796 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) retail / speculative positioning -> EUR/USD; (b) cointegration / pairs mean reversion on EUR/USD and GBP/USD.
+- (a) One new source, an FXStreet article on CFTC positioning extremes (entry in research/academic_studies.md): overlapping 12-week returns, 6 euro
+  crowded-short episodes, sample overlaps our locked OOS period. UCLan 55052 (R158) is behind a bot check; not circumvented, not read.
+  (b) Goudvis thesis re-opened, already logged (no EUR/USD pair, no costs). Other hits not opened, not cited.
+- No item added: (a) far below the R090 power floor and no significance test; (b) no EUR/USD evidence. 0 trials used (dev 262, val 9, total 271).
