@@ -10342,3 +10342,15 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) New: Bürgi-Deng-Whelan 2026 (entry in research/academic_studies.md): Kalshi contract pricing only. Goel 2026 re-opened, already logged: no FX result.
   (b) New: Salisu et al. (entry there): energy uncertainty -> exchange rate volatility, not direction. Other hits not opened, not cited.
 - No item added (rule 3: no signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R808 (not an item; no item added)
+- 2026-12-17 R808 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) post-news momentum / reversal in intraday EUR/USD with costs; (b) liquidity state or order flow -> later EUR/USD direction (R232 area).
+- (a) Norges Bank Staff Memo 5/2026 (first 100k of 110k characters) and Stavrakeva-Tang DP18119 (first 100k of 114k) re-opened, already logged:
+  the first has no lagged forecast; the second is in-sample only and needs macro-surprise data not in the repo.
+- (b) New: Cho, Massey (entry in research/academic_studies.md): weekly order-flow rule, return timing not stated, needs signed trades. Cai-Zhang
+  re-opened, already logged: EUR next-quote direction ~60%, but costs remove all profit. Opened, no EUR/USD result seen:
+  [Lampaert 2017](https://core.ac.uk/download/141880604.pdf) (RUB/USD only; first 100k of 190k characters) and
+  [Cenesizoglu-Dionne-Zhou 2014](https://depot.erudit.org/bitstream/003996dd/1/CIRPEE14-26.pdf) (two German stocks; first 100k of 127k).
+  Other hits already logged or not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev with our data). 0 trials used (dev 262, val 9, total 271).

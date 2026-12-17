@@ -4606,3 +4606,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** Kalshi transaction-level data, 2021 launch to April 2025.
 - **Finding:** pricing of Kalshi contracts only; no exchange-rate return result seen.
 - **Relevance:** **Low.** Not evidence for EUR/USD. **Status:** VERIFIED (summary read).
+
+### Cho (undated; sample to Apr 2013), "Forecasting exchange rate returns and transaction costs", Massey University student research report (added 2026-12-17 R808)
+- **Link:** [Massey repository PDF](https://mro.massey.ac.nz/bitstreams/1b347063-aad6-4678-b5e8-fd82bc0638db/download) (opened via web-fetch, stored copy, read in two parts; model-extracted summary).
+- **Design:** 13 currency pairs incl. EUR/USD, Thomson Reuters trades and quotes, Jan 1999 - Apr 2013; Lee-Ready signed order flow; weekly Thursday rule: buy (sell) if the week's order flow is positive (negative).
+- **Finding:** EUR order-flow rule beats buy-and-hold (t 5.03 for the difference). The text seen does not say whether the return is earned in the following week or the same week, so look-ahead cannot be excluded; captioned out-of-sample, but no train/test split seen; return units unclear.
+- **Relevance:** **Low.** Not usable as lagged evidence, and it needs signed trades, which Dukascopy quotes do not contain. **Status:** VERIFIED (summary read; table values not checked by eye).
