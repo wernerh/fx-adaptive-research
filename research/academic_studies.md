@@ -4503,3 +4503,13 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [page](https://www.forex.com/en/news-and-analysis/thanksgiving-market-seasonality-us-dollar-eur-usd-and-gold/) (opened via web-fetch; model-extracted summary).
 - **Finding:** average EUR/USD return +0.05% on the Tuesday before and +0.12% on the Tuesday after Thanksgiving; no sample size, test or cost figure.
 - **Relevance:** **None** for an item (one event per year, 6 on dev; see R300). **Status:** VERIFIED (commentary, not evidence).
+
+### Correa & DeMarco, "Dealer Leverage and Exchange Rates", Fed IFDP 1262, 2019: correction to the R627 entry (added 2026-12-17 R795)
+- **Link:** [Federal Reserve](https://www.federalreserve.gov/econres/ifdp/files/ifdp1262.pdf) (re-opened via web-fetch; model-extracted summary of the first 100k of 102k chars). Supersedes the R627 statement that EUR/USD is "not reported separately".
+- **Finding:** Table 5 does have a USD/EUR row: 1-month lag of the log change in dealer short-term borrowing -> 1-month exchange-rate change, all dealers -0.11 (***), foreign dealers -0.08 (***), domestic not significant. Table layout was garbled in extraction, so the column reading is uncertain; t-stats are in online appendix OA1, not read. Pooled over 23 currencies, the public aggregate series gives -0.094 (t -3.50), R2 0.03 -> 0.06. The foreign/domestic split uses confidential microdata. Pooled rolling-window significance "comes primarily from the 2001-2011 period" and is lost around the 2010-2013 window, before our dev block. OOS R2 (0.14 vs 0.09) is pooled, not EUR-specific. No trading costs seen.
+- **Relevance:** **Low.** Signed, lagged and EUR-specific, but in-sample, monthly and faded before dev (see R795 refill note for the sample-size arithmetic). **Status:** VERIFIED (partial read); EUR out-of-sample result UNVERIFIED.
+
+### Chinn, Ito & co-author, reserve-currency rebalancing paper ("CIM_rebalancing") (added 2026-12-17 R795)
+- **Link:** [Chinn page PDF](https://users.ssc.wisc.edu/~mchinn/CIM_rebalancing.pdf) (opened via web-fetch, stored copy; model-extracted summary; full title and author list not checked).
+- **Design/finding:** quarterly US, Swiss and IMF COFER reserve shares (1997-2020) and an annual panel of about 70 economies, regressed on same-period valuation effects; finds partial rebalancing. No lagged exchange-rate forecast, out-of-sample or cost test.
+- **Relevance:** **None** for an item (describes reserve shares, not later EUR/USD returns). **Status:** VERIFIED (summary read).

@@ -10217,3 +10217,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   bot-blocked, not cited. (d) Tokar-Horvath already logged (R240); arXiv 1407.5254 opened: USD/JPY, EUR/GBP and GBP/CHF only, no
   direction test. Other hits already logged or not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R795 (not an item; no item added)
+- 2026-12-17 R795 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Three standard searches:
+  (a) central-bank reserve rebalancing -> EUR/USD; (b) commodity-index returns -> next-day EUR/USD; (c) dealer leverage -> EUR/USD (re-check of R453, R627).
+- (a) New: Chinn-Ito rebalancing paper (entry in research/academic_studies.md): quarterly reserve shares, no return forecast. (b) Ferraro-Rogoff-Rossi
+  re-opened, already logged: no euro pair tested; family closed by E041/E042 (lesson R095). (c) Correa-DeMarco IFDP 1262 re-opened: R627 was wrong that
+  EUR/USD is not reported separately (correction entry there). Other hits already logged or not opened, not cited.
+- Why (c) is still not an item: monthly horizon gives about 71 dev and 29 val observations, and SPEC 6 needs >= 80 val trades, so it could never be
+  promoted. If the pooled R2 gain (0.03) held for EUR/USD on dev, a one-sided 5% sign-rule test would have power of only about 0.32 (normal approximation,
+  planning figure, not a result). Pooled significance was also lost around 2010-2013, before dev.
+- No item added. 0 trials used (dev 262, val 9, total 271).
