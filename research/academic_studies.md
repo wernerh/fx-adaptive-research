@@ -4652,3 +4652,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - [Iovino & Sitzia 2008](https://mpra.ub.uni-muenchen.de/8661/1/MPRA_paper_8661.pdf): monthly threshold models; euro excluded. **Not relevant.**
 - [Ohira et al. 2001](https://ar5iv.labs.arxiv.org/html/cond-mat/0107074): USD/JPY tick reversal, not enough to cover actual costs. **Low (negative on costs).**
 - [Rechenthin & Street 2013](https://www.biz.uiowa.edu/faculty/nstreet/research/physicaa13.pdf): sign-sequence probabilities, SPY only. **Not relevant.**
+
+### Sources opened in R815 (added 2026-12-17 R815; model-extracted summaries, not checked by eye)
+- [Allayioti & Garratt, ECB Working Paper 3243](https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp3243~a05b1e07b4.en.pdf): herding in survey forecasts of nine USD exchange rates (EUR included), 1-12 month horizons. Tests forecast revisions, not later returns; no trading result; Refinitiv/Datastream data not in pipeline. **Not relevant for a signal.**
+- [Sazuka, Inoue & Scalas, arXiv 0808.0372](https://arxiv.org/pdf/0808.0372): first-passage times and durations, Sony Bank USD/JPY and BTP futures. No EUR/USD, no direction. **Not relevant.**
+- [Varela 2025, NOVA SBE thesis](https://run.unl.pt/bitstream/10362/186159/1/FALL25_47210_Pedro_Varela.pdf): first-passage portfolio optimisation of an 18-currency weekly carry trade. Portfolio rule, no costs, no significance test; not a EUR/USD timing signal. **Low.**
+- [Mattera et al., "A mixed-frequency approach for exchange rates predictions"](https://ese-journals.unisalento.it/index.php/ejasa/article/view/23515): abstract page only; CAD/USD application, no EUR/USD. **Not relevant.**

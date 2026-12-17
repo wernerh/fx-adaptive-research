@@ -10420,3 +10420,16 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Source: backtests/validation_reports/R814_ma_crossover_turnover_synthetic.json (synthetic, no market data, not a trial). The paper reports about
   4 bp a day, so a dev SIGNAL on mid prices could not become a lead. E053 also found the opposite (contrarian) sign positive at the 0.1% scale.
 - Entries for all new sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R815 (not an item; no item added)
+- 2026-12-17 R815 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Six standard searches. Angles with no earlier
+  keyword entry: (a) herding; (b) first-passage / waiting time; (c) MIDAS / mixed frequency; (d) functional time series. Re-checks: same-time-of-day
+  periodicity; forecast combinations.
+- (a) ECB WP 3243 tests herding in survey forecasts, not later returns. (b) Sazuka et al.: USD/JPY durations only; Varela: 18-currency weekly carry
+  portfolio without costs. Sokolovski 2011 (already logged; hourly contrarian reservation-price rule, EUR/USD included) re-opened: break-even costs are
+  below observed costs for every currency, so it cannot become a lead. (c) Mattera et al.: CAD/USD only; other MIDAS hits not opened.
+  (d) Only volatility-curve papers surfaced (2311.18477 already logged).
+- Re-checks: periodicity search returned equity papers only. Costantini et al. 2016 full text now read: monthly data, OOS 2010-2013, 6-12 month horizons,
+  costs not mentioned; too few independent observations for our blocks. Hassanniakalager et al. 2021 unchanged (7,846-rule screen). One IIASA page
+  refused access (bot check) and was not pursued.
+- Entries for new sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
