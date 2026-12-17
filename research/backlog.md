@@ -10198,3 +10198,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   one three-month window, no train/test split. EXFormer re-opened, already logged. (c) New: Ince-Molodtsova 2013 (entry there): quarterly, no EUR/USD.
   Laakkonen-Lanne MPRA 23718 already logged (volatility only). Other hits, including NY Fed Staff Report 581, not opened, not cited as evidence.
 - No item added (rule 3: no signed, lagged EUR/USD evidence usable on dev). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R793 (not an item; no item added)
+- 2026-12-17 R793 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) realized skewness / signed jumps -> next-day EUR/USD (R218, R275); (b) lagged intraday EUR/USD predictability after costs, new 2026 papers.
+- (a) New: Shen-Yao-Li 2016 (entry in research/academic_studies.md): equities only, null on direction. Hambuckers-Ulm ORBi 257214 re-opened, already
+  logged: EUR/USD out-of-sample result is gross of costs, no change. (b) Bošnjak et al. 2026 abstract page (hrcak 347184) opened; full text already
+  logged (hrcak 486449). EXFormer, WRAP 180610 and the Cambridge UIP paper already logged. The redfame 3169 PDF could not be read (two fetches
+  returned no usable text), so it is not cited as evidence. Other hits not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).

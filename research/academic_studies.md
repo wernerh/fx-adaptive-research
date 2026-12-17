@@ -4486,3 +4486,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** quarterly USD rates, real-time vs revised macro data; EMU-country currencies end 1998:Q4, so no EUR/USD.
 - **Finding:** at one quarter, Taylor-rule fundamentals beat a random walk for 8 of 16 currencies with real-time data, 6 of 16 with revised data; no trading or cost result seen.
 - **Relevance:** **Low.** No EUR/USD, quarterly horizon (about 24 dev observations). **Status:** VERIFIED (summary read).
+
+### Shen, Yao & Li, "On the Surprising Explanatory Power of Higher Realized Moments in Practice", arXiv 1604.07969, 2016 (added 2026-12-17 R793)
+- **Link:** [arXiv](https://arxiv.org/pdf/1604.07969) (opened via web-fetch; model-extracted summary).
+- **Design:** day-t realized moments as predictors of day t+1 return and realized variance; IBM 2012 trades, robustness on 50 NYSE stocks; no FX.
+- **Finding:** realized skewness does not forecast next-day IBM returns (significant for 8 of 50 stocks); realized kurtosis forecasts next-day variance. No trading or cost test.
+- **Relevance:** **Low.** Equities only, and a null on direction. **Status:** VERIFIED (summary read).
