@@ -4618,3 +4618,21 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** high-frequency inter-dealer transaction and quote data, EUR and DEM against USD, JPY and CHF; exact sample not on the page.
 - **Finding:** microstructure factors explain bid-ask spreads and volatility; no test of later price direction described.
 - **Relevance:** **Low.** Not evidence that the spread predicts EUR/USD direction. **Status:** landing page only.
+
+### Bakhach, Tsang, Ng & Chinthalapati (undated PDF; data to Jul 2015), "Backlash Algorithm: A trading strategy based on directional change" (added 2026-12-17 R810)
+- **Link:** [University of Greenwich repository PDF](https://gala.gre.ac.uk/id/eprint/19908/7/19908%20CHINTHALAPATI_Backlash_Algorithm_2017.pdf) (opened via web-fetch twice; model-extracted summary).
+- **Design:** EUR/USD 1-minute mid prices, 1 Jan 2013 - 31 Jul 2015; directional-change (DC) threshold 0.1%; seven rolling windows (24 months training, 1 month applied, Jan-Jul 2015). Contrarian: long in a downtrend's overshoot once OSV <= down_ind, short in an uptrend's overshoot once OSV >= up_ind; exit at the next opposite DC confirmation.
+- **Finding (applied months):** long leg +12.66% over 1,919 trades, short leg +25.62% over 2,142 trades. **Transaction costs excluded** (its footnote 1). No EUR/USD significance test. Trained down_ind by month -0.01, -0.08, -0.30, -0.31, -0.35, -0.41, -0.35; up_ind 0.01, 0.09, 0.10, 0.10, 0.11, 0.10, 0.11.
+- **Relevance:** **Medium.** Signed, causal, EUR/USD-specific, out-of-sample, testable on our bars; but gross only and seven months in a EUR downtrend (buy-and-hold -9.2%). Source of B66. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Zhao (undated PDF), "Novel Trading Algorithms augmented by Intrinsic Time and Machine Learning", PhD thesis, University of Essex (added 2026-12-17 R810)
+- **Link:** [Essex repository PDF](https://repository.essex.ac.uk/43797/1/University_of_Essex_PhD_THESIS__QI.pdf) (opened via web-fetch, stored copy, first 200k of 369k characters; model-extracted summary).
+- **Design:** eight pairs, 1-minute mid prices, Jan 2006 - Dec 2014 for the chapter read. DC trend-following and DC counter-trend rules, both closed only at a profit target equal to the threshold.
+- **Finding:** EUR/USD annualised return at the 0.1% threshold: counter-trend 2.53, trend-following 3.02 (units as printed), costs disregarded, no EUR/USD-specific test. Both signs "win", which is what target-only exits without a stop can produce, so this does not settle the sign.
+- **Relevance:** **Low.** Counter-evidence on sign certainty for B66. **Status:** VERIFIED (partial; table values not checked by eye).
+
+### Ye, Serguieva, Chinthalapati & Tsang (undated PDF), "Developing Sustainable Trading Strategies Using Directional Changes with High Frequency Data" (added 2026-12-17 R810)
+- **Link:** [CORE PDF](https://core.ac.uk/download/158172005.pdf) (opened via web-fetch, stored copy; model-extracted summary).
+- **Design:** EUR/USD and GBP/USD bid/ask ticks, Jan 2015 - Jun 2016; ten thresholds 0.01%-0.9%; spread paid, no commission or slippage.
+- **Finding:** Strategy 3 (buy at the ask when an UPTURN is confirmed, i.e. trend-following entry) EUR/USD profit factor 0.93-1.55 across thresholds, 1.08 at 0.1%. No significance test; all thresholds reported; period of each table not labelled.
+- **Relevance:** **Low.** Opposite entry sign to Bakhach et al. **Status:** VERIFIED (summary read; table values not checked by eye).

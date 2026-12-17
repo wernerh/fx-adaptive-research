@@ -10365,3 +10365,43 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b) New: McGroarty et al. 2006 (entry in research/academic_studies.md): explains spreads, does not predict direction. Its DOI page
   redirected and was not read. Other hits already logged or not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev with our data). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R810 (not an item; adds B66 and B66v)
+- 2026-12-17 R810 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches:
+  (a) directional change / intrinsic time -> EUR/USD; (b) transfer entropy / lagged information flow -> EUR/USD direction.
+- (a) **Supersedes the R480 remark "Directional-change family already in backlog":** a keyword check (directional change, intrinsic time,
+  overshoot, Glattfelder, Bakhach) finds no item, study entry or experiment for it, only that remark. Three sources opened, entries in
+  research/academic_studies.md. Bakhach et al. gives a signed, causal EUR/USD rule -> B66.
+- (b) Cai-Zhang and Marsh-Miao re-opened, already logged: costs remove all profit; needs bank order flow. Other hits not opened, not cited.
+- 0 trials used (dev 262, val 9, total 271). B66 counts 1 dev trial when it runs.
+
+### B66: Directional-change overshoot fade, 0.1% threshold, EUR/USD (signal test, dev) · `ready` (Added 2026-12-17 R810 refill; 1 dev trial when it runs)
+- **Mechanism [PUB, weak]:** Bakhach et al. (research/academic_studies.md): after a 0.1% reversal is confirmed and price overshoots further,
+  fade the overshoot until the next opposite 0.1% confirmation. Reading: liquidity provision against short-run order-flow pressure.
+  **Sign fixed now: contrarian.** Weak basis: gross of costs, seven months, no EUR/USD significance test; Ye et al. and one Zhao rule
+  use the opposite (trend) entry, so the sign is not settled in the literature.
+- **DC state machine (fixed now):** 1-minute mid closes, theta = 0.001, run from the first dev bar (2015-01-01). In an uptrend track the
+  highest close Pmax; a downturn is confirmed at the first close <= Pmax x (1 - theta). In a downtrend track the lowest close Pmin; an upturn
+  is confirmed at the first close >= Pmin x (1 + theta). Initial direction = whichever confirmation comes first.
+  PDCC = Pmax x (1 - theta) in the downtrend that follows, Pmin x (1 + theta) in the uptrend. OSV = ((close - PDCC) / PDCC) / theta.
+- **Signal (fixed now, no fitting):** long at the first close in a downtrend with OSV <= -0.31; short at the first close in an uptrend with
+  OSV >= +0.10; the confirmation bar counts. At most one entry per trend. The levels are the medians of the paper's seven trained EUR/USD values.
+- **Trade (fixed now):** entry = open of the first bar at or after signal bar t + 1 min (<= t + 5 min); exit = open of the first bar at or after
+  the opposite confirmation bar + 1 min. No stop, target or time limit (as in the paper); trades may span the roll or a weekend. Skipped and
+  counted: entry NY time in [16:30, 18:30); entry spread > 2.0 pips; trend already reversed at entry; no exit by the end of dev; overlap.
+- **Test sample:** entries 2015-08-01..2020-12-31. Jan-Jul 2015 is the paper's own applied period, so it is warm-up only and reported separately.
+- **Decision rule (draft, = E047 rule):** < 300 trades -> NONE. SIGNAL if mean signed mid return > 1.0 pip per trade AND date-cluster bootstrap
+  95% CI lower > 0 (resample NY entry trading dates, 2000 draws, seed 0) AND one-sided t p < 0.05 (1 trial). WEAK if mean > 0 and (CI lower > 0
+  or p < 0.05); else NONE. A SIGNAL earns B66v.
+- **Power and cost note:** the paper's gross total is 38.28% over 4,061 trades, about 0.94 bp per trade (simple division, ignores
+  compounding), so roughly 1 pip: right at the bar, and SPEC 4 costs would take a large part of it. Thousands of dev trades are expected, so
+  the CI should be narrow and the test informative either way. Low prior for a tradable edge.
+- **Descriptive (not in rule):** long and short legs; Jan-Jul 2015; by year; hold-time distribution; share of trades spanning a weekend and mean
+  without them; worst trade and drawdown (no stop); entry at the confirmation bar without the OSV filter; SPEC 4 net and costs x1.5 and x2.
+- **Tests needed:** state machine on a hand-made path; no look-ahead (truncating later bars leaves earlier signals unchanged); no edge on a random walk.
+- **Data:** EUR/USD 1-minute bid/ask bars already in the pipeline; no new source. No DC statistic has been computed in this repo.
+- **Stop rule:** NONE or WEAK closes the family on dev: no re-test with other thresholds, OSV levels, exits, one leg or the trend sign.
+
+### B66v: Directional-change overshoot fade, val confirmation (signal test, val only) · `parked` (Added 2026-12-17 R810; earned only if B66 returns SIGNAL on dev; 1 val trial when it runs)
+- Same code, parameters, exclusions and decision rule as B66, entries 2021-01-21..2023-06-30, state machine started at the first val bar.
+- Lead check: B66 and B66v both SIGNAL, and mean net > 0 at SPEC 4 costs and at x1.5 on both blocks. OOS stays locked.
