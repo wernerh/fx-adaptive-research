@@ -4565,3 +4565,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** as in the R074 entry; re-opened via web-fetch (stored copy, first 100k of 105k characters, model-extracted summary, two reads).
 - **EUR rows, 1999-2023:** Fama slope overnight +1.83 (t 2.57), intraday -2.09 (t -2.04); unconditional spot mean overnight -1.71 bp (t -3.59), intraday +2.03 bp (t 3.44) (Table A-II). Mid quotes; no cost analysis or out-of-sample test seen.
 - **Relevance:** unchanged (see R074 refill note): dev and most of val are already seen for these hours, so only the locked OOS block is clean. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Ben Omrane & Van Oppens (2004), "The Predictive Success and Profitability of Chart Patterns in the Euro/Dollar Foreign Exchange Market", CORE DP 2004/35 (added 2026-12-17 R804)
+- **Link:** [UCLouvain PDF](https://research.dial.uclouvain.be/bitstreams/b4472704-16de-4786-8a0d-5a575d0b4e11/download) (opened via web-fetch, stored copy; model-extracted summary).
+- **Design:** EUR/USD 5-minute mid quotes, 15 May - 14 Nov 2001; 12 chart patterns (head-and-shoulders, double/triple tops and bottoms, rectangles, broadening, triangles), kernel-smoothed extrema, Monte Carlo against 100 simulated series.
+- **Finding:** more than half of the patterns "predict" the target move, but only double tops and double bottoms have significant profit, 1 to 3 bp gross. No net-of-cost figures; the paper puts the spread at 3-5 bp and concludes the rules "seem unprofitable". No out-of-sample test seen.
+- **Relevance:** **Negative evidence** for intraday chart patterns on EUR/USD. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Menzio, Paris & Fersini (2024), FinNLP: PDF read (added 2026-12-17 R804; supplements the R529 entry above)
+- **Link:** [ACL Anthology PDF](https://aclanthology.org/2024.finnlp-1.10.pdf) (opened via web-fetch, stored copy; model-extracted summary).
+- **Finding:** daily USD/EUR 1999-2023; sentiment of FOMC *minutes* Granger-causes the daily change at lags 1-4 (p 0.002 to 0.039 for one specification, many tried, no multiple-testing correction). Speeches show no relevant correlation. In-sample only, no costs.
+- **Relevance:** **Low.** About 8 minutes releases a year, so about 48 dev events; below the R090 power floor. **Status:** VERIFIED (summary read; table values not checked by eye).

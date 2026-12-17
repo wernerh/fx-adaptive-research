@@ -10307,3 +10307,12 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   stays off the backlog for the R074 reason (dev and most of val already seen; only locked OOS is clean).
 - Other hits already logged or not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence testable on unseen dev/val data). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R804 (not an item; no item added)
+- 2026-12-17 R804 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) intraday chart patterns on EUR/USD (R189); (b) central bank speech tone -> next-day EUR/USD (R784).
+- (a) New: Ben Omrane-Van Oppens 2004 (entry in research/academic_studies.md): 5-minute EUR/USD, 2001; significant profit only for double
+  tops/bottoms, 1-3 bp gross, which the authors judge unprofitable against a 3-5 bp spread. (b) Menzio-Paris-Fersini PDF read for the first time
+  (supplement there): speeches null; minutes in-sample only, about 48 dev events. IIMB WP 640 opened (first 100k of 143k characters): stock
+  indices only, no EUR/USD seen; not evidence. Other hits already logged or not opened, not cited.
+- No item added: (a) is gross-positive but judged unprofitable by its authors, (b) fails the R090 power floor. 0 trials used (dev 262, val 9, total 271).
