@@ -10316,3 +10316,14 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (supplement there): speeches null; minutes in-sample only, about 48 dev events. IIMB WP 640 opened (first 100k of 143k characters): stock
   indices only, no EUR/USD seen; not evidence. Other hits already logged or not opened, not cited.
 - No item added: (a) is gross-positive but judged unprofitable by its authors, (b) fails the R090 power floor. 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R805 (not an item; no item added)
+- 2026-12-17 R805 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Two standard searches, both re-checks:
+  (a) US tax dates / Treasury cash drains -> EUR/USD (R147, R272, R369); (b) leveraged / currency-hedged fund rebalancing -> EUR/USD (R483).
+- (a) No tax-date FX study found. The search returned the full Della Corte-Fu paper (only its summary was logged, R633): supplement in
+  research/academic_studies.md. The Bundesbank January 2026 page is already logged; this time it returned no text.
+- (b) Opened [Tsalikis-Papadopoulos 2018](https://businessperspectives.org/images/pdf/applications/publishing/templates/article/assets/10375/imfi_2018_02_Tsalikis.pdf)
+  and [Guasoni-Mayerhofer 2023](https://cris.unibo.it/retrieve/98d74792-09db-4cf6-9cc2-09c32bcef336/QF_2023.pdf) (model-extracted summaries):
+  fund tracking only, no currency-return result. Other hits already logged or not opened, not cited.
+- No item added: the presidential signal changes once inside dev; tax dates and fund rebalancing have no signed EUR/USD evidence.
+  0 trials used (dev 262, val 9, total 271).

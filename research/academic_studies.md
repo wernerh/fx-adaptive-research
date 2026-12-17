@@ -4576,3 +4576,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Link:** [ACL Anthology PDF](https://aclanthology.org/2024.finnlp-1.10.pdf) (opened via web-fetch, stored copy; model-extracted summary).
 - **Finding:** daily USD/EUR 1999-2023; sentiment of FOMC *minutes* Granger-causes the daily change at lags 1-4 (p 0.002 to 0.039 for one specification, many tried, no multiple-testing correction). Speeches show no relevant correlation. In-sample only, no costs.
 - **Relevance:** **Low.** About 8 minutes releases a year, so about 48 dev events; below the R090 power floor. **Status:** VERIFIED (summary read; table values not checked by eye).
+
+### Della Corte & Fu (Dec 2020 draft), "Presidential Cycles and Exchange Rates": paper read (added 2026-12-17 R805; supplements the R633 entry above)
+- **Link:** [AEA 2021 conference PDF](https://aeaweb.org/conference/2021/preliminary/paper/RHfSAy7e) (opened via web-fetch, stored copy, first 100k of 113k characters; model-extracted summary).
+- **Design:** monthly spot rates of 25 currencies against USD, Oct 1983 - Oct 2020; next-month return on a Democratic-presidency dummy.
+- **Finding:** pooled slope -5.93 (SE 2.66), about % a year: USD rises under Democrats. EUR row is descriptive only (Table 1): -4.80% a year Democratic, +3.86% Republican; no separate EUR test. No out-of-sample test or transaction costs seen.
+- **Relevance:** **Low.** The signal changes once inside dev (Jan 2017), so it cannot be separated from a slow trend. **Status:** VERIFIED (summary read; table values not checked by eye).
