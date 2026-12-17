@@ -1,0 +1,23 @@
+{
+  "experiment_id": "E053",
+  "date": "2026-12-17",
+  "instrument": "EURUSD",
+  "hypothesis": "B66: signed EUR/USD mid return > 1 pip per trade when fading a 0.1% directional-change overshoot (long in a downtrend at OSV <= -0.31, short in an uptrend at OSV >= +0.10; 1-min mid closes), entry next bar open, exit at the next opposite 0.1% confirmation, entries 2015-08-01..2020-12-31, dev (Bakhach et al., Backlash Algorithm)",
+  "blocks_used": [
+    "dev"
+  ],
+  "oos_touched": false,
+  "parent_experiment": null,
+  "variable_changed": "new family: directional-change (event-time) overshoot fade with opposite-confirmation exit; entry exclusions, statistics and rule from E045/E047-E049",
+  "decision_rule": "< 300 trades -> NONE; SIGNAL if mean signed > 1.0 pip AND entry-NY-trading-date cluster bootstrap (2000 draws, seed 0) 95% CI lower > 0 AND one-sided t p < 0.05 (1 trial); WEAK if mean > 0 and (CI lower > 0 or p < 0.05); else NONE",
+  "n_trials": 1,
+  "status": "preregistered",
+  "command": "python scripts/run_e053_dc_overshoot.py | tee backtests/validation_reports/E053_results.txt",
+  "preregistered_in": "R811",
+  "next_experiment": "B66v (val) only if SIGNAL; otherwise B66 closed, B66v closed unearned",
+  "outputs": [
+    "backtests/validation_reports/E053_results.json",
+    "backtests/validation_reports/E053_results.txt",
+    "backtests/validation_reports/E053_trades.csv"
+  ]
+}
