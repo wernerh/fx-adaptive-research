@@ -10207,3 +10207,13 @@ Trial count so far on dev: **262** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   logged (hrcak 486449). EXFormer, WRAP 180610 and the Cambridge UIP paper already logged. The redfame 3169 PDF could not be read (two fetches
   returned no usable text), so it is not cited as evidence. Other hits not opened, not cited.
 - No item added (rule 3: no new signed, lagged EUR/USD evidence). 0 trials used (dev 262, val 9, total 271).
+
+### Refill note R794 (not an item; no item added)
+- 2026-12-17 R794 refill pass (no ready item, no run queued; last run 44712462069 recorded as E052). Four searches (one extended), all re-checks:
+  (a) public-holiday effects; (b) daylight-saving-time changes; (c) volatility-conditioned EUR/USD predictability after costs;
+  (d) permutation entropy / Benford inefficiency measures -> EUR/USD direction.
+- (a) New: forex.com Thanksgiving page (entry in research/academic_studies.md): 6 dev events, no test. (b) Nower 2024 already logged (R114): pooled,
+  no EUR/USD result. (c) New: Li-Qiao-Wang 2026 (entry there): horizons beyond three months, no EUR/USD result seen. IIASA 12332 again
+  bot-blocked, not cited. (d) Tokar-Horvath already logged (R240); arXiv 1407.5254 opened: USD/JPY, EUR/GBP and GBP/CHF only, no
+  direction test. Other hits already logged or not opened, not cited.
+- No item added (rule 3: no new signed, lagged EUR/USD evidence testable on dev). 0 trials used (dev 262, val 9, total 271).

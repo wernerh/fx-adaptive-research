@@ -4492,3 +4492,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - **Design:** day-t realized moments as predictors of day t+1 return and realized variance; IBM 2012 trades, robustness on 50 NYSE stocks; no FX.
 - **Finding:** realized skewness does not forecast next-day IBM returns (significant for 8 of 50 stocks); realized kurtosis forecasts next-day variance. No trading or cost test.
 - **Relevance:** **Low.** Equities only, and a null on direction. **Status:** VERIFIED (summary read).
+
+### Li, Qiao & Wang, "Global currency volatility risk and currency return predictability", Journal of Empirical Finance 88, 101740, 2026 (added 2026-12-17 R794)
+- **Link:** [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0927539826000551) (abstract page opened via web-fetch; model-extracted summary; full text not read).
+- **Design:** average option-implied (GCIV) or realized (GCRV) volatility of 17 currencies vs USD as predictor of currency returns; Jan 2000 - Dec 2024, horizons 1-12 months.
+- **Finding:** positive predictability, mainly beyond three months; out-of-sample R2 3.00-6.84% (GCIV) and 3.53-10.06% (GCRV). No cost test and no EUR/USD result seen on the page.
+- **Relevance:** **Low.** Horizons beyond three months give about 24 non-overlapping dev observations. **Status:** VERIFIED (abstract page only).
+
+### forex.com, "Thanksgiving Market Seasonality: US Dollar, EUR/USD and Gold" (added 2026-12-17 R794; broker page, not a study)
+- **Link:** [page](https://www.forex.com/en/news-and-analysis/thanksgiving-market-seasonality-us-dollar-eur-usd-and-gold/) (opened via web-fetch; model-extracted summary).
+- **Finding:** average EUR/USD return +0.05% on the Tuesday before and +0.12% on the Tuesday after Thanksgiving; no sample size, test or cost figure.
+- **Relevance:** **None** for an item (one event per year, 6 on dev; see R300). **Status:** VERIFIED (commentary, not evidence).
