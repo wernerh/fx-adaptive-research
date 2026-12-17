@@ -11,13 +11,37 @@
   "variable_changed": "new family: directional-change (event-time) overshoot fade with opposite-confirmation exit; entry exclusions, statistics and rule from E045/E047-E049",
   "decision_rule": "< 300 trades -> NONE; SIGNAL if mean signed > 1.0 pip AND entry-NY-trading-date cluster bootstrap (2000 draws, seed 0) 95% CI lower > 0 AND one-sided t p < 0.05 (1 trial); WEAK if mean > 0 and (CI lower > 0 or p < 0.05); else NONE",
   "n_trials": 1,
-  "status": "preregistered",
+  "status": "complete",
   "command": "python scripts/run_e053_dc_overshoot.py | tee backtests/validation_reports/E053_results.txt",
   "preregistered_in": "R811",
-  "next_experiment": "B66v (val) only if SIGNAL; otherwise B66 closed, B66v closed unearned",
+  "next_experiment": "none (B66 closed WEAK, B66v closed unearned); backlog refill next",
   "outputs": [
     "backtests/validation_reports/E053_results.json",
     "backtests/validation_reports/E053_results.txt",
     "backtests/validation_reports/E053_trades.csv"
-  ]
+  ],
+  "result": {
+    "decision": "WEAK",
+    "run_id": 50150494725,
+    "failed_run_before_any_result": 50139002963,
+    "outputs_commit": "2f58da6",
+    "n": 16594,
+    "n_dates": 1408,
+    "mean_pips": 0.605,
+    "median_pips": 4.75,
+    "sd_pips": 13.973,
+    "hit_rate": 0.6474,
+    "t_stat": 5.578,
+    "t_p_one_sided": 0.0,
+    "mean_ci95_date_cluster_boot": [
+      0.404,
+      0.797
+    ],
+    "net_bidask_pips": 0.293,
+    "net_spec4_pips": 0.093,
+    "net_costs_x1_5_pips": -0.163,
+    "net_costs_x2_pips": -0.419,
+    "lead": false
+  },
+  "recorded_in": "R813"
 }

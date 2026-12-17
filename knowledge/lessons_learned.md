@@ -494,3 +494,13 @@ Process and methodology lessons. Use templates/lessons_learned_template.md for e
 - **Lesson:** after a gap between batches the cache may be gone and the source may refuse a re-download. The only known stored copy is
   the E001 artifact, which expires 2027-02-05. A 403 stays a stop (R024).
 - **Action:** batches restore that artifact and verify it against the recorded quality report. A durable copy is needed before it expires.
+### 2026-12-17 R813: fading 0.1% directional changes is positive gross but too small for costs (E053)
+- **Context:** E053 (B66), fade of a 0.1% directional-change overshoot, exit at the opposite confirmation, dev entries
+  2015-08-01..2020-12-31, 1 trial (Bakhach et al., results published gross of costs).
+- **Observation:** WEAK (n 16594, +0.605 pips, date-cluster CI (0.404, 0.797), t 5.578). SPEC 4 net +0.093, costs x1.5 -0.163. Positive mean
+  in all six years and both legs (descriptive).
+- **Evidence label:** [EXP]
+- **Lesson:** with thousands of trades, a tiny t-test p is easy to reach; the 1-pip bar and the x1.5 cost check decide. A high-turnover rule
+  published gross of costs near 1 bp per trade should be expected to fail on costs. The hit rate (0.6474) comes from the exit shape.
+- **Action:** B66 closed WEAK (rejected_hypotheses.md); B66v closed unearned. No re-test with other thresholds, OSV levels, exits, one leg,
+  weekend exclusion or the trend sign. Next: backlog refill.
