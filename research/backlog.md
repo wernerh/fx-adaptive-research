@@ -10566,3 +10566,13 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Cai-Zhang (a, already logged). **Not added:** tick-level quote direction, unprofitable at 0.5 bp per trade in all but one roughly
   break-even model, and below our 1-minute bar resolution.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R830 (not an item; no item added)
+- 2026-12-18 R830 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Five standard searches:
+  (a) genetic-programming rules; (b) corporate bond issuance / reverse Yankee flows; (c) breakeven inflation and natural gas; (d) market / volume profile;
+  (e) reinforcement learning and hidden Markov models.
+- (a) No excess return after realistic costs in the papers opened. (b) The ECB box makes no exchange-rate forecast. (c) No EUR/USD result. (d) Mainly vendor and
+  TradingView pages, not opened. (e) No EUR/USD trading rule. Warwick WP 99-89 not read (fetch needs a permission nobody was there to give).
+- Closest candidate: Repkine 2008 daily chart templates (d, already logged). **Not added:** 40- to 120-day holds leave too few independent observations,
+  costs are not mentioned, and the author finds no strategy robust across pairs or horizons.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
