@@ -10541,3 +10541,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Correa-DeMarco dealer leverage (b, already logged R627 / R795). **Not added:** the signal is monthly, so dev and val hold too few
   observations (R795). Re-cutting it to weekly would be our own variant, not the published test.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R827 (not an item; no item added)
+- 2026-12-18 R827 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) lagged sovereign CDS changes; (b) FX volume and return reversal; (c) equity fund / ETF flows; (d) turn-of-the-month effect.
+- (a) City 16863 is behind a bot check (not circumvented, not read). (b) Pooled result only; that family was tested in E033. (d) No signed EUR/USD effect in
+  the two papers opened; the Strathclyde thesis failed to load and Emerald MF-06-2024-0430 is behind a bot check (neither read).
+- Closest candidate: Weng-Grover ETF inflows (c, already logged R686). **Not added:** about 2 bp a day gross per one-SD shock, below what our dev sample can detect
+  (compare E052), no published costs or sample in the reports read, and it needs ETF flow data we do not have.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).

@@ -4757,3 +4757,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - [Caporale & Gil-Alana 2013, WP 13-09](https://core.ac.uk/download/13641663.pdf): USD/GBP intraday long memory over about a day and a half in 2010. No trading rule. **Not relevant.**
 - [Caporale, Gil-Alana & Poza 2019](https://bura.brunel.ac.uk/bitstream/2438/19509/5/FullText.pdf): high-low range persistence of European stock indices. No EUR/USD, no rule. **Not relevant.**
 - [Campa & Chang, NBER WP 5974](https://www.nber.org/papers/w5974) (record page only): option-implied correlation forecasts realised correlation, mark and yen pairs, 1989-1995. No return direction. **Not relevant.**
+
+### Sources opened in R827 (added 2026-12-18 R827; model-extracted summaries, not checked by eye)
+- [Cespa, Gargano, Riddiough & Sarno, Norges Bank copy](https://www.norges-bank.no/contentassets/619c8b75e1ed4ba691e8ad6a006855e6/21-sarno-the-value-of-volume-in-exchange-rates.pdf) (already logged, re-opened, first 100k of ~142k characters): volume-conditioned reversal, pooled over 31 pairs, CLS volume Nov 2011 to Dec 2016. No EUR/USD coefficient in the part read. Family tested in E033. **Low.**
+- [Financial Advisor on Weng & Grover (Deutsche Bank, 2017)](https://www.fa-mag.com/news/etfs-as-predictors-of-currency-returns-32802.html) (second press report of a source logged in R686): a one-SD ETF equity inflow precedes a ~2 bp euro rise against the dollar the next day. No sample, costs or out-of-sample test given. Needs ETF flow data. **Low.**
+- [Cellini & Cuccia 2014](https://ideas.repec.org/a/taf/apfiec/v24y2014i3p161-174.html) (already logged R251, abstract page re-opened): EUR/USD month effects 1999-2012; the abstract states no signs, sizes or costs. **Low.**
+- [Dumitriu, Nistor & Stefanescu 2009, MPRA 41743](https://mpra.ub.uni-muenchen.de/41743/1/MPRA_paper_41743.pdf): monthly effects in leu rates only, in-sample, no costs. No EUR/USD result. **Not relevant.**
