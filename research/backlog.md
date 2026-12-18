@@ -10625,3 +10625,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: LeBaron 1994 150-day moving-average rule (a). **Not added:** DEM/USD 1979-1992, no held-out period, and a slow daily trend position like E019 and E050,
   both NONE on dev. Testing another lookback now would be a re-tuned variant, with few independent positions.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R837 (not an item; no item added)
+- 2026-12-18 R837 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Five standard searches:
+  (a) lunar / geomagnetic effects; (b) dividend season and the euro; (c) Fibonacci / topological methods; (d) opening-range breakout; (e) log-periodic bubble models.
+- (a) Weekly classifier with no signed rule or costs. (b) Equity evidence only beyond the logged Zheng 2023. (d) No currency named on the abstract page read. (e) No EUR/USD forecast in the paper opened.
+- Closest candidate: Loginov-Heywood genetic programming with Fibonacci/pivot stops (c). **Not added:** evolved rules rather than a fixed signed rule, costs not stated in the
+  summary, and its own later results fail (median loss in 2012 and, with unchanged parameters, in 2013).
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
