@@ -10601,3 +10601,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Vanstone EUR/USD 1-minute long rule (d). **Not added:** the entry (price above its one-week low) is true almost all the time, so it is close to always
   long with constant turnover; no profit or cost figures were readable; the E053 lesson on high-turnover rules applies. This is a judgement, not a test result.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R834 (not an item; no item added)
+- 2026-12-18 R834 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Five searches (four standard, one extended):
+  (a) sovereign rating changes; (b) carbon allowance prices; (c) 52-week-high anchoring; (d) recent intraday predictability (extended); (e) venue outages / circuit breakers.
+- (a) Volatility only. (b) No exchange-rate result in the thesis opened. (c) Monthly cross-sectional portfolios. (e) Mainly news on single outages; none opened.
+- Closest candidate: Enkhbayar-Ślepaczuk machine-learning signals (d). **Not added:** refitted models with no fixed signed rule, no EUR/USD mean return
+  significantly above buy-and-hold, and the published test sample spans our val and locked OOS dates.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
