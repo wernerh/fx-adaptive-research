@@ -10454,3 +10454,13 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (f) Hits were mainly the overnight-drift and fixing papers; not opened.
 - Closest candidate: none. No source opened gives a signed, lagged EUR/USD rule with a published effect above the 1-pip bar.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R818 (not an item; no item added)
+- 2026-12-18 R818 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four searches (three standard, one extended):
+  (a) large language model / news signals; (b) graph neural networks; (c) change-point / CUSUM rules; (d) recent intraday EUR/USD predictability.
+- (a) One paper reports forecast errors only; the GDELT paper is unchanged from R166 (no fixed rule, timestamps unexplained). (b) Cross-currency
+  portfolio without costs, no EUR/USD result. (c) The paper opened trades the DAX only; other hits not opened. (d) ECB inter-meeting remarks: no
+  significant return drift. An unreviewed replication finds no fix reversal; its 2021-2026 sample overlaps our locked OOS dates, so it must not
+  inform item selection.
+- Closest candidate: none. No source opened gives a signed, lagged, fixed EUR/USD rule with a credible effect above the 1-pip bar.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
