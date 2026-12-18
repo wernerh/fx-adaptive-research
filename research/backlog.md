@@ -10576,3 +10576,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Repkine 2008 daily chart templates (d, already logged). **Not added:** 40- to 120-day holds leave too few independent observations,
   costs are not mentioned, and the author finds no strategy robust across pairs or horizons.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R831 (not an item; no item added)
+- 2026-12-18 R831 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) FX scaling laws / overshoot rules; (b) commercial paper and dollar funding liquidity; (c) support vector machines / fuzzy rules; (d) news sentiment -> EUR/USD.
+- (a) The scaling-law paper is descriptive. (b) Monthly, in-sample. (c) Rules fitted in-sample, small out-of-sample returns. (d) Monthly cross-section or option volatility, no EUR/USD direction rule.
+- Closest candidate: Voicu 2012 countertrend overshoot rule (a). **Not added:** same family as B66/E053, which was WEAK on dev and negative at costs x1.5;
+  it adds to losing positions and reports no separate out-of-sample result. Testing it now would be a re-tuned variant of E053.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
