@@ -10633,3 +10633,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Loginov-Heywood genetic programming with Fibonacci/pivot stops (c). **Not added:** evolved rules rather than a fixed signed rule, costs not stated in the
   summary, and its own later results fail (median loss in 2012 and, with unchanged parameters, in 2013).
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R838 (not an item; no item added)
+- 2026-12-18 R838 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) copula pairs trading; (b) terror attacks / earthquakes; (c) jumps and cojumps across stocks, bonds and currencies; (d) retail herding and order flow.
+- (a) Stocks and crypto only. (c) Emerging-market currencies, US Treasuries, or same-interval links only. (d) Herding measured, not used to forecast; order-flow data are proprietary.
+- Closest candidate: short EUR/USD after Eurozone terror attacks (b, Markoulis 2021, already logged R655). **Not added:** average EUR/USD move about -0.14% to -0.18% over days 0-2,
+  which includes the attack day itself; no test of returns after that or of costs; 63 event days over 2000-2017 leave few on dev, likely below the R090 power floor (not counted).
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
