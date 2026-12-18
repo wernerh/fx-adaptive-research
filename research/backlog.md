@@ -10475,3 +10475,13 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: the interest-differential skewness model in (c), about 1.2 bp a day gross. Not added: near the 1-pip bar, undetectable on our
   dev sample (lesson R309), and the better of two reported variants.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R820 (not an item; no item added)
+- 2026-12-18 R820 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Five standard searches:
+  (a) log-periodic bubble detection; (b) quantile autoregression of intraday returns; (c) volatility-managed currency positions;
+  (d) equity index rebalancing / futures-roll currency demand; (e) lagged intraday return autocorrelation net of costs.
+- (a) The thesis opened covers equities and Bitcoin only. (b) See the closest candidate. (c) Monthly cross-sectional portfolios, no EUR/USD rule.
+  (d) Hits were mainly fixing and month-end papers; none opened. (e) The two hits opened were already logged; nothing new.
+- Closest candidate: Kuck-Maderitsch 2019 (b), continuation after extreme and reversal after moderate EUR/USD moves. **Not added:** only the
+  abstract was read; it gives no effect size, frequency, threshold or costs, so a rule would be our own invention. Full text could be sought later.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
