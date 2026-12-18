@@ -10617,3 +10617,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: drift before expected rate changes (a, same study already logged as Borisenko-Pozdeev). **Not added:** no EUR/USD estimate, needs overnight index swap
   data we do not have, and the few rate changes on dev fall below the R090 power floor.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R836 (not an item; no item added)
+- 2026-12-18 R836 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) volatility-conditioned autocorrelation / LeBaron rules; (b) corporate credit spreads; (c) repo specialness / collateral scarcity; (d) echo state networks / conformal prediction.
+- (a) One fixed signed rule, see below. (b) Monthly portfolios or bond returns only. (c) Bond yields only. (d) US stocks only.
+- Closest candidate: LeBaron 1994 150-day moving-average rule (a). **Not added:** DEM/USD 1979-1992, no held-out period, and a slow daily trend position like E019 and E050,
+  both NONE on dev. Testing another lookback now would be a re-tuned variant, with few independent positions.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
