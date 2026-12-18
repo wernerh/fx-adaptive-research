@@ -10443,3 +10443,14 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b) Caporale-Plastun: same hypotheses as E021 / E028 / E029, none SIGNAL. (c) No significance test in the two papers with full details; one has no cost
   model, the other covers 2024-2025 only, outside dev and val. (d) Results were mainly St. Louis Fed technical-rule papers; not opened.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R817 (not an item; no item added)
+- 2026-12-18 R817 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Six standard searches: (a) network momentum;
+  (b) reinforcement learning; (c) cross-rate / dollar-factor mean reversion; (d) range contraction and squeeze breakouts; (e) trade durations;
+  (f) evening low-liquidity reversal.
+- (a) Portfolio rule on 64 futures, no euro-only result. (b) The one EUR/USD-only study reports no profitable configuration on unseen data; the others
+  trade other pairs or report portfolios. (c) No signed EUR/USD rule in the paper opened; other hits not opened. (d) Hits were mostly chart-tool and
+  blog pages; the one thesis opened is a daily trend rule (family of E019, NONE). (e) No direction, or negative at 0.5 bp per trade.
+  (f) Hits were mainly the overnight-drift and fixing papers; not opened.
+- Closest candidate: none. No source opened gives a signed, lagged EUR/USD rule with a published effect above the 1-pip bar.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
