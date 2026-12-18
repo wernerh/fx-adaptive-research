@@ -10533,3 +10533,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   logged; none opened. That mechanism was tested in E018 (NONE).
 - Closest candidate: Nolte-Nolte retail order flow (b). **Not added:** needs OANDA order data we do not have, covers eight months of 2003-2004, and has no cost test.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R826 (not an item; no item added)
+- 2026-12-18 R826 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) futures speculator positioning (COT); (b) dealer inventory / leverage; (c) fractional integration and long memory; (d) option-implied correlation.
+- (a) Positions follow the exchange rate rather than lead it. (c) No EUR/USD rule in the two papers opened. (d) Forecasts correlation, not direction.
+- Closest candidate: Correa-DeMarco dealer leverage (b, already logged R627 / R795). **Not added:** the signal is monthly, so dev and val hold too few
+  observations (R795). Re-cutting it to weekly would be our own variant, not the published test.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
