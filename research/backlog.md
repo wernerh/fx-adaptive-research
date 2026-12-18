@@ -10506,3 +10506,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   June 2024 and so overlaps our locked OOS dates, and the highlighted hours are its best performers with no held-out or
   significance test. Fixed hours were already scanned on dev in E009.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R823 (not an item; no item added)
+- 2026-12-18 R823 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) limit-order-book imbalance; (b) price drift before US macro releases; (c) intraday head-and-shoulders / chart patterns; (d) rough volatility and tail risk.
+- (a) Hits were mainly crypto and non-FX; none opened (our data have no order book). (b) S&P 500 and Treasury futures only; the drift follows the surprise,
+  which is unknown before release. (d) S&P 500 volatility forecasts only.
+- Closest candidate: Ben Omrane-Van Oppens 2004 (c, already logged), 5-minute EUR/USD chart patterns. **Not added:** only double tops / bottoms are significant,
+  at 1-3 bp a trade on six months of 2001, which the authors judge too small for their own 3-5 bp cost estimate.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
