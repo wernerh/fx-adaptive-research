@@ -10495,3 +10495,14 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   about sovereign CDS. (d) No hit opened.
 - Closest candidate: still Kuck-Maderitsch 2019. **Not added:** no effect size, threshold or costs available, so a rule would be our own invention.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R822 (not an item; no item added)
+- 2026-12-18 R822 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) first / last half-hour momentum in currencies; (b) evolutionary algorithms and echo state networks; (c) signed semivariance and jumps;
+  (d) take-profit / stop-loss exit rules.
+- (a) One new paper opened (rouble/dollar only); most other hits were already logged. (b) Bitcoin only, a pooled weekly vote, or no gain on EUR/USD.
+  (c) Volatility forecasts or a cross-sectional portfolio, not EUR/USD direction. (d) See the closest candidate.
+- Closest candidate: the eScholarship dissertation in (d), a fixed-hour EUR/USD buy with model-based exits. **Not added:** its sample runs to
+  June 2024 and so overlaps our locked OOS dates, and the highlighted hours are its best performers with no held-out or
+  significance test. Fixed hours were already scanned on dev in E009.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
