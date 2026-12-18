@@ -10433,3 +10433,13 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   costs not mentioned; too few independent observations for our blocks. Hassanniakalager et al. 2021 unchanged (7,846-rule screen). One IIASA page
   refused access (bot check) and was not pursued.
 - Entries for new sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R816 (not an item; no item added)
+- 2026-12-18 R816 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches: (a) motif / pattern
+  matching; (b) extreme returns and tail events; (c) visibility graph and support vector machines; (d) adaptive markets / time-varying predictability.
+- (a) Closest candidate: fade the last hourly return, held one hour (s10844-017-0445-8: EUR/USD held-out t 4.02, costs not mentioned). **Not added.**
+  The published gross effect is about 0.34 bp per hour (simple division, assuming its cumulative return is in percent), far below the fixed
+  1-pip bar, so even a full replication could not return SIGNAL. Larger-move variants would be our own invention, not published evidence.
+- (b) Caporale-Plastun: same hypotheses as E021 / E028 / E029, none SIGNAL. (c) No significance test in the two papers with full details; one has no cost
+  model, the other covers 2024-2025 only, outside dev and val. (d) Results were mainly St. Louis Fed technical-rule papers; not opened.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
