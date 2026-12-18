@@ -10485,3 +10485,13 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Kuck-Maderitsch 2019 (b), continuation after extreme and reversal after moderate EUR/USD moves. **Not added:** only the
   abstract was read; it gives no effect size, frequency, threshold or costs, so a rule would be our own invention. Full text could be sought later.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R821 (not an item; no item added)
+- 2026-12-18 R821 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) full text of Kuck-Maderitsch 2019 (R820 follow-up); (b) nearest-neighbour forecasts; (c) daily geopolitical-risk index; (d) copula-based
+  serial dependence. (b)-(d) are re-checks of earlier angles.
+- (a) Full text not found. A related 2021 paper on euro rates was readable as an abstract only and does not name EUR/USD. (b) Mark pairs, pre-euro;
+  one EUR/USD neural-network paper has a single 2007-2009 test and no fixed rule. (c) Main hit already logged (R164, R233); the new one opened is
+  about sovereign CDS. (d) No hit opened.
+- Closest candidate: still Kuck-Maderitsch 2019. **Not added:** no effect size, threshold or costs available, so a rule would be our own invention.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
