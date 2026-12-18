@@ -10550,3 +10550,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Weng-Grover ETF inflows (c, already logged R686). **Not added:** about 2 bp a day gross per one-SD shock, below what our dev sample can detect
   (compare E052), no published costs or sample in the reports read, and it needs ETF flow data we do not have.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R828 (not an item; no item added)
+- 2026-12-18 R828 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Five standard searches:
+  (a) ordinal / forbidden patterns; (b) cross-border M&A flows; (c) equity short selling; (d) transfer entropy; (e) variable-order Markov / data compression.
+- (a), (d) No FX result in the new papers opened. (b) Monthly cross-sectional portfolios. (c) No forecasting test.
+- Closest candidate: Shmilovici et al. 2009 (e), 1- to 30-minute FX. **Not added:** fitted model with no signed rule on the abstract page, and the authors
+  say the predictability is not enough for a profitable strategy. Full text not read (author and SciSpace copies redirect to hosts not fetched).
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
