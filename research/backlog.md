@@ -10592,3 +10592,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Nower 2024 daylight saving (b, already logged R114). **Not added:** about 0.1% in weekly averages relative to month-year effects, no EUR/USD
   estimate, no costs or out-of-sample test, and only about 24 EUR/USD events on dev.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R833 (not an item; no item added)
+- 2026-12-18 R833 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) Treasury bill / auction supply; (b) language-model readings of central bank news; (c) option expiry at the 10:00 NY cut; (d) variance ratio / 1-minute mean reversion.
+- (a) Pooled in-sample responses only. (b) USD/CAD only, no returns. (c) Only daily expiry-list and news pages in the results, none opened. (d) No tradable rule with net results.
+  Central Bank of Malta WP 4/2026 failed to load (not read).
+- Closest candidate: Vanstone EUR/USD 1-minute long rule (d). **Not added:** the entry (price above its one-week low) is true almost all the time, so it is close to always
+  long with constant turnover; no profit or cost figures were readable; the E053 lesson on high-turnover rules applies. This is a judgement, not a test result.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
