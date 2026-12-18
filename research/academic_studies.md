@@ -4793,3 +4793,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - [Rodrigues 2019, Católica MSc thesis](https://core.ac.uk/download/286246234.pdf) (first 100k of ~138k characters): repo and commercial paper -> monthly dollar returns, Jul 1994-Dec 2017. In-sample regressions, no costs seen, EUR/USD sign not stated in the part read. **Low.**
 - [Dierckx, Davis & Schoutens 2022](https://lirias.kuleuven.be/retrieve/674603): news and market features -> outcome of short one-week EUR/USD straddles. Volatility, not direction; costs excluded. **Not relevant.**
 - Not read: [University of Vaasa file](https://osuva.uwasa.fi/bitstreams/3f812f1c-d482-419e-afa8-38e8f141b821/download) (access denied; title unknown). `UNVERIFIED`.
+
+### Sources opened in R832 (added 2026-12-18 R832; model-extracted summaries, not checked by eye)
+- [Berrisch & Ziel 2022, "Distributional modeling and forecasting of natural gas prices", Journal of Forecasting 41(6)](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00078682/Journal_Forecasting_2022_41_6_1065-1086.pdf): daily TTF gas prices, Jan 2011 to Mar 2020. Forecasts gas prices only; no currency result. **Not relevant.**
+- [BIS WP 1340, "Stablecoin flows and spillovers to FX markets"](https://www.bis.org/publ/work1340.pdf) (already logged; the fetch returned only the abstract and summary, not the 69-page text): 27 currencies, 2021-2025, instrumented inflows widen parity deviations. No lagged EUR/USD spot test on that page. **Low.**
+- [Nower 2024](https://durham-repository.worktribe.com/OutputFile/2485572) (already logged R114, re-opened): nothing new. **Low.**

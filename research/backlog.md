@@ -10584,3 +10584,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Voicu 2012 countertrend overshoot rule (a). **Not added:** same family as B66/E053, which was WEAK on dev and negative at costs x1.5;
   it adds to losing positions and reports no separate out-of-sample result. Testing it now would be a re-tuned variant of E053.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R832 (not an item; no item added)
+- 2026-12-18 R832 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches, all re-checks:
+  (a) stablecoin flows; (b) daylight saving time changes (two searches); (c) European natural gas / TTF -> EUR/USD.
+- (a) No lagged EUR/USD spot test on the page text returned. (c) The paper opened forecasts gas prices, not currencies.
+- Closest candidate: Nower 2024 daylight saving (b, already logged R114). **Not added:** about 0.1% in weekly averages relative to month-year effects, no EUR/USD
+  estimate, no costs or out-of-sample test, and only about 24 EUR/USD events on dev.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
