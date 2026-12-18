@@ -10524,3 +10524,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   the paper does not state whether past rises predict rises or falls, and gains are before spread on about five months of 2005 with no significance test.
   Choosing the sign ourselves would be a new guess, not a test of published evidence.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R825 (not an item; no item added)
+- 2026-12-18 R825 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) triangular / cross-rate lagged adjustment; (b) retail order flow and sentiment; (c) reversal after volatility spikes; (d) stop-loss order clustering.
+- (a) The opened papers show effects only at second scale, below our 1-minute bars. (b) UCLan 55052 is still behind a bot check (not circumvented, not read);
+  the other paper was already logged. (c) Volatility forecasts only in the one hit opened; the others were already logged. (d) Only Osler papers, already
+  logged; none opened. That mechanism was tested in E018 (NONE).
+- Closest candidate: Nolte-Nolte retail order flow (b). **Not added:** needs OANDA order data we do not have, covers eight months of 2003-2004, and has no cost test.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
