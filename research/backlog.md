@@ -10558,3 +10558,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Shmilovici et al. 2009 (e), 1- to 30-minute FX. **Not added:** fitted model with no signed rule on the abstract page, and the authors
   say the predictability is not enough for a profitable strategy. Full text not read (author and SciSpace copies redirect to hosts not fetched).
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R829 (not an item; no item added)
+- 2026-12-18 R829 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches, mostly re-checks:
+  (a) spread / quote intensity -> next EUR/USD direction; (b) singular spectrum analysis / matrix profile; (c) time-varying efficiency; (d) same-time-of-day continuation.
+- (b) Three ~1-day samples only. (c) No trading rule in the paper opened; St Louis Fed WP 2006-046 redirected to the FRED home page (not read). (d) Stocks only.
+- Closest candidate: Cai-Zhang (a, already logged). **Not added:** tick-level quote direction, unprofitable at 0.5 bp per trade in all but one roughly
+  break-even model, and below our 1-minute bar resolution.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
