@@ -10609,3 +10609,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Enkhbayar-Ślepaczuk machine-learning signals (d). **Not added:** refitted models with no fixed signed rule, no EUR/USD mean return
   significantly above buy-and-hold, and the published test sample spans our val and locked OOS dates.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R835 (not an item; no item added)
+- 2026-12-18 R835 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) dollar drift before FOMC; (b) GDP nowcasts / growth differentials; (c) pension fund hedging flows; (d) triangular arbitrage / cross-rate lead-lag.
+- (a) Pooled currencies, no EUR/USD figure in the text read. (b) Pooled monthly positions before costs, or GDP forecasts only. (c) No lagged EUR/USD test. (d) Opportunities last seconds, below our 1-minute bars.
+- Closest candidate: drift before expected rate changes (a, same study already logged as Borisenko-Pozdeev). **Not added:** no EUR/USD estimate, needs overnight index swap
+  data we do not have, and the few rate changes on dev fall below the R090 power floor.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
