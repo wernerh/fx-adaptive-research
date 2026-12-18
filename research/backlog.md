@@ -10515,3 +10515,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Ben Omrane-Van Oppens 2004 (c, already logged), 5-minute EUR/USD chart patterns. **Not added:** only double tops / bottoms are significant,
   at 1-3 bp a trade on six months of 2001, which the authors judge too small for their own 3-5 bp cost estimate.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R824 (not an item; no item added)
+- 2026-12-18 R824 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) wavelets / empirical mode decomposition; (b) Kalman-filter trend rules; (c) Fed speeches and Jackson Hole drift; (d) intraday Bollinger-band reversion.
+- (b) No new Kalman-specific EUR/USD result among the hits. (c) Hits were mainly broker commentary; none opened. (d) The one EUR/USD test found loses after spread.
+- Closest candidate: Garcke-Gerstner-Griebel (a), EUR/USD 45-minute forecasts from 12- and 27-minute past returns. **Not added:** the function is fitted,
+  the paper does not state whether past rises predict rises or falls, and gains are before spread on about five months of 2005 with no significance test.
+  Choosing the sign ourselves would be a new guess, not a test of published evidence.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
