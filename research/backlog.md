@@ -10641,3 +10641,10 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: short EUR/USD after Eurozone terror attacks (b, Markoulis 2021, already logged R655). **Not added:** average EUR/USD move about -0.14% to -0.18% over days 0-2,
   which includes the attack day itself; no test of returns after that or of costs; 63 event days over 2000-2017 leave few on dev, likely below the R090 power floor (not counted).
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R839 (not an item; no item added)
+- 2026-12-18 R839 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) nearest-neighbour / shape matching; (b) tick size and price clustering; (c) same-time-of-day return periodicity; (d) COVID / mobility data.
+- (a) Stocks, gold or old mark pairs only. (b) Descriptive. (c) Returned the already-tested fix papers and stock studies. (d) No lagged EUR/USD test found in the sources read.
+- Closest candidate: the Krohn-Mueller-Whelan Europe-window trade (c). **Not added:** already tested family (see E010, E022-E025), and the paper's own EUR result is -0.55% p.a. at the full quoted spread.
+- Entries for the opened sources in research/academic_studies.md. Two search hits were behind a bot check and one fetch was not permitted; none was read. 0 trials used (dev 263, val 9, total 272).
