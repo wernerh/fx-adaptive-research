@@ -10464,3 +10464,14 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   inform item selection.
 - Closest candidate: none. No source opened gives a signed, lagged, fixed EUR/USD rule with a credible effect above the 1-pip bar.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R819 (not an item; no item added)
+- 2026-12-18 R819 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) bond futures leading EUR/USD intraday; (b) forecast disagreement / dispersion; (c) sign prediction from volatility and skewness;
+  (d) daily high-low cointegration.
+- (a) Top hits mostly already logged; none opened tests a lagged intraday bond move. (b) Monthly or longer horizons, pooled or cross-sectional,
+  commercial data. (c) The one daily EUR/USD study has an out-of-sample hit rate of 50.98% (main model) and 52.37% (variant), gross only.
+  (d) Forecasts the range, not direction (abstract only).
+- Closest candidate: the interest-differential skewness model in (c), about 1.2 bp a day gross. Not added: near the 1-pip bar, undetectable on our
+  dev sample (lesson R309), and the better of two reported variants.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
