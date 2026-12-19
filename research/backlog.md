@@ -10648,3 +10648,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Stocks, gold or old mark pairs only. (b) Descriptive. (c) Returned the already-tested fix papers and stock studies. (d) No lagged EUR/USD test found in the sources read.
 - Closest candidate: the Krohn-Mueller-Whelan Europe-window trade (c). **Not added:** already tested family (see E010, E022-E025), and the paper's own EUR result is -0.55% p.a. at the full quoted spread.
 - Entries for the opened sources in research/academic_studies.md. Two search hits were behind a bot check and one fetch was not permitted; none was read. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R840 (not an item; no item added)
+- 2026-12-19 R840 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) high-low range / volatility state; (b) lagged commodity index returns; (c) GARCH-in-mean risk premium; (d) stock-market circuit breakers.
+- (a) Rules fail at realistic costs or fade over time. (b) No euro result in the paper opened. (c) Volatility models without a trading rule. (d) US stocks only.
+- Closest candidate: Hambuckers-Ulm rate-differential + VIX sign forecast (c, already logged R316/R405). **Not added:** refitted model rather than a fixed signed rule, no costs found
+  in the part read, and its test sample (Dec 2014-Mar 2019) lies almost entirely inside our dev block, so a dev run would largely repeat the published sample.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
