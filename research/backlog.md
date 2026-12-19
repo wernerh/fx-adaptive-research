@@ -10705,3 +10705,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (g) Price-discovery study, no return rule. (e) One candidate paper (Du-Strasser-Verdelhan 2025) could not be opened, so this angle is **not settled**; a later run may retry it through a search result link.
 - Closest candidate: round-number crossings (c, Osler SR 150). **Not added:** continuation (E018) and reversal (E045) were both tested on dev and returned NONE.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R847 (not an item; no item added)
+- 2026-12-19 R847 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) retry of Du-Strasser-Verdelhan 2025 (dealer balance sheets); (b) same-time-of-day / half-hour intraday currency predictability; (c) macro attention indices; (d) digital euro / CBDC announcements.
+- (a) Still not opened (redirect, permission timeout), so **not settled**; do not retry unattended, the same block was hit in R846 and R847. NBER w34443 also failed to load.
+  (b) Equity studies or already-logged FX papers. (c) Quarterly forecasting study, already logged. (d) Abstract is on payment-firm stocks, not EUR/USD.
+- Closest candidate: none with a new signed EUR/USD rule. **Nothing added.**
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
