@@ -10836,3 +10836,14 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b), (c), (f) Only already logged sources opened; none gives a new signed, lagged EUR/USD rule with costs. (d) Same-day stock effect, no currency. (e) Hits not opened: monthly or slower
   horizons, below the power floor (R195/R200 reasoning). (g) Quarterly reserve shares, no return prediction.
 - One new source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R860 (not an item; no item added)
+- 2026-12-19 R860 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Six standard searches:
+  (a) option-expiry pinning at the 10:00 NY cut; (b) grid trading; (c) log-periodic power law bubbles; (d) point-and-figure charts;
+  (e) path signatures / diffusion models; (f) streaks and runs -> EUR/USD.
+- Closest candidate: 30-minute trend models in Schulmeister 2009 (f). **Not added:** the positive result (net 4.6 %/yr) needs the 25 best of 2,466 models
+  re-chosen each sub-period, the average model loses 6.1 %/yr net, and no fixed rule is named. Picking one ourselves would be our own choice, not a published rule.
+  Its daily models are the trend family already NONE in E019 and E054.
+- (a) Hits were expiry lists (not opened) and one logged paper. (b) Crypto only. (c) No EUR/USD result. (d) Hits already logged or on S&P 500 futures; not opened.
+  (e) No currency in the paper opened. (f) Minute-level anti-streak statistic without returns or costs; the related fade in E053 was WEAK (see its registry row).
+- Six new sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
