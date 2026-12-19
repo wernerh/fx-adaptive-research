@@ -10858,3 +10858,14 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Hits were stock studies by title; not opened. (b) DM weekly 26-week moving average and nonlinear forecasts: not significant after data-snooping control, no costs. (c) The one study
   opened tests cocoa and coffee. (d) The one unlogged hit could not be fetched; the rest is already logged. (e) No EUR/USD rule with net returns in the parts read.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R862 (not an item; no item added)
+- 2026-12-19 R862 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) average directional index rules; (b) automated trendlines / support-resistance slopes; (c) Bayesian / dynamic model averaging;
+  (d) trade policy uncertainty; (e) symbolic dynamics / relative vigor index / variance ratio -> EUR/USD.
+- Closest candidate: weekly ADX + Parabolic SAR, Gurrib 2018 (a). **Not added:** only the abstract could be read, so the rule parameters and any EUR/USD
+  result are unknown; weekly bars give about 312 dev weeks, already judged below the R090 power floor. Moving it to daily bars would be our own rule, not the published one.
+  If a human supplies the full text, the parameters can be checked.
+- (b) Hits were logged papers or Neely-Weller 1999 (no excess return after costs). (c) Opened Casta 2024 (already logged): monthly, no gain over a random walk at 1-3 months;
+  Cambridge, Innsbruck and Glasgow hits not opened. (d) Monthly spillover indices, no signed forecast. (e) Two already logged theses re-opened; nothing new.
+- Entries for the new sources in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
