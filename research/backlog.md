@@ -10688,3 +10688,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: abnormal net M&A inflows (d, Riddiough-Zhang 2022, already logged R194). **Not added:** monthly multi-currency portfolio with no EUR/USD result in the part read,
   needs proprietary deal data (SDC Platinum) that we do not hold, and dev holds at most 72 monthly observations, judged below the R090 power floor.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R845 (not an item; no item added)
+- 2026-12-19 R845 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) air pollution / sleep / heat and investor mood; (b) head-and-shoulders and support/resistance rules; (c) government bond supply; (d) FX futures open interest / volume.
+- (a) Titles are mostly US stocks; the one thesis page fetched showed only an access notice. (c) German or US yields only; a news piece on 2026 issuance has no tested rule.
+- Closest candidates: low-volume reversal (d, Cespa et al., DP16128): **not added**, pooled over pairs and the volume-conditioned family was already tested (E033, NONE).
+  EUR/USD chart patterns (b, Ben Omrane & Van Oppens, already logged): **not added**, the paper itself says profits are too small to cover costs.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
