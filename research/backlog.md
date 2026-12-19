@@ -10765,3 +10765,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Search returned mainly known papers (Krohn-Mueller-Whelan, Breedon-Ranaldo family); none opened. (b) Explains margins, not returns. (c) Equity only.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
 - Correction (R853, same day): under (a), only Krohn-Mueller-Whelan was identifiable from the search results. "Breedon-Ranaldo family" was a guess from links, not checked; disregard it.
+
+### Refill note R854 (not an item; no item added)
+- 2026-12-19 R854 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) time-series foundation models; (b) StockTwits / tweet sentiment; (c) copula trading rules; (d) MAX / lottery effect as a time-series signal -> EUR/USD.
+- Closest candidate: daily EUR/USD position on informed-tweet sentiment (Gholampour & van Wincoop, logged R206). **Not added:** the empirical Sharpe is 1.09 with a 95% interval of
+  (-0.09, 2.27), the column mentions no costs, and it needs archived tweets we do not hold.
+- (a) The one EUR result (ForExAI, logged R440) loses its profit for most strategies once costs are added. (c) No EUR/USD rule in the source opened. (d) Stocks, crypto and funds only; the FX paper forecasts size, not sign.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
