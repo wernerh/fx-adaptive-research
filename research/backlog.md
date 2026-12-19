@@ -10748,3 +10748,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   flow shock, no sample, significance or costs on the page, original report not opened, and it needs ETF flow data we do not hold.
 - (a) Baum et al. 2016: no effect on the euro's value. (d) Predictive horizon is 50 ms and needs order book data; not testable on 1-minute bars.
 - Entry for the new source in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R852 (not an item; no item added)
+- 2026-12-19 R852 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) bid-ask bounce / one-minute reversal; (b) TWAP and clock-time execution patterns; (c) currency option volume; (d) natural disasters -> EUR/USD.
+- Closest candidate: FX option volume -> next-day return (Czech et al. 2022, found again under c, logged R388, not re-opened). **Not added:** cross-sectional portfolios, not a
+  EUR/USD timing rule, and it needs option volume data we do not hold.
+- (a) No EUR/USD rule with costs. (b) Extreme moves cluster at the 16:00 London fix but with no direction. (d) Monthly country panel, no EUR/USD result on the pages read.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
