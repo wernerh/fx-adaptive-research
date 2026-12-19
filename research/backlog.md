@@ -10847,3 +10847,14 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Hits were expiry lists (not opened) and one logged paper. (b) Crypto only. (c) No EUR/USD result. (d) Hits already logged or on S&P 500 futures; not opened.
   (e) No currency in the paper opened. (f) Minute-level anti-streak statistic without returns or costs; the related fade in E053 was WEAK (see its registry row).
 - Six new sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R861 (not an item; no item added)
+- 2026-12-19 R861 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Six standard searches:
+  (a) information discreteness ("frog in the pan") momentum; (b) kernel / local polynomial rules; (c) commodity channel index; (d) cross-border M&A flows;
+  (e) hidden Markov intraday models; (f) Hilbert transform / zigzag / range-based rules -> EUR/USD.
+- Closest candidate: TSFDC directional-change strategy, Bakhach thesis 2018 (f). **Not added:** published EUR/USD result over seven months of 2015 is -1.46 for one leg
+  and +0.67 for the other (about 1,450 trades each, after bid/ask, slippage ignored); trained classifier with arbitrary thresholds; same family as B66 (E053 WEAK), whose stop
+  rule bars re-tests with other thresholds or exits. Its trading period (2015-01 to 2015-07) is also inside dev.
+- (a) Hits were stock studies by title; not opened. (b) DM weekly 26-week moving average and nonlinear forecasts: not significant after data-snooping control, no costs. (c) The one study
+  opened tests cocoa and coffee. (d) The one unlogged hit could not be fetched; the rest is already logged. (e) No EUR/USD rule with net returns in the parts read.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
