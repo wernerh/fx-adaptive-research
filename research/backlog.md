@@ -10721,3 +10721,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: daily EUR/USD sign forecast from time-varying skewness (Hambuckers-Ulm 2021, found again under c, already logged R316/R405). **Not added:** refitted model, no costs stated
   anywhere in the file (final part now read too), the authors say they do not account for model selection, and the published test sample lies inside dev.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R849 (not an item; no item added)
+- 2026-12-19 R849 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) the 2015 London fix reform and post-fix reversal; (b) lagged oil price -> EUR/USD; (c) Treasury convenience yield; (d) recent intraday EUR/USD work (only already-logged papers).
+- Closest candidate: **month-end post-fix fade** (Ito & Yamada 2017): after the 16:00 London fix on month-ends, trade against the ~10-minute pre-fix move for 5 or 15 minutes. Published EUR/USD +1.32 / +1.21 bp with spreads included.
+  It differs from E007 (fixed USD direction, 60 minutes) and E034. **Not added:** dev has 72 month-ends (E007_results.json), the published figure rests on about 17 of them with no standard error, and an effect near 1 pip is
+  not detectable on 72 events (E007's 60-minute month-end CI is about 5.3 pips wide; a 15-minute window would be narrower, not measured). The same paper finds a loss on all other days, and FCA OP 46 finds pooled reversals insignificant from 2015.
+- (b) EUR/USD lag not significant in the one source with that row. (c) Contemporaneous monthly relation, no lagged rule.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
