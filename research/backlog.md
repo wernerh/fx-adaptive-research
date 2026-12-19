@@ -10656,3 +10656,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Hambuckers-Ulm rate-differential + VIX sign forecast (c, already logged R316/R405). **Not added:** refitted model rather than a fixed signed rule, no costs found
   in the part read, and its test sample (Dec 2014-Mar 2019) lies almost entirely inside our dev block, so a dev run would largely repeat the published sample.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R841 (not an item; no item added)
+- 2026-12-19 R841 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) US government shutdowns / debt ceiling; (b) order-flow toxicity; (c) wavelet / drawdown-reversal rules; (d) foreign official Treasury holdings.
+- (b) Needs broker client data, no direction forecast. (c) US stocks, or currencies without EUR/USD. (d) Holdings equations, no return forecast in the part read.
+- Closest candidate: EUR/USD rise the day after the October 2013 shutdown deal (a, Nippani 2016, already logged). **Not added:** a single event with one post-event day, in-sample,
+  no costs; shutdowns are too rare to reach the R090 power floor on dev (judgement, not counted).
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
