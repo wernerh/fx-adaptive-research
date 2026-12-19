@@ -10869,3 +10869,13 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b) Hits were logged papers or Neely-Weller 1999 (no excess return after costs). (c) Opened Casta 2024 (already logged): monthly, no gain over a random walk at 1-3 months;
   Cambridge, Innsbruck and Glasgow hits not opened. (d) Monthly spillover indices, no signed forecast. (e) Two already logged theses re-opened; nothing new.
 - Entries for the new sources in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R863 (not an item; no item added)
+- 2026-12-19 R863 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) reinforcement-learning intraday policies; (b) Market Profile / value-area rule; (c) corporate hedging and customer order flow;
+  (d) swaption-implied volatility and skew; (e) aggregate earnings-announcement news -> EUR/USD.
+- Closest candidate: lagged customer order flow (c). **Not added:** the published predictors need proprietary dealer or broker flow, which we do not have; the main
+  result is a cross-currency portfolio sort. Tick volume or a price-based proxy would be our own rule, not the published one.
+- (a) Every on-topic hit was already logged; none re-opened. (b) The only hits were TradingView scripts; the one opened reports about zero average result before costs on
+  equity-index futures. (d) One hit (ECB WP 859) could not be fetched; other unlogged hits not opened. (e) Hits were macro-announcement or fundamentals papers, not earnings; one secondary page opened.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
