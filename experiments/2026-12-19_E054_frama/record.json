@@ -1,0 +1,23 @@
+{
+  "experiment_id": "E054",
+  "date": "2026-12-19",
+  "instrument": "EURUSD",
+  "hypothesis": "B67: s(D) x (EUR/USD mid 16:00 NY D+1 - mid 16:00 NY D) > 1 pip per day on dev test dates 2016-2020, s(D) = sign(16:00 NY close of D - FRAMA(D)), FRAMA with N = 131 valid dates (65 older + 66 recent), W = -4.6, alpha in [0.01, 1] (Gurrib & Elshareif 2016)",
+  "blocks_used": [
+    "dev"
+  ],
+  "oos_touched": false,
+  "parent_experiment": null,
+  "variable_changed": "new family: fractal adaptive moving average signal; hold, return definition and decision rule from E019/E050/E051 (B16)",
+  "decision_rule": "SIGNAL if mean daily signed > 1.0 pip AND moving-block bootstrap (block 20, 2000 draws, seed 0) 95% CI lower > 0 AND one-sided t p < 0.05 (1 trial); WEAK if mean > 0 and (CI lower > 0 or p < 0.05); else NONE",
+  "n_trials": 1,
+  "status": "preregistered",
+  "command": "python scripts/run_e054_frama.py | tee backtests/validation_reports/E054_results.txt",
+  "preregistered_in": "R856",
+  "next_experiment": "SIGNAL -> B67v (val confirmation); NONE/WEAK -> B67 closed, B67v closed unearned, backlog refill",
+  "outputs": [
+    "backtests/validation_reports/E054_results.json",
+    "backtests/validation_reports/E054_results.txt",
+    "backtests/validation_reports/E054_daily.csv"
+  ]
+}

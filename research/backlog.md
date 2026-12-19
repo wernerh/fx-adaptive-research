@@ -10774,7 +10774,8 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) The one EUR result (ForExAI, logged R440) loses its profit for most strategies once costs are added. (c) No EUR/USD rule in the source opened. (d) Stocks, crypto and funds only; the FX paper forecasts size, not sign.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
 
-### B67: Fractal adaptive moving average (FRAMA, N = 131), daily EUR/USD (signal test, dev) · `ready` (added 2026-12-19 R855 refill; 1 dev trial counted when it runs)
+### B67: Fractal adaptive moving average (FRAMA, N = 131), daily EUR/USD (signal test, dev) → E054 · `running` (added 2026-12-19 R855 refill; 1 dev trial counted when it runs)
+- 2026-12-19 R856: pre-registered as E054 (experiments/2026-12-19_E054_frama/), rule unchanged, queued on research-batch; status `running`.
 - **Mechanism [PUB, weak]:** Gurrib & Elshareif (IJEF 8(2), 2016, doi:10.5539/ijef.v8n2p171; research/academic_studies.md R855): always in the
   market, long when the daily close is above FRAMA, short when below. Daily EUR/USD, 2000-01-04 to 2015-06-25, N = 131: 24.53%/yr at 11.32% risk.
   Reading: trend following whose smoothing speeds up when the price path is smooth. **Sign fixed now: trend.**

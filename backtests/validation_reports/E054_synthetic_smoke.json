@@ -1,0 +1,82 @@
+{
+  "result": {
+    "n": 128,
+    "mean_pips": -0.416,
+    "median_pips": -0.498,
+    "sd_pips": 23.704,
+    "hit_rate": 0.5,
+    "t_stat": -0.198,
+    "t_p_one_sided": 0.5785,
+    "mean_ci95_block_boot": [
+      -3.406,
+      4.063
+    ],
+    "decision": "NONE"
+  },
+  "n_trading_dates": 390,
+  "n_valid_dates": 389,
+  "n_test_days": 128,
+  "skips": {
+    "no_next": 1,
+    "missing_now": 0,
+    "missing_next": 1,
+    "no_signal": 0
+  },
+  "descriptive": {
+    "long_days": {
+      "n": 49,
+      "mean_signed_pips": -3.079
+    },
+    "short_days": {
+      "n": 79,
+      "mean_signed_pips": 1.237
+    },
+    "buy_and_hold_mean_pips_per_day": -1.942,
+    "mean_dim": 1.4238,
+    "mean_alpha": 0.1625,
+    "median_alpha": 0.1387,
+    "abs_gap_median_pips": 22.68,
+    "tsmom_e019_same_dates": {
+      "n": 128,
+      "tsmom_mean_signed_pips": 1.942,
+      "e054_mean_signed_pips_on_these_dates": -0.416,
+      "signal_agreement": 0.6172
+    }
+  },
+  "by_year": [
+    {
+      "year": 2024,
+      "n": 128,
+      "mean": -0.416,
+      "hit": 0.5,
+      "long_share": 0.383,
+      "flips": 24
+    }
+  ],
+  "cost_check": {
+    "n_days": 128,
+    "n_round_trips": 25,
+    "n_sign_flips": 24,
+    "mean_days_per_round_trip": 5.12,
+    "mean_signed_mid_pips_per_day": -0.416,
+    "mean_net_bidask_pips_per_day": -0.474,
+    "mean_net_spec4_pips_per_day": -0.513,
+    "mean_net_costs_x1_5_pips_per_day": -0.562,
+    "mean_net_spec4_pips_per_round_trip": -2.628,
+    "median_entry_spread_pips": 0.3,
+    "mean_net_costs_x2_pips_per_day": -0.611
+  },
+  "first_test_date": "2024-01-01",
+  "last_test_date": "2024-06-26",
+  "n_trials": 1,
+  "blocks": [
+    "dev"
+  ],
+  "synthetic": true,
+  "params": {
+    "N": 131,
+    "n_old": 65,
+    "W": -4.6,
+    "test_start": "2024-01-01"
+  }
+}
