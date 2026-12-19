@@ -10764,3 +10764,4 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   are unknown, and it needs timestamped FX news articles we do not hold. Worth another look only if the full text and a news source become available.
 - (a) Search returned mainly known papers (Krohn-Mueller-Whelan, Breedon-Ranaldo family); none opened. (b) Explains margins, not returns. (c) Equity only.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+- Correction (R853, same day): under (a), only Krohn-Mueller-Whelan was identifiable from the search results. "Breedon-Ranaldo family" was a guess from links, not checked; disregard it.
