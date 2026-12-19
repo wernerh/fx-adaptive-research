@@ -10696,3 +10696,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidates: low-volume reversal (d, Cespa et al., DP16128): **not added**, pooled over pairs and the volume-conditioned family was already tested (E033, NONE).
   EUR/USD chart patterns (b, Ben Omrane & Van Oppens, already logged): **not added**, the paper itself says profits are too small to cover costs.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R846 (not an item; no item added)
+- 2026-12-19 R846 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Seven searches (one extended, six standard):
+  (a) recent intraday EUR/USD rules with costs (extended); (b) stablecoin flows; (c) stop-loss orders at round numbers; (d) US profit repatriation;
+  (e) dealer leverage ratio / quarter-end; (f) hedge fund order flow; (g) high-frequency traders.
+- (a) Only already-logged papers opened; EUR/USD negative after costs. (b) Summary only, same-period effects. (d) Search titles only, nothing opened. (f) Abstract only; would need customer flow data we do not hold.
+  (g) Price-discovery study, no return rule. (e) One candidate paper (Du-Strasser-Verdelhan 2025) could not be opened, so this angle is **not settled**; a later run may retry it through a search result link.
+- Closest candidate: round-number crossings (c, Osler SR 150). **Not added:** continuation (E018) and reversal (E045) were both tested on dev and returned NONE.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
