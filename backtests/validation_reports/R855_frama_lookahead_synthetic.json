@@ -1,0 +1,29 @@
+{
+  "paper": {
+    "annual_return_pct": 24.53,
+    "annual_risk_pct": 11.32,
+    "trades": 583
+  },
+  "n_paths": 200,
+  "n_days": 4034,
+  "vol": 0.113,
+  "N": 131,
+  "seed": 0,
+  "market_data": false,
+  "n_trials": 0,
+  "causal": {
+    "mean": 0.08,
+    "p2.5": -5.49,
+    "p97.5": 5.18
+  },
+  "same_day": {
+    "mean": 65.94,
+    "p2.5": 57.89,
+    "p97.5": 74.01
+  },
+  "trades": {
+    "mean": 640.36,
+    "p2.5": 543.98,
+    "p97.5": 726.02
+  }
+}

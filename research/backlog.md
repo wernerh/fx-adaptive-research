@@ -10773,3 +10773,43 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (-0.09, 2.27), the column mentions no costs, and it needs archived tweets we do not hold.
 - (a) The one EUR result (ForExAI, logged R440) loses its profit for most strategies once costs are added. (c) No EUR/USD rule in the source opened. (d) Stocks, crypto and funds only; the FX paper forecasts size, not sign.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### B67: Fractal adaptive moving average (FRAMA, N = 131), daily EUR/USD (signal test, dev) · `ready` (added 2026-12-19 R855 refill; 1 dev trial counted when it runs)
+- **Mechanism [PUB, weak]:** Gurrib & Elshareif (IJEF 8(2), 2016, doi:10.5539/ijef.v8n2p171; research/academic_studies.md R855): always in the
+  market, long when the daily close is above FRAMA, short when below. Daily EUR/USD, 2000-01-04 to 2015-06-25, N = 131: 24.53%/yr at 11.32% risk.
+  Reading: trend following whose smoothing speeds up when the price path is smooth. **Sign fixed now: trend.**
+- **Why the prior is low:** N picked on the same data it was evaluated on; no out-of-sample test, significance test or spread/commission model; the
+  paper does not say whether the signal day's own return is credited. Synthetic check (backtests/validation_reports/R855_frama_lookahead_synthetic.json,
+  no market data): on a driftless random walk causal timing gives 0.08%/yr (95% of paths -5.49 to 5.18), full same-day look-ahead 65.94% (57.89 to
+  74.01). The published figure matches neither, so look-ahead is neither shown nor excluded.
+- **Daily bars (fixed now):** close C(D) = mid at 16:00 NY on D (E019/E050 series). High and low = max mid high and min mid low of 1-minute bars
+  opening in [16:00 NY previous valid date, 16:00 NY D). mid high = (bid high + ask high)/2, same for low. Only valid dates enter the windows.
+- **FRAMA (fixed now, no fitting):** N = 131 valid dates ending at D; older part 65 dates, recent part 66 (the paper does not say how it splits an odd
+  N; this is our choice). H1, H2, H = (highest high - lowest low) / window length for older, recent and full window. Dim = log2((H1 + H2) / H);
+  alpha = exp(-4.6 (Dim - 1)), clipped to [0.01, 1]. F = F_prev + alpha (C - F_prev). Seed F = C on the 131st valid dev date (the paper seeds on
+  the first close, before a window exists).
+- **Signal (fixed now):** s(D) = sign(C(D) - F(D)); if exactly 0, keep the previous s. Hold 16:00 NY D -> 16:00 NY D+1, **never** the return ending at D.
+- **Test sample:** D from the first trading date of 2016 to the end of dev, all after the paper's sample. 2015 is warm-up only, not reported as a result.
+- **Decision rule (draft, = B16/B60/B62, `decide_b16`):** SIGNAL if mean daily signed return > 1.0 pip AND block-20 bootstrap (2000 draws, seed 0) 95% CI
+  lower > 0 AND one-sided t p < 0.05 (1 trial). WEAK if mean > 0 and (CI lower > 0 or p < 0.05); else NONE. A SIGNAL earns B67v.
+- **Power note:** 24.53%/yr is roughly 10 pips/day at 1.13 (24.53% / 260 x 1.13). E050 on the same dates had daily SD 50.2 pips and a CI of
+  (-3.478, 1.441), so an effect near the published size would be clear. A NONE rejects the published size, not an effect of 1-2 pips/day.
+- **Descriptive (not in rule):** long and short dates; flips per year; by year; mean Dim and alpha; SPEC 4 net and costs x1.5, x2 (carry not
+  modelled); buy-and-hold and E019 on the same dates; signal agreement with E019. Look-ahead accounting must not be reported as a result.
+- **Tests needed:** FRAMA on a hand-made path; truncating bars after D leaves s(D) unchanged; no SIGNAL on a random walk.
+- **Contamination note:** daily 16:00 NY dev returns were used by E019, E037, E041, E050, E051. E019 (12-month momentum) is the closest relative and
+  was NONE; the new variable is the adaptive filter. No FRAMA statistic has been computed on market data in this repo.
+- **Data:** EUR/USD 1-minute bid/ask bars already in the pipeline; no new source.
+- **Stop rule:** NONE or WEAK closes the family on dev: no re-test with other N, W, split, bar close, one leg or the contrarian sign.
+
+### B67v: FRAMA (N = 131), val confirmation (signal test, val only) · `parked` (added 2026-12-19 R855; earned only if B67 returns SIGNAL on dev; 1 val trial when it runs)
+- Same code, parameters and decision rule as B67. Filter state carried over from dev; test dates 2021-01-21..2023-06-30.
+- Lead check: B67 and B67v both SIGNAL, and mean net > 0 at SPEC 4 costs and at x1.5 on both blocks. OOS stays locked.
+
+### Refill note R855 (B67 and B67v added)
+- 2026-12-19 R855 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Six standard searches: (a) association rules;
+  (b) nearest-neighbour pattern matching; (c) mutual information / sign predictability; (d) Hurst / multifractal rules, plus two follow-ups.
+- (d) gave B67. R229 had seen this paper in a search and set it aside as a forum PDF without opening it; it is a journal article (publisher page opened).
+  This supersedes that remark in R229, not its other findings.
+- (a) Lira rates, in-sample, no trading rule. (b) One target was a login page; nothing new. (c) Tick-level USD/JPY, below costs by the authors' own account.
+- 0 trials used (dev 263, val 9, total 272).
