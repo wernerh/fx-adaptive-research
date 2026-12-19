@@ -10826,3 +10826,13 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   source opened (S001 was rejected in E004). (e) Already logged studies. (f) Already logged; dates fall in the OOS block or no P&L reported. Follow-up hit: EMD-LSTM thesis, 64 test days.
 - Unibo CRIS 996996 (already logged) could not be summarised this time; not used.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R859 (not an item; no item added)
+- 2026-12-19 R859 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Seven standard searches:
+  (a) fuzzy logic / particle swarm rules; (b) harmonic (Gartley) patterns; (c) volume spread analysis / abnormal tick volume; (d) air pollution;
+  (e) PPP deviation; (f) trading-range break-out; (g) SDR / reserve rebalancing -> EUR/USD.
+- Closest candidate: swarm-optimised forecast aggregation on daily EUR/USD (a). **Not added:** about six months of evaluation data, no fees, no significance test,
+  a fitted model rather than a fixed signed rule, and a plain moving average made more pips in the same paper.
+- (b), (c), (f) Only already logged sources opened; none gives a new signed, lagged EUR/USD rule with costs. (d) Same-day stock effect, no currency. (e) Hits not opened: monthly or slower
+  horizons, below the power floor (R195/R200 reasoning). (g) Quarterly reserve shares, no return prediction.
+- One new source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
