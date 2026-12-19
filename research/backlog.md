@@ -10680,3 +10680,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: relative curvature, long EUR when the euro-area curve is more curved than the US curve (b, Dreher-Gräb-Kostka). **Not added:** the published effect is monthly and
   pooled, with no EUR-specific or out-of-sample result seen; dev holds at most 72 monthly observations, judged below the R090 power floor. A daily version would not be the published rule.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R844 (not an item; no item added)
+- 2026-12-19 R844 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) reserve / sovereign wealth fund rebalancing; (b) stock and bond market signals; (c) geopolitical / disaster risk; (d) cross-border M&A.
+- (a) Same-period reserve-share regressions, no return forecast. (b) Monthly; no outperformance for developed currencies. (c) Cross-sectional portfolio, abstract only.
+- Closest candidate: abnormal net M&A inflows (d, Riddiough-Zhang 2022, already logged R194). **Not added:** monthly multi-currency portfolio with no EUR/USD result in the part read,
+  needs proprietary deal data (SDC Platinum) that we do not hold, and dev holds at most 72 monthly observations, judged below the R090 power floor.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
