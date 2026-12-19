@@ -4937,3 +4937,7 @@ US session. That is unproven, which is exactly why E001 comes first.
 - ["Tail Behaviour of the Euro", arXiv 1103.5418](https://arxiv.org/pdf/1103.5418): daily, 1990-2001; left tail index 2.54 and right 3.43 after 1999, difference not significant; no forecast or rule. **Background only.**
 - Already logged, re-opened, nothing new: Hambuckers & Ulm 2021 (ORBi 257214).
 - Found but not retrieved: Springer article s40854-025-00866-w (site error). Contents unknown, not used as evidence.
+
+### Sources opened in R851 (added 2026-12-19 R851; model-extracted summaries, not checked by eye)
+- ["Clustering Market Regimes using the Wasserstein Distance", arXiv 2110.11848](https://arxiv.org/pdf/2110.11848): SPY hourly log returns 2005-2020 and synthetic paths; regime clustering, no EUR/USD result, directional rule or costs. **Background only.**
+- Already logged, re-opened, nothing new: Afonso-Furceri-Gomes (R235), Baum-Schafer-Stephan 2016 (R169), IMF WP/2026/186 (R671, R694), ETF-flow article (R686; original report still UNVERIFIED), Fornaro TU Delft thesis (R624; first 100k characters only).

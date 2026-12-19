@@ -10739,3 +10739,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   12 cells, with no significance test; and that block overlaps both dev and val. Flag for the human: with intraday commodity data and the authors' settings it becomes pre-registrable.
 - (a) No EUR/USD figure found. (c) Tail difference not significant, no rule. (d) Only commentary on the reverse direction (dollar -> earnings); none opened. (e) Titles concern volatility forecasting; none opened.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R851 (not an item; no item added)
+- 2026-12-19 R851 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) sovereign credit rating announcements; (b) Wasserstein regime clustering; (c) fund flows; (d) limit order book imbalance -> EUR/USD.
+- Six sources opened; five were already logged and gave nothing new. (b) The one new source uses SPY and synthetic paths only, no trading rule.
+- Closest candidate: equity ETF inflow -> next-day EUR/USD (Deutsche Bank 2017, secondary page, logged R686). **Not added:** about 2 bp per one-SD
+  flow shock, no sample, significance or costs on the page, original report not opened, and it needs ETF flow data we do not hold.
+- (a) Baum et al. 2016: no effect on the euro's value. (d) Predictive horizon is 50 ms and needs order book data; not testable on 1-minute bars.
+- Entry for the new source in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
