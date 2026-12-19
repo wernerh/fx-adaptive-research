@@ -1,0 +1,114 @@
+{
+  "result": {
+    "n": 1290,
+    "mean_pips": -0.568,
+    "median_pips": -2.325,
+    "sd_pips": 50.248,
+    "hit_rate": 0.486,
+    "t_stat": -0.406,
+    "t_p_one_sided": 0.6577,
+    "mean_ci95_block_boot": [
+      -3.235,
+      2.191
+    ],
+    "decision": "NONE"
+  },
+  "n_trading_dates": 1562,
+  "n_valid_dates": 1555,
+  "n_test_days": 1290,
+  "skips": {
+    "no_next": 1,
+    "missing_now": 5,
+    "missing_next": 5,
+    "no_signal": 0
+  },
+  "descriptive": {
+    "long_days": {
+      "n": 646,
+      "mean_signed_pips": 0.536
+    },
+    "short_days": {
+      "n": 644,
+      "mean_signed_pips": -1.676
+    },
+    "buy_and_hold_mean_pips_per_day": 1.105,
+    "mean_dim": 1.533,
+    "mean_alpha": 0.1425,
+    "median_alpha": 0.0762,
+    "abs_gap_median_pips": 59.77,
+    "tsmom_e019_same_dates": {
+      "n": 1285,
+      "tsmom_mean_signed_pips": -0.726,
+      "e054_mean_signed_pips_on_these_dates": -0.819,
+      "signal_agreement": 0.5899
+    }
+  },
+  "by_year": [
+    {
+      "year": 2016,
+      "n": 260,
+      "mean": -4.078,
+      "hit": 0.473,
+      "long_share": 0.435,
+      "flips": 35
+    },
+    {
+      "year": 2017,
+      "n": 258,
+      "mean": 2.886,
+      "hit": 0.492,
+      "long_share": 0.678,
+      "flips": 50
+    },
+    {
+      "year": 2018,
+      "n": 258,
+      "mean": -2.85,
+      "hit": 0.469,
+      "long_share": 0.384,
+      "flips": 48
+    },
+    {
+      "year": 2019,
+      "n": 258,
+      "mean": -0.412,
+      "hit": 0.496,
+      "long_share": 0.337,
+      "flips": 32
+    },
+    {
+      "year": 2020,
+      "n": 256,
+      "mean": 1.657,
+      "hit": 0.5,
+      "long_share": 0.672,
+      "flips": 32
+    }
+  ],
+  "cost_check": {
+    "n_days": 1290,
+    "n_round_trips": 203,
+    "n_sign_flips": 197,
+    "mean_days_per_round_trip": 6.35,
+    "mean_signed_mid_pips_per_day": -0.568,
+    "mean_net_bidask_pips_per_day": -0.613,
+    "mean_net_spec4_pips_per_day": -0.644,
+    "mean_net_costs_x1_5_pips_per_day": -0.683,
+    "mean_net_spec4_pips_per_round_trip": -4.096,
+    "median_entry_spread_pips": 0.2,
+    "mean_net_costs_x2_pips_per_day": -0.721
+  },
+  "first_test_date": "2016-01-04",
+  "last_test_date": "2020-12-30",
+  "n_trials": 1,
+  "blocks": [
+    "dev"
+  ],
+  "synthetic": false,
+  "params": {
+    "N": 131,
+    "n_old": 65,
+    "W": -4.6,
+    "test_start": "2016-01-01"
+  }
+}

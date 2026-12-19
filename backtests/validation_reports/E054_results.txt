@@ -1,0 +1,46 @@
+dev bars: 2240215 2015-01-01 22:00:00+00:00 -> 2020-12-31 21:59:00+00:00
+
+E054 DEV FRAMA (N = 131, 65 older + 66 recent, W = -4.6), sign(close - FRAMA), 16:00 NY D -> 16:00 NY D+1 (pre-registered, 1 trial):
+n                                  1290
+mean_pips                        -0.568
+median_pips                      -2.325
+sd_pips                          50.248
+hit_rate                          0.486
+t_stat                           -0.406
+t_p_one_sided                    0.6577
+mean_ci95_block_boot    (-3.235, 2.191)
+decision                           NONE
+trading dates: 1562 valid dates: 1555 test days: 1290 excluded: {'no_next': 1, 'missing_now': 5, 'missing_next': 5, 'no_signal': 0}
+
+Descriptive:
+  long_days : {'n': 646, 'mean_signed_pips': 0.536}
+  short_days : {'n': 644, 'mean_signed_pips': -1.676}
+  buy_and_hold_mean_pips_per_day : 1.105
+  mean_dim : 1.533
+  mean_alpha : 0.1425
+  median_alpha : 0.0762
+  abs_gap_median_pips : 59.77
+  tsmom_e019_same_dates : {'n': 1285, 'tsmom_mean_signed_pips': -0.726, 'e054_mean_signed_pips_on_these_dates': -0.819, 'signal_agreement': 0.5899}
+
+By year (descriptive):
+         n   mean    hit  long_share  flips
+year                                      
+2016  260 -4.078  0.473       0.435     35
+2017  258  2.886  0.492       0.678     50
+2018  258 -2.850  0.469       0.384     48
+2019  258 -0.412  0.496       0.337     32
+2020  256  1.657  0.500       0.672     32
+
+DEV cost check (descriptive; swap/carry NOT included):
+n_days                                1290.000
+n_round_trips                          203.000
+n_sign_flips                           197.000
+mean_days_per_round_trip                 6.350
+mean_signed_mid_pips_per_day            -0.568
+mean_net_bidask_pips_per_day            -0.613
+mean_net_spec4_pips_per_day             -0.644
+mean_net_costs_x1_5_pips_per_day        -0.683
+mean_net_spec4_pips_per_round_trip      -4.096
+median_entry_spread_pips                 0.200
+mean_net_costs_x2_pips_per_day          -0.721
+E054 decision B67: NONE
