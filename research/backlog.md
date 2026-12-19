@@ -10815,3 +10815,14 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   This supersedes that remark in R229, not its other findings.
 - (a) Lira rates, in-sample, no trading rule. (b) One target was a login page; nothing new. (c) Tick-level USD/JPY, below costs by the authors' own account.
 - 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R858 (not an item; no item added)
+- 2026-12-19 R858 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Seven standard searches:
+  (a) genetic programming rules; (b) dynamic mode decomposition / optimal stopping; (c) SETAR / STAR models; (d) opening-range / Dual Thrust breakouts;
+  (e) envelopes, stochastic, Williams %R; (f) visibility graph / permutation entropy / log-periodic; (g) echo state networks -> EUR/USD.
+- Closest candidate: echo-state-network agent on hourly EUR/USD (g). **Not added:** under four months of main data, no significance test, the best setting is
+  specific to that series by the authors' own account, and it is a trained agent, not a fixed signed rule.
+- (a) The one source opened trades USD/JPY only. (b) EUR/USD gain over the baseline 0.002, no costs. (c) Only the already logged skewness paper; gross returns. (d) No EUR/USD
+  source opened (S001 was rejected in E004). (e) Already logged studies. (f) Already logged; dates fall in the OOS block or no P&L reported. Follow-up hit: EMD-LSTM thesis, 64 test days.
+- Unibo CRIS 996996 (already logged) could not be summarised this time; not used.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
