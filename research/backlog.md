@@ -10756,3 +10756,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   EUR/USD timing rule, and it needs option volume data we do not hold.
 - (a) No EUR/USD rule with costs. (b) Extreme moves cluster at the 16:00 London fix but with no direction. (d) Monthly country panel, no EUR/USD result on the pages read.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R853 (not an item; no item added)
+- 2026-12-19 R853 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four angles, standard searches plus two follow-ups:
+  (a) same-time-of-day return periodicity; (b) CME margin changes; (c) option dealer gamma hedging; (d) LLM news / central-bank sentiment -> EUR/USD.
+- Closest candidate: fine-tuned LLM sentiment on FX news (Ballinari & Maly, SNB WP 2025-11). **Not added:** full text not reached, so horizon, EUR/USD result and costs
+  are unknown, and it needs timestamped FX news articles we do not hold. Worth another look only if the full text and a news source become available.
+- (a) Search returned mainly known papers (Krohn-Mueller-Whelan, Breedon-Ranaldo family); none opened. (b) Explains margins, not returns. (c) Equity only.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
