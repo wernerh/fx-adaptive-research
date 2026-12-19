@@ -4926,3 +4926,14 @@ US session. That is unproven, which is exactly why E001 comes first.
 - [Cui 2005, Massey University thesis, oil and exchange rates](https://mro.massey.ac.nz/bitstreams/23fccd15-2959-4d26-9463-7bb8761c205a/download): daily 1982-2005; previous-day oil return on EUR/USD positive but not significant (t 1.37 and 1.35); no costs, no out-of-sample test. **Low**, against an oil-lag rule.
 - [Engel & Wu 2023, "Liquidity and Exchange Rates", REStud](https://escholarship.org/uc/item/4z80w6cd.pdf) (first 100k of ~163k characters): monthly, contemporaneous link; the out-of-sample exercise uses realised regressors. No lagged rule. **Background only.**
 - Found but not opened: "Effect of COVID-19 on the relationship between Euro/USD exchange rate and oil price", PMC8374278 (redirect, then fetch permission timeout). Contents unknown, not used as evidence.
+
+### Sources opened in R850 (added 2026-12-19 R850; model-extracted summaries, not checked by eye)
+- [Bieganowski & Slepaczuk, "Supervised Autoencoder MLP for Financial Time Series Forecasting", arXiv 2404.01866v2](https://arxiv.org/html/2404.01866v2): completes the R477 entry in research/backlog.md, where the results were unread. EUR/USD, out of sample 2020-01-01 to 2022-04-30, cost 0.005% at each open and close, no slippage.
+  Cumulative return at 5 / 15 / 30 minute bars: regression -11.08 / 5.52 / -3.52%; direction classifier 9.84 / 11.73 / 7.15%; SAE-MLP -3.18 / 8.21 / 21.78%; SAE-MLP with triple barrier 10.12 / 13.80 / 10.82%. Buy and hold -5.58%.
+  Best information ratio 1.74 (SAE-MLP, 30 min), the best of 12 EUR/USD cells. No significance test, trade count or multiple-testing correction found. Inputs are US jobless claims and intraday oil, natural gas, corn, gold, copper and aluminium prices (commercial FirstRate data), fractionally differenced.
+  Window lengths, walk-forward step and neuron count not found in the extracted text. **Medium-low** (EUR-specific, signed and costed, but one block, 12 cells, and data we do not hold).
+- [Hybrid quantum-classical RL on nine FX crosses, BDCC 10(6) 191](https://www.mdpi.com/2504-2289/10/6/191) (first 200k of ~700k characters): 15-minute grid, 2015-2025, pooled Sharpe 1.78. Pair list, EUR/USD result, cost figures and a reproducible rule not found in the part read. **Low.**
+- [Quantum vs. classical machine learning, arXiv 2601.03802](https://arxiv.org/html/2601.03802v1): US and Turkish equities only. [arXiv 2509.09176](https://arxiv.org/abs/2509.09176v1): USD/TWD only (abstract page). **Background only.**
+- ["Tail Behaviour of the Euro", arXiv 1103.5418](https://arxiv.org/pdf/1103.5418): daily, 1990-2001; left tail index 2.54 and right 3.43 after 1999, difference not significant; no forecast or rule. **Background only.**
+- Already logged, re-opened, nothing new: Hambuckers & Ulm 2021 (ORBi 257214).
+- Found but not retrieved: Springer article s40854-025-00866-w (site error). Contents unknown, not used as evidence.

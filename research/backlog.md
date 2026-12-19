@@ -10730,3 +10730,12 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   not detectable on 72 events (E007's 60-minute month-end CI is about 5.3 pips wide; a 15-minute window would be narrower, not measured). The same paper finds a loss on all other days, and FCA OP 46 finds pooled reversals insignificant from 2015.
 - (b) EUR/USD lag not significant in the one source with that row. (c) Contemporaneous monthly relation, no lagged rule.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R850 (not an item; no item added)
+- 2026-12-19 R850 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Five standard searches:
+  (a) quantum machine learning; (b) triple-barrier / meta-labeling, completing the unread R477 source; (c) tail index asymmetry; (d) corporate earnings season; (e) realized semivariance / jump activity -> EUR/USD.
+- Closest candidate: **intraday neural direction classifier** (Bieganowski & Slepaczuk, arXiv 2404.01866v2): EUR/USD positive after a 0.005% cost at 5, 15 and 30 minutes, Jan 2020 to Apr 2022. **Not added:** its inputs are intraday commodity futures
+  and jobless claims, which the pipeline does not hold (a price-only version would be a different, unpublished rule); window lengths, step and neuron count were not found, so we would have to invent them; the result is one block of 28 months, the best of
+  12 cells, with no significance test; and that block overlaps both dev and val. Flag for the human: with intraday commodity data and the authors' settings it becomes pre-registrable.
+- (a) No EUR/USD figure found. (c) Tail difference not significant, no rule. (d) Only commentary on the reverse direction (dollar -> earnings); none opened. (e) Titles concern volatility forecasting; none opened.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
