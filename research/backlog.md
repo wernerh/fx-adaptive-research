@@ -10672,3 +10672,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: news and search variables for quarterly EUR/USD (c, Kapounek et al. 2020). **Not added:** refitted models rather than a fixed signed rule, no costs, and at most
   24 quarters on dev.
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R843 (not an item; no item added)
+- 2026-12-19 R843 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Five standard searches:
+  (a) currency factor momentum; (b) relative Nelson-Siegel yield-curve factors (two searches); (c) global imbalances / net foreign assets; (d) customer-segment order flow.
+- (a), (c) Cross-sectional multi-currency portfolios, no EUR/USD rule found. (d) Needs CLS flow data that we do not hold; multi-currency portfolio result only.
+- Closest candidate: relative curvature, long EUR when the euro-area curve is more curved than the US curve (b, Dreher-Gräb-Kostka). **Not added:** the published effect is monthly and
+  pooled, with no EUR-specific or out-of-sample result seen; dev holds at most 72 monthly observations, judged below the R090 power floor. A daily version would not be the published rule.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
