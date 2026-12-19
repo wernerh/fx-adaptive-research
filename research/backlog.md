@@ -10713,3 +10713,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Equity studies or already-logged FX papers. (c) Quarterly forecasting study, already logged. (d) Abstract is on payment-firm stocks, not EUR/USD.
 - Closest candidate: none with a new signed EUR/USD rule. **Nothing added.**
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R848 (not an item; no item added)
+- 2026-12-19 R848 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) local "pockets" of return predictability; (b) passive limit-order / market-making execution; (c) path-dependent volatility and path signatures; (d) structural-break / change-point trading rules.
+- (a) US stock market only in the part read. (b) Crypto futures taker-execution experiment, no predictive signal. (c) Blog post with no pair, sample or result. (d) DAX rules, thresholds chosen in-sample.
+- Closest candidate: daily EUR/USD sign forecast from time-varying skewness (Hambuckers-Ulm 2021, found again under c, already logged R316/R405). **Not added:** refitted model, no costs stated
+  anywhere in the file (final part now read too), the authors say they do not account for model selection, and the published test sample lies inside dev.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
