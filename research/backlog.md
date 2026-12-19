@@ -10664,3 +10664,11 @@ Trial count so far on dev: **263** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: EUR/USD rise the day after the October 2013 shutdown deal (a, Nippani 2016, already logged). **Not added:** a single event with one post-event day, in-sample,
   no costs; shutdowns are too rare to reach the R090 power floor on dev (judgement, not counted).
 - Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
+
+### Refill note R842 (not an item; no item added)
+- 2026-12-19 R842 refill pass (no ready item, no run queued; last run 50150494725 recorded as E053). Four standard searches:
+  (a) diffusion / generative forecasting; (b) relative central bank balance sheets / QT; (c) investor inattention and slow reaction to news; (d) spread widening as a return predictor.
+- (a) Chinese stocks only in the paper opened. (b) In-sample monthly responses, no forecast test. (d) No signed spread rule for EUR/USD found.
+- Closest candidate: news and search variables for quarterly EUR/USD (c, Kapounek et al. 2020). **Not added:** refitted models rather than a fixed signed rule, no costs, and at most
+  24 quarters on dev.
+- Entries for the opened sources in research/academic_studies.md. 0 trials used (dev 263, val 9, total 272).
