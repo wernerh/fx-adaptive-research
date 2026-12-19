@@ -504,3 +504,12 @@ Process and methodology lessons. Use templates/lessons_learned_template.md for e
   published gross of costs near 1 bp per trade should be expected to fail on costs. The hit rate (0.6474) comes from the exit shape.
 - **Action:** B66 closed WEAK (rejected_hypotheses.md); B66v closed unearned. No re-test with other thresholds, OSV levels, exits, one leg,
   weekend exclusion or the trend sign. Next: backlog refill.
+### 2026-12-19 R857: a published in-sample moving-average return did not carry over to later years (E054)
+- **Context:** E054 (B67), FRAMA N = 131 daily trend rule, 16:00 NY hold, dev test dates 2016-2020, 1 trial (Gurrib & Elshareif 2016:
+  24.53%/yr on 2000-2015, N chosen on the same data, no cost model).
+- **Observation:** NONE (n 1290, -0.568 pips/day, block-20 CI (-3.235, 2.191), p 0.6577). SPEC 4 net -0.644, costs x1.5 -0.683.
+- **Evidence label:** [EXP]
+- **Lesson:** a large published return from a parameter picked on its own evaluation sample deserves a low prior, even when the size looks
+  easy to detect. Such items are cheap to settle here because the claimed size is far above the detection limit; smaller effects are not.
+- **Action:** B67 closed NONE (rejected_hypotheses.md); B67v closed unearned. No re-test with other N, W, split, bar close, one leg or the
+  contrarian sign. Next: backlog refill.

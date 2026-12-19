@@ -11,13 +11,35 @@
   "variable_changed": "new family: fractal adaptive moving average signal; hold, return definition and decision rule from E019/E050/E051 (B16)",
   "decision_rule": "SIGNAL if mean daily signed > 1.0 pip AND moving-block bootstrap (block 20, 2000 draws, seed 0) 95% CI lower > 0 AND one-sided t p < 0.05 (1 trial); WEAK if mean > 0 and (CI lower > 0 or p < 0.05); else NONE",
   "n_trials": 1,
-  "status": "preregistered",
+  "status": "complete",
   "command": "python scripts/run_e054_frama.py | tee backtests/validation_reports/E054_results.txt",
   "preregistered_in": "R856",
-  "next_experiment": "SIGNAL -> B67v (val confirmation); NONE/WEAK -> B67 closed, B67v closed unearned, backlog refill",
+  "next_experiment": "none (B67 closed NONE, B67v closed unearned); backlog refill next",
   "outputs": [
     "backtests/validation_reports/E054_results.json",
     "backtests/validation_reports/E054_results.txt",
     "backtests/validation_reports/E054_daily.csv"
-  ]
+  ],
+  "result": {
+    "decision": "NONE",
+    "run_id": 50511687954,
+    "outputs_commit": "b1cdc1b",
+    "n": 1290,
+    "mean_pips": -0.568,
+    "median_pips": -2.325,
+    "sd_pips": 50.248,
+    "hit_rate": 0.486,
+    "t_stat": -0.406,
+    "t_p_one_sided": 0.6577,
+    "mean_ci95_block_boot": [
+      -3.235,
+      2.191
+    ],
+    "net_bidask_pips_per_day": -0.613,
+    "net_spec4_pips_per_day": -0.644,
+    "net_costs_x1_5_pips_per_day": -0.683,
+    "net_costs_x2_pips_per_day": -0.721,
+    "lead": false
+  },
+  "recorded_in": "R857"
 }

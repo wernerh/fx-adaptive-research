@@ -147,3 +147,6 @@ Session definitions used everywhere are in docs/SPEC.md section 2. Do not use an
 ### 2026-12-17 R813: 0.1% directional changes in EUR/USD 1-minute mid closes (E053, dev) [EXP]
 - 25,140 trends on dev; 21,316 reached the overshoot levels. Fading them to the opposite confirmation: mean +0.605 pips mid (n 16594), SPEC 4
   net +0.093, x1.5 -0.163; median hold 47 min. Small gross short-run reversal, sub-cost at x1.5. See experiments/2026-12-17_E053_dc_overshoot.
+### 2026-12-19 R857: FRAMA (N = 131) on daily EUR/USD 16:00 NY closes (E054, dev) [EXP]
+- 1290 test days 2016-2020: mean fractal dimension 1.533, mean alpha 0.1425 (median 0.0762), median |close - FRAMA| 59.77 pips, 197 sign
+  flips, 6.35 days per position. Sign agreement with 12-month momentum (E019) 0.5899. See experiments/2026-12-19_E054_frama.
