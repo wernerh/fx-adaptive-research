@@ -10909,3 +10909,13 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) One Kyoto hit returned only the repository home page, so it was not read; other hits already logged or not opened. (b) Mostly pricing papers and patents. (c) Forecast
   errors or illustrations only, or no currency. (d) The two EUR/USD-relevant families were already logged. (e) No lagged currency predictor in the part read; several hits not opened.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R867 (not an item; no item added)
+- 2026-12-20 R867 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches plus two follow-ups:
+  (a) symbolic regression / gene expression programming; (b) graph neural networks; (c) realized semivariance, signed jumps, rough volatility;
+  (d) natural disasters; (e) language-model sentiment on central bank news -> EUR/USD.
+- Closest candidate: genetic programming on next-day EUR/USD, Vasilakis et al. 2013 (a). **Not added:** only the abstract was reached; the evolved formula, period and costs
+  are unknown, and evolving our own formula would be our own rule, not the published one. A sister study on yen and sterling reports profits vanish after costs.
+- (b) The only on-topic hit was already logged. (c) The main hits were already logged; the others (volatility papers by title) not opened. (d) Quarterly country panels, EUR/USD only a control.
+  (e) One new thesis, 48 FOMC events, no cost model in the parts read; other hits already logged.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).

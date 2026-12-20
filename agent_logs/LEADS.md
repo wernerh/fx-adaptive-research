@@ -23,3 +23,8 @@ _No leads yet._
   [ZipLime/us-economic-events](https://huggingface.co/datasets/ZipLime/us-economic-events) (official US release times, 2010+, no key).
   Only its description page was read; the data are unchecked. It has no consensus values, so B6 stays blocked.
 - Decision needed (human): approve or refuse this third-party source for B12, given that BLS refused our runner (R024).
+
+### 2026-12-20 R867: update to the R601 notice (deadline, not a new notification)
+- The batch workflow now restores price data from the GitHub artifact `eurusd-m1-parquet`, which **expires 2027-02-05**. Dukascopy refused
+  a fresh download from the runner (HTTP 403, R812). After expiry, new experiments may have no data source.
+- Decision needed (human): choose a durable place for a data copy before 2027-02-05 (only matters if the project continues).
