@@ -10919,3 +10919,13 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b) The only on-topic hit was already logged. (c) The main hits were already logged; the others (volatility papers by title) not opened. (d) Quarterly country panels, EUR/USD only a control.
   (e) One new thesis, 48 FOMC events, no cost model in the parts read; other hits already logged.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R868 (not an item; no item added)
+- 2026-12-20 R868 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) cross-currency basis changes; (b) Turtle channel breakout; (c) VIX futures / option-implied term structure; (d) overnight gap reversal;
+  (e) Benford / digit clustering -> EUR/USD.
+- Closest candidate: hourly Turtle breakout, "AdTurtle" (b). **Not added:** under six months of data inside our dev block, three of four classic settings lose on EUR/USD,
+  no cost model stated. Picking the one winning setting would be selection on our own dev dates.
+- (a) Same-week relation only; other hits already logged or not opened. (c) One in-sample monthly regression on OTC option data we do not hold, and one paper on volatility premia.
+  (d) The unlogged hit opened covers US stocks; one other unlogged hit not opened. (e) Fix-manipulation screen and equity indices, no forecast; two other unlogged hits not opened.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
