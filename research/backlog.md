@@ -10879,3 +10879,14 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Every on-topic hit was already logged; none re-opened. (b) The only hits were TradingView scripts; the one opened reports about zero average result before costs on
   equity-index futures. (d) One hit (ECB WP 859) could not be fetched; other unlogged hits not opened. (e) Hits were macro-announcement or fundamentals papers, not earnings; one secondary page opened.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R864 (not an item; no item added)
+- 2026-12-20 R864 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) on-balance / tick volume rules; (b) gradient boosting; (c) chaos / Lyapunov local prediction; (d) futures trading halts;
+  (e) corporate cash-flow hedging with time-varying equity beta -> EUR/USD.
+- Closest candidate: technical rules on currency pair spreads, Psaradellis 2017 (a). **Not added:** best rules are picked from 18,412 on spreads, not on EUR/USD,
+  and no fixed EUR/USD rule appears in the part read (first 100k of ~353k characters).
+- (b) On-topic hits were already logged; the three new ones opened cover US equities. (c) Simulated systems, drachma and Taiwan dollar; no trading results. (d) Hits were mostly news on
+  the 2025-11-28 CME outage, after our dev and val blocks and a single event; not opened. (e) One hit already logged; the others, on equity exposure and currency
+  hedging by title, not opened.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
