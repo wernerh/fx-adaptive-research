@@ -10929,3 +10929,13 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Same-week relation only; other hits already logged or not opened. (c) One in-sample monthly regression on OTC option data we do not hold, and one paper on volatility premia.
   (d) The unlogged hit opened covers US stocks; one other unlogged hit not opened. (e) Fix-manipulation screen and equity indices, no forecast; two other unlogged hits not opened.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R869 (not an item; no item added)
+- 2026-12-20 R869 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) head-and-shoulders patterns; (b) nearest-neighbour prediction; (c) point-and-figure charts; (d) terror attacks; (e) RSI / stochastic oscillator -> EUR/USD.
+  All five had some earlier mention in research/; (b) and (d) were also searched in R838-R839. Little new was found.
+- Closest candidate: double tops and bottoms on 5-minute EUR/USD, Ben Omrane & Van Oppens 2004 (a, c). **Not added:** the paper's own gross profit (about 1 bp per trade)
+  is below its own cost estimate (3 to 5 bp).
+- (b) Hits already logged or not opened; one logged link returned only a repository login page. (d) EUR/USD coefficient not significant (p 0.59) in the one new thesis with a figure;
+  one further hit (ZBW archive) redirected and could not be opened. (e) Stock indices, rouble or rate futures; other hits already logged or not opened.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
