@@ -10890,3 +10890,12 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   the 2025-11-28 CME outage, after our dev and val blocks and a single event; not opened. (e) One hit already logged; the others, on equity exposure and currency
   hedging by title, not opened.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R865 (not an item; no item added)
+- 2026-12-20 R865 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) extreme value / tail index; (b) matrix profile and dynamic time warping patterns; (c) Treasury bill supply and convenience yield;
+  (d) survey and dealer disagreement; (e) volume profile / order book imbalance -> EUR/USD.
+- Closest candidate: low-volume next-day reversal, Cespa et al. (e). **Not added:** the family was tested in E033 (NONE on dev) and is closed.
+- (a) Describes tail risk, gives no direction. (b) EUR/USD hits report accuracy only or pick settings on the evaluation data. (c) Several hits
+  already logged; the others not opened. (d) Pooled monthly or 24-month results on proprietary survey data.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
