@@ -10899,3 +10899,13 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (a) Describes tail risk, gives no direction. (b) EUR/USD hits report accuracy only or pick settings on the evaluation data. (c) Several hits
   already logged; the others not opened. (d) Pooled monthly or 24-month results on proprietary survey data.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R866 (not an item; no item added)
+- 2026-12-20 R866 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) support vector machines; (b) barrier options / structured products; (c) singular spectrum analysis and empirical mode decomposition;
+  (d) quantile and expectile regression; (e) margin calls and central clearing -> EUR/USD.
+- Closest candidate: neural network + SVM, 12:00 to 16:30 EUR/USD, Amaral (a). **Not added:** one test year (2019, inside our dev block), the best of four strategies
+  chosen on that year, confidence cut-offs not published. Filling the gaps ourselves would be our own rule, not the published one.
+- (a) One Kyoto hit returned only the repository home page, so it was not read; other hits already logged or not opened. (b) Mostly pricing papers and patents. (c) Forecast
+  errors or illustrations only, or no currency. (d) The two EUR/USD-relevant families were already logged. (e) No lagged currency predictor in the part read; several hits not opened.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
