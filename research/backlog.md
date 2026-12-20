@@ -10939,3 +10939,12 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b) Hits already logged or not opened; one logged link returned only a repository login page. (d) EUR/USD coefficient not significant (p 0.59) in the one new thesis with a figure;
   one further hit (ZBW archive) redirected and could not be opened. (e) Stock indices, rouble or rate futures; other hits already logged or not opened.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R870 (not an item; no item added)
+- 2026-12-20 R870 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Five standard searches:
+  (a) sovereign CDS; (b) opening-range / previous-day breakout rules; (c) bank stock returns; (d) heat waves / meteor showers; (e) repo and funding stress -> EUR/USD.
+- Closest candidate: daily sovereign default risk, Foroni, Ravazzolo & Sadaba 2017 (a). **Not added:** the paper gives no sign, its gain is an MSPE ratio of 0.995
+  with no costs, and we hold no CDS data. Swapping in another default-risk proxy would be our own rule, not the published one.
+- (b) The only new hit covers equity indices. (c) The new hit opened covers US bank volatility; two others were behind bot protection. (d) All hits from known hosts already
+  logged, or copies of logged volatility papers; none opened. (e) Repo and banking studies, no EUR/USD rule; Du-Strasser-Verdelhan 2025 still unopened.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
