@@ -5184,3 +5184,14 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None for an item (contemporaneous, needs consensus data we do not hold). **Status:** VERIFIED (PDF, model summary).
 - NFIB small business optimism release -> FX search: fxblue, CME/Econoday, XTB, mql5 and tradingeconomics pages are calendar/news only, no study; not cited.
 - EIA weekly crude inventory release -> exchange rate search: Risk.net JEM 2018.174, IAEE ej44-5 Xu and Bank of Canada SWP 2020-8 already logged (not re-opened); Adelaide hdl 141224, vlex and mountainscholar not opened, not cited.
+
+### Searches in R887 (added 2026-12-23 R887; three new sources opened)
+- US existing home sales release -> intraday EUR/USD search: mnimarkets, xtb and dukascopy marketwatch pages are news only, not cited.
+  Opened: [Elam, "How to trade the US Existing Home Sales with EUR/USD", FXStreet, June 2018](https://fxstreet.com/analysis/how-to-trade-the-us-existing-home-sales-with-eur-usd-201806191622) (web-fetch, model-extracted summary). Commentary: proprietary "Market Impact Tool" ranges, last five releases, no test, no costs.
+  **Relevance:** None for an item. **Status:** VERIFIED (commentary, not evidence).
+- Bank of England MPC announcement spillover search: CESifo PDF and ifo pages redirected and needed permission (not opened); BoE UKMPD files, Warwick WRAP, IJCB, LSE CFM, Boston Fed PPB 13-7 not opened, not cited.
+  New source opened: [Melvin, Saborowski, Sager & Taylor, "Bank of England Interest Rate Announcements and the Foreign Exchange Market", CESifo WP 2613, 2009 (RePEc page)](https://econpapers.repec.org/RePEc:ces:ceswps:_2613) (abstract page only, web-fetch, model-extracted summary). MPC first decade; higher volatility on surprise decision days; 5-minute Markov-switching informed vs liquidity regimes; "some limited market positioning just prior to the announcement". EUR/USD not mentioned; no lagged rule, OOS or costs.
+  **Relevance:** None for an item. **Status:** VERIFIED (abstract page only; full PDF not opened).
+- Fed dollar swap-line search: Kloks (Boston Fed / EBA 2025) and DNB WP 752 already logged (not re-opened); BIS Ferrara, AER: Insights 20230667, BoE swap-line micro evidence, CEPS June 2020 not opened, not cited.
+  New source opened: [Kekre & Lenel, "The High Frequency Effects of Dollar Swap Lines", NBER WP 31901, November 2023](https://nber.org/system/files/working_papers/w31901/revisions/w31901.rev0.pdf) (web-fetch, stored copy, model-extracted summary, not checked by eye). Eight announcements (2007-2010, 2020-2021), window -10 to +20 minutes; dollar depreciates vs all currencies except JPY; EUR spot -70 bp cumulative over 19-20 March 2020 (sign convention per Table 1, not checked by eye). Contemporaneous only, no lagged test, no rule, no costs.
+  **Relevance:** None for an item (eight events, contemporaneous). **Status:** VERIFIED (PDF, model summary).

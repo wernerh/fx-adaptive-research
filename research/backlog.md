@@ -11063,3 +11063,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) the one new source opened (Bartolini-Goldberg-Sacarny 2008, FRBNY CI 14-6) is a contemporaneous surprise-response study, 1998-2007, Empire survey not covered,
   no lagged test, no costs, consensus data not held; rest news pages. (b) calendar/news pages only, no study. (c) study hits already logged; oil channel not re-opened.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R887 (not an item; no item added)
+- 2026-12-23 R887 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) US existing home sales release -> intraday EUR/USD; (b) Bank of England MPC announcement spillover -> EUR/USD; (c) Fed dollar swap-line usage / announcements -> EUR/USD.
+- **Not added:** (a) the one page opened (FXStreet 2018 trade setup) is commentary, five releases, no test, no costs; rest news pages; a surprise sign would need consensus data we do not hold.
+  (b) the one new source opened (Melvin-Saborowski-Sager-Taylor, CESifo WP 2613, RePEc abstract page) is GBP volatility / regime switching on MPC days, EUR/USD not mentioned, no lagged rule or costs.
+  (c) the one new source opened (Kekre & Lenel, NBER w31901) is a contemporaneous minute-level event study of eight swap-line announcements, no lagged test, no rule, no costs; too few events (R090 power floor).
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
