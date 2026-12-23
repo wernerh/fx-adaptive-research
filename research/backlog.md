@@ -11048,3 +11048,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   Mazidi 2021 (UZH master's thesis), which is contemporaneous FOMC-minutes / ECB-accounts tone regressions, no lagged test, no rule, no costs, tone data not held.
   (c) commentary and broker FAQ pages only, no test; a few events per year (R090 power floor).
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R885 (not an item; no item added)
+- 2026-12-23 R885 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) Kalman-filter / state-space trend on EUR/USD; (b) Ichimoku cloud rule on EUR/USD; (c) single-pair daily time-series momentum with costs.
+- **Not added:** (a) all study hits already logged; no Kalman EUR/USD study with holdout and costs; a hand-picked filter would be a free parameter search.
+  (b) broker/commentary pages only; study hits already logged. (c) three new sources opened (Dagenais 2020 HEC thesis, Melvin-Pan-Wikstrom CESifo 8143,
+  Baltas-Kosowski 2015): cross-sectional or futures-panel, in-sample, and monthly TSMOM already tested in B16/E019 (NONE).
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
