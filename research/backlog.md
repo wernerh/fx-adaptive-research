@@ -11018,3 +11018,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) and (c) broker, news and ECB profile pages only, no study; (b) the one new source opened (Goldberg & Grisse, FRBNY SR 626) is contemporaneous
   responses only, time-varying sign/size, no lagged test, no costs. A release-surprise sign would also need consensus data we do not hold.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R881 (not an item; no item added)
+- 2026-12-23 R881 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) US Conference Board Leading Economic Index release -> EUR/USD; (b) Japanese fiscal year-end (March) repatriation -> EUR/USD; (c) Eurogroup meetings -> EUR/USD.
+- **Not added:** (a) news and press-release pages only, no study; (b) commentary on USD/JPY only, and the one new source opened (OeNB MoP Q1/05) is contemporaneous
+  event reactions plus an untested illustrative trend backtest; one event per year (R090 power floor); (c) sources already logged, rest are calendars.
+- Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
