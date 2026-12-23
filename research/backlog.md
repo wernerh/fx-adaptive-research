@@ -11071,3 +11071,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) the one new source opened (Melvin-Saborowski-Sager-Taylor, CESifo WP 2613, RePEc abstract page) is GBP volatility / regime switching on MPC days, EUR/USD not mentioned, no lagged rule or costs.
   (c) the one new source opened (Kekre & Lenel, NBER w31901) is a contemporaneous minute-level event study of eight swap-line announcements, no lagged test, no rule, no costs; too few events (R090 power floor).
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R888 (not an item; no item added)
+- 2026-12-23 R888 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) London lunchtime (12:00-13:00 London) intraday reversal in EUR/USD; (b) volatility-managed (Moreira-Muir style) trend on a single FX pair with costs; (c) December / "Santa Claus" EUR/USD seasonality.
+- **Not added:** (a) hits were the Krohn / KMW fixing papers (already tested E022-E025, E032), a BoC staff WP already logged and FXStreet / investingLive commentary (not opened, not evidence).
+  (b) the one new source opened (Chernov-Dahlquist-Lochstoer, NBER w32900) is a multi-currency portfolio study; other hits already logged; no single-pair vol-managed EUR/USD test.
+  (c) broker seasonality pages only (IBKR / FOREX.com, not studies, not opened); December angle already closed (R190-era notes ~line 2229: 6 Decembers on dev, R090 power floor).
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
