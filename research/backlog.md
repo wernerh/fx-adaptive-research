@@ -10948,3 +10948,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - (b) The only new hit covers equity indices. (c) The new hit opened covers US bank volatility; two others were behind bot protection. (d) All hits from known hosts already
   logged, or copies of logged volatility papers; none opened. (e) Repo and banking studies, no EUR/USD rule; Du-Strasser-Verdelhan 2025 still unopened.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R871 (not an item; no item added)
+- 2026-12-23 R871 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) ZEW release reaction; (b) Jackson Hole symposium; (c) ECB blackout / quiet period -> EUR/USD (ZEW and Jackson Hole had no entries in academic_studies.md).
+- Closest candidate: Jackson Hole speech day (b). **Not added:** broker commentary only, mean +0.2% with a much smaller median, no test, about five dev events.
+- (a) News-wire pages only. (c) DP15735 already logged; no sign or currency.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).

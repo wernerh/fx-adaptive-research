@@ -5078,3 +5078,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - [Salisu et al., University of Pretoria WP 2024-44](https://www.up.ac.za/media/shared/61/WP/wp_2024_44.zp257113.pdf): policy uncertainty and US bank stock volatility. No currency. **Not relevant.**
 - [Opening-range breakout replication, MQL5 blog](https://www.mql5.com/en/blogs/post/776235) (practitioner blog, not peer reviewed): five equity indices, 2015-2026; gross positive, four of five negative net of costs. No EUR/USD. **Not relevant.**
 - Not readable (bot-protection page, not circumvented): openaccess.city.ac.uk 15794 and osuva.uwasa.fi c7c8caca. Du, Strasser & Verdelhan (August 2025): same redirect and permission timeout as before. Contents unknown, not used as evidence.
+
+### Sources opened in R871 (added 2026-12-23 R871; model-extracted summaries, not checked by eye)
+- [FOREX.com, "Jackson Hole FX returns and volatility analysis"](https://www.forex.com/en/news-and-analysis/jackson-hole-fx-returns-volatility-analysis-for-usd-dollar-fx-majors/) (broker commentary, not peer reviewed): Jackson Hole speech days since 1998; EUR/USD mean speech-day return about +0.2% but median much smaller, "limited directional consistency"; no significance test, no costs; one event per year (~5 in dev). **Not admissible** (no test, below the R090 power floor).
+- Gnan & Rieder, CEPR DP15735 (already logged R265): re-opened; blackout-period breaches move markets, no sign, no currency. **No new rule.**
+- ZEW search: only news-wire release pages (FXStreet, Dukascopy commentary); no study with a signed lagged EUR/USD effect found. Not used as evidence.
