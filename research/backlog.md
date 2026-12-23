@@ -11025,3 +11025,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) news and press-release pages only, no study; (b) commentary on USD/JPY only, and the one new source opened (OeNB MoP Q1/05) is contemporaneous
   event reactions plus an untested illustrative trend backtest; one event per year (R090 power floor); (c) sources already logged, rest are calendars.
 - Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R882 (not an item; no item added)
+- 2026-12-23 R882 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) Chicago PMI release -> intraday EUR/USD; (b) US Treasury quarterly refunding -> dollar / EUR/USD; (c) "dollar smile" risk-on/risk-off -> EUR/USD predictability.
+- **Not added:** (a) broker and news pages only, no study; (b) the one new source opened (Somogyi-Wallen-Xu 2025) tests bond yields around auctions, no FX result;
+  (c) the one new source opened (Della Corte-Gao-Jeanneret 2022) is in-sample monthly-plus panel risk premia, no rule; rest already logged or commentary.
+- Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
