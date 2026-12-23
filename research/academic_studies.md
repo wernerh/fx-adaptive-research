@@ -5127,3 +5127,10 @@ US session. That is unproven, which is exactly why E001 comes first.
 - ISM manufacturing PMI release search: news-wire and broker pages only (fxstreet.com release previews, dukascopy.com, mexc.com); no study found. Not used as evidence.
 - Halloween / "sell in May" FX search: [Lien, "Should you sell euro and go away?", investing.com 2016](https://uk.investing.com/analysis/should-you-sell-euro-and-go-away-200127016) opened via web-fetch (model-extracted, not checked by eye): broker commentary, EUR/USD fell in 8 of the last 10 Mays, no mean, test or costs. Other hits are equity Halloween studies (iscte-iul.pt) or broker blogs. Not used as evidence.
 - Turn-of-the-month FX search: Kumar 2015 (IJMF), Kumar 2018 (SEF), Ştefănescu & Dumitriu (MPRA 99365), JBEF 2016 (beexfi v10) and the Brunel 2005 paper all already logged; not re-opened.
+
+### Searches in R880 (added 2026-12-23 R880; one new study opened)
+- German industrial production release search: broker and news-wire pages only (xtb.com flash notes, fxstreet.com release pages); no study found. Not used as evidence.
+- US productivity / unit labor costs search: xtb.com and fxstreet.com news pages; Fed IFDP 823 and Norges Bank Staff Memo 5/2026 already logged (not re-opened); NBER w19523 not opened, not cited.
+  New source opened: [Goldberg & Grisse, "Time Variation in Asset Price Responses to Macro Announcements", FRBNY Staff Report 626, Aug 2013](https://www.newyorkfed.org/research/staff_reports/sr626.pdf) (opened via web-fetch, model-extracted summary, not checked by eye). Intraday EUR/USD, GBP/USD and US/DE/FR/UK yields around 8:30 US releases, 2000-2011; contemporaneous responses only (8:25-8:35 and to 16:00), time-varying with VIX and policy rate. No lagged predictability, OOS or cost test.
+  **Relevance:** None for an item (same-day reaction, no rule; instability argues against a fixed-sign release rule). **Status:** VERIFIED (PDF, model summary).
+- Euro area M3 money supply search: ECB author-profile pages only; no study found. Not used as evidence.

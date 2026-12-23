@@ -11011,3 +11011,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) the one FX page opened is broker commentary (8 of 10 Mays down), no test or costs; one event per year per half (R090 power floor).
   (c) all hits already logged (turn-of-month line closed earlier, see ~line 453).
 - Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R880 (not an item; no item added)
+- 2026-12-23 R880 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) German industrial production release -> intraday EUR/USD; (b) US productivity / unit labor costs release -> EUR/USD; (c) euro area M3 money supply release -> EUR/USD.
+- **Not added:** (a) and (c) broker, news and ECB profile pages only, no study; (b) the one new source opened (Goldberg & Grisse, FRBNY SR 626) is contemporaneous
+  responses only, time-varying sign/size, no lagged test, no costs. A release-surprise sign would also need consensus data we do not hold.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
