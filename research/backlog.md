@@ -11003,3 +11003,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) calendar and news-wire pages only, no study; (b) FRBNY Staff Report 828 already logged (backlog line ~7481), other hits broker explainers;
   (c) ECB / national central bank press releases only (statistics, not evidence). A release-surprise sign would also need consensus data we do not hold.
 - Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R879 (not an item; no item added)
+- 2026-12-23 R879 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) US ISM manufacturing PMI release -> intraday EUR/USD; (b) Halloween / "sell in May" seasonality -> EUR/USD; (c) turn-of-the-month effect -> EUR/USD.
+- **Not added:** (a) release previews and news pages only, no study; a surprise sign would also need consensus data we do not hold.
+  (b) the one FX page opened is broker commentary (8 of 10 Mays down), no test or costs; one event per year per half (R090 power floor).
+  (c) all hits already logged (turn-of-month line closed earlier, see ~line 453).
+- Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).

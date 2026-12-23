@@ -5122,3 +5122,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - Philadelphia Fed survey search: calendar and news-wire pages only (fxblue.com, cmegroup.com Econoday, fxstreet.com, rttnews.com); no study found. Not used as evidence.
 - PBOC fixing search: FRBNY Staff Report 828 already logged (not re-opened); others forex.com explainer pages. Not used as evidence.
 - Euro area balance of payments search: ECB monthly BoP press releases (ecb.europa.eu, banque-france.fr, bde.es mirrors); statistics releases, not studies. Not used as evidence.
+
+### Searches in R879 (added 2026-12-23 R879; one commentary page opened, no study)
+- ISM manufacturing PMI release search: news-wire and broker pages only (fxstreet.com release previews, dukascopy.com, mexc.com); no study found. Not used as evidence.
+- Halloween / "sell in May" FX search: [Lien, "Should you sell euro and go away?", investing.com 2016](https://uk.investing.com/analysis/should-you-sell-euro-and-go-away-200127016) opened via web-fetch (model-extracted, not checked by eye): broker commentary, EUR/USD fell in 8 of the last 10 Mays, no mean, test or costs. Other hits are equity Halloween studies (iscte-iul.pt) or broker blogs. Not used as evidence.
+- Turn-of-the-month FX search: Kumar 2015 (IJMF), Kumar 2018 (SEF), Ştefănescu & Dumitriu (MPRA 99365), JBEF 2016 (beexfi v10) and the Brunel 2005 paper all already logged; not re-opened.
