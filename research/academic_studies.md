@@ -5111,3 +5111,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - JOLTS search: news-wire and broker pages only (fxstreet.com, liquidityfinder.com, titanfx.com, fxnx.com); no study found. Not used as evidence.
 - PCE search: news-wire and broker pages only (fxstreet.com, xtb.com); no study found. Not used as evidence.
 - Euro area GDP flash search: calendars and news pages only (caxton.io, cmegroup.com Econoday, fxstreet.com, tmgm.com, xtb.com, poundsterlinglive.com); no study found. Not used as evidence.
+
+### Sources opened in R877 (added 2026-12-23 R877; model-extracted summaries, not checked by eye)
+- [Takahashi, "Returns and Order Flow Imbalances: Intraday Dynamics and Macroeconomic News Effects", arXiv 2508.06788](https://arxiv.org/pdf/2508.06788): S&P 500 E-mini futures only (CME BBO, 2008-2013); OFI from best bid/ask price and size changes (Cont et al. 2014); SVAR, shocks dissipate within about one second; no lagged OFI-to-return predictability test, no trading rule, no costs. **Not EUR/USD; no signed lagged rule.**
+- Bund auction search: investing.com / fxstreet.com / vtmarkets.com / dukascopy.com release and commentary pages only; no study found. Not used as evidence.
+- Order flow search: Marsh-Miao (City 12154), NBER f121921, AEA 2009 pdfid 301, Fed IFDP 830, Lechner & Nolte (Konstanz) already logged; other arXiv hits are equity microstructure. Not re-opened.
+- sentix search: fxstreet.com / fxblue.com / vtmarkets.com release pages only; no study found. Not used as evidence.

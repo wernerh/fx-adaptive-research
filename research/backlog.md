@@ -10989,3 +10989,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** all three returned news-wire, broker and calendar pages only, no study with a signed, lagged EUR/USD effect.
   A surprise sign would also need consensus data we do not hold.
 - Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R877 (not an item; no item added)
+- 2026-12-23 R877 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) German Bund auction results -> intraday EUR/USD; (b) order flow imbalance -> intraday EUR/USD returns; (c) sentix investor confidence release -> EUR/USD.
+- **Not added:** (a) and (c) news-wire, broker and calendar pages only, no study; (b) the one new source opened (Takahashi, arXiv 2508.06788) is S&P 500 E-mini only,
+  contemporaneous impact dissipating within ~1 second, no lagged predictability test, no costs; an OFI signal would also need order-book sizes we do not hold.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
