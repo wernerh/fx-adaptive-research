@@ -10968,3 +10968,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) the two new sources opened are unsigned (yield-curve factors; volatility and symmetric jumps after official statements), other hits already logged;
   (b) and (c) news-wire and broker pages only, no study; (c) would also need consensus surprise data we do not hold.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R874 (not an item; no item added)
+- 2026-12-23 R874 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) University of Michigan sentiment release -> intraday EUR/USD; (b) US durable goods / housing starts surprises -> EUR/USD; (c) European Council / Eurogroup meeting days -> EUR/USD.
+- Closest candidate: European Council summit days, Fahrholz & Schneider 2012 (c). **Not added:** summit mean effect on the euro-dollar risk premium not significant, daily 2001-2005, no rule, no costs.
+- (a) Hits already logged or news pages. (b) Broker / news-wire pages only, no study; a surprise sign would also need consensus data we do not hold.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).

@@ -5095,3 +5095,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - ECB accounts search: other hits (BdE DT 2431, FAU WP 2025-23, BdF WP859, ECB WP 2281, Berkeley undergraduate project) already logged; not re-opened.
 - US Treasury auction search: news-wire and broker pages only (investinglive.com, fxstreet.com, forex.com, saxo, stonex, ebc.com); no study found. Not used as evidence.
 - German state CPI search: news-wire and broker pages only (continuumeconomics.com, xtb.com, investinglive.com, newsquawk.com, fxstreet.com); a release-surprise sign would also need consensus data we do not hold. Not used as evidence.
+
+### Sources opened in R874 (added 2026-12-23 R874; model-extracted summaries, not checked by eye)
+- [Fahrholz & Schneider, "A not so delicate sound of Europeanness... and the euro-dollar risk premium", Bank i Kredyt 43(1), 5-26 (2012)](https://kops.uni-konstanz.de/bitstreams/40e11448-eb46-46c9-97fb-5ea485c4e3b1/download): daily 2001-2005 (1,061 obs), CGARCH on the UIP-deviation risk premium (EFFR/EONIA), European Council summits, Commission and ECOFIN events; summit mean and variance coefficients not significant ("scheduled gatherings on the European level do not exert any significant influence"); no trading rule, costs set aside. **No signed rule.**
+- Michigan sentiment search: Fed IFDP 823, Cardiff a2006_4 / eprints 22759, 33529, Cagliesi et al. (Bologna / Greenwich) already logged; others xtb.com / Kellogg Insight news pages. Not re-opened, not used as evidence.
+- Durable goods / housing starts search: broker and news pages only (fxstreet.com, xtb.com); no study found. Not used as evidence.
+- EU summit search: LSE EUROPP blog (eprint 72262), BdF WP859, BdE DT 2431 already logged; consilium.europa.eu meeting calendars and fxblue calendar item are schedules, not evidence.
