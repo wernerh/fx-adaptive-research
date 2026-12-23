@@ -11040,3 +11040,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   TLTROIII bond-yield event study, no FX result, no lagged test, no costs; one event; (c) the one new source opened (Bernhard & Ebner, SNB WP 2016-09, abstract page) is
   CHF and Swiss assets only, contemporaneous; SNB WP 2020-18 and SJES s41937-023-00117 already logged.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R884 (not an item; no item added)
+- 2026-12-23 R884 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) euro area flash PMI release -> intraday EUR/USD; (b) Fed officials' speeches -> EUR/USD; (c) Asian holidays (Golden Week / Lunar New Year) liquidity -> EUR/USD.
+- **Not added:** (a) news and broker pages only, no study; a surprise sign would also need consensus data we do not hold. (b) all study hits already logged except
+  Mazidi 2021 (UZH master's thesis), which is contemporaneous FOMC-minutes / ECB-accounts tone regressions, no lagged test, no rule, no costs, tone data not held.
+  (c) commentary and broker FAQ pages only, no test; a few events per year (R090 power floor).
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
