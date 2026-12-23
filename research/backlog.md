@@ -11032,3 +11032,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) broker and news pages only, no study; (b) the one new source opened (Somogyi-Wallen-Xu 2025) tests bond yields around auctions, no FX result;
   (c) the one new source opened (Della Corte-Gao-Jeanneret 2022) is in-sample monthly-plus panel risk premia, no rule; rest already logged or commentary.
 - Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R883 (not an item; no item added)
+- 2026-12-23 R883 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) Bank of Japan policy announcement -> intraday EUR/USD spillover; (b) ECB TLTRO announcements / repayments -> euro exchange rate; (c) Swiss National Bank / foreign UMP announcement spillover -> EUR/USD.
+- **Not added:** (a) news-wire and bank commentary pages only (EUR/JPY reactions), no study; (b) the one new source opened (Mosk & Vassallo, ECB WP 2982) is a same-window
+  TLTROIII bond-yield event study, no FX result, no lagged test, no costs; one event; (c) the one new source opened (Bernhard & Ebner, SNB WP 2016-09, abstract page) is
+  CHF and Swiss assets only, contemporaneous; SNB WP 2020-18 and SJES s41937-023-00117 already logged.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
