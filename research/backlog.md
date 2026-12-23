@@ -11056,3 +11056,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) broker/commentary pages only; study hits already logged. (c) three new sources opened (Dagenais 2020 HEC thesis, Melvin-Pan-Wikstrom CESifo 8143,
   Baltas-Kosowski 2015): cross-sectional or futures-panel, in-sample, and monthly TSMOM already tested in B16/E019 (NONE).
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R886 (not an item; no item added)
+- 2026-12-23 R886 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) Empire State manufacturing survey release -> intraday EUR/USD; (b) NFIB small business optimism release -> FX; (c) EIA weekly crude inventory release -> exchange rates.
+- **Not added:** (a) the one new source opened (Bartolini-Goldberg-Sacarny 2008, FRBNY CI 14-6) is a contemporaneous surprise-response study, 1998-2007, Empire survey not covered,
+  no lagged test, no costs, consensus data not held; rest news pages. (b) calendar/news pages only, no study. (c) study hits already logged; oil channel not re-opened.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
