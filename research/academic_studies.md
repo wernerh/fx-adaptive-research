@@ -5117,3 +5117,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - Bund auction search: investing.com / fxstreet.com / vtmarkets.com / dukascopy.com release and commentary pages only; no study found. Not used as evidence.
 - Order flow search: Marsh-Miao (City 12154), NBER f121921, AEA 2009 pdfid 301, Fed IFDP 830, Lechner & Nolte (Konstanz) already logged; other arXiv hits are equity microstructure. Not re-opened.
 - sentix search: fxstreet.com / fxblue.com / vtmarkets.com release pages only; no study found. Not used as evidence.
+
+### Searches in R878 (added 2026-12-23 R878; no new source opened)
+- Philadelphia Fed survey search: calendar and news-wire pages only (fxblue.com, cmegroup.com Econoday, fxstreet.com, rttnews.com); no study found. Not used as evidence.
+- PBOC fixing search: FRBNY Staff Report 828 already logged (not re-opened); others forex.com explainer pages. Not used as evidence.
+- Euro area balance of payments search: ECB monthly BoP press releases (ecb.europa.eu, banque-france.fr, bde.es mirrors); statistics releases, not studies. Not used as evidence.
