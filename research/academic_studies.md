@@ -5083,3 +5083,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - [FOREX.com, "Jackson Hole FX returns and volatility analysis"](https://www.forex.com/en/news-and-analysis/jackson-hole-fx-returns-volatility-analysis-for-usd-dollar-fx-majors/) (broker commentary, not peer reviewed): Jackson Hole speech days since 1998; EUR/USD mean speech-day return about +0.2% but median much smaller, "limited directional consistency"; no significance test, no costs; one event per year (~5 in dev). **Not admissible** (no test, below the R090 power floor).
 - Gnan & Rieder, CEPR DP15735 (already logged R265): re-opened; blackout-period breaches move markets, no sign, no currency. **No new rule.**
 - ZEW search: only news-wire release pages (FXStreet, Dukascopy commentary); no study with a signed lagged EUR/USD effect found. Not used as evidence.
+
+### Sources opened in R872 (added 2026-12-23 R872; model-extracted summaries, not checked by eye)
+- [Caporale & Plastun, "Witching Days and Abnormal Profits in the US Stock Market", Brunel WP 2117 (Oct 2021)](https://www.brunel.ac.uk/economics-finance-and-accounting/research/pdf/2117-Oct-GMC-Witching.pdf): US equity indices only (2000-2021), no FX; simulation ignores costs. **No EUR/USD rule.**
+- FX option expiry / 10am NY cut search: only daily expiry-level listings (investinglive.com, newsquawk.com); no study of pinning in EUR/USD spot found. Not used as evidence.
+- Christmas / year-end holiday search: broker and blog seasonality pages only (earnforex.com, fxstreet.com, khaleejtimes.com); IBKR December-seasonality page redirected and its permission request timed out (not read). One event per year, below the R090 power floor anyway. Not used as evidence.

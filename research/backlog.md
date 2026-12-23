@@ -10955,3 +10955,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: Jackson Hole speech day (b). **Not added:** broker commentary only, mean +0.2% with a much smaller median, no test, about five dev events.
 - (a) News-wire pages only. (c) DP15735 already logged; no sign or currency.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R872 (not an item; no item added)
+- 2026-12-23 R872 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) FX option expiry / 10am NY cut pinning; (b) triple / quadruple witching -> EUR/USD; (c) Christmas / year-end holiday liquidity -> EUR/USD.
+- **Not added:** (a) expiry listings only, no study; (b) the one paper opened is equities-only with no costs; (c) blog seasonality, one event per year (R090 power floor).
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
