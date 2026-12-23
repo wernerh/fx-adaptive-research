@@ -10975,3 +10975,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - Closest candidate: European Council summit days, Fahrholz & Schneider 2012 (c). **Not added:** summit mean effect on the euro-dollar risk premium not significant, daily 2001-2005, no rule, no costs.
 - (a) Hits already logged or news pages. (b) Broker / news-wire pages only, no study; a surprise sign would also need consensus data we do not hold.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R875 (not an item; no item added)
+- 2026-12-23 R875 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) US weekly initial jobless claims release -> intraday EUR/USD; (b) US retail sales surprises -> EUR/USD; (c) German Ifo business climate release -> EUR/USD.
+- **Not added:** all three returned news-wire and broker release pages only, no study with a signed, lagged EUR/USD effect; Fed IFDP 823 (b) already logged.
+  A surprise sign would also need consensus data we do not hold.
+- Search outcome logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).

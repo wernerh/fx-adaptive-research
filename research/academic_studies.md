@@ -5101,3 +5101,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - Michigan sentiment search: Fed IFDP 823, Cardiff a2006_4 / eprints 22759, 33529, Cagliesi et al. (Bologna / Greenwich) already logged; others xtb.com / Kellogg Insight news pages. Not re-opened, not used as evidence.
 - Durable goods / housing starts search: broker and news pages only (fxstreet.com, xtb.com); no study found. Not used as evidence.
 - EU summit search: LSE EUROPP blog (eprint 72262), BdF WP859, BdE DT 2431 already logged; consilium.europa.eu meeting calendars and fxblue calendar item are schedules, not evidence.
+
+### Searches in R875 (added 2026-12-23 R875; no new source opened)
+- Jobless claims search: news-wire and broker pages only (fxstreet.com, xtb.com, myforex.com); no study found. Not used as evidence.
+- Retail sales search: Fed IFDP 823 (already logged, not re-opened); others news-wire and broker pages (live.euronext.com, fxstreet.com, xtb.com, dukascopy.com). Not used as evidence.
+- Ifo search: fxstreet.com release pages only; no study found. Not used as evidence.
