@@ -5106,3 +5106,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - Jobless claims search: news-wire and broker pages only (fxstreet.com, xtb.com, myforex.com); no study found. Not used as evidence.
 - Retail sales search: Fed IFDP 823 (already logged, not re-opened); others news-wire and broker pages (live.euronext.com, fxstreet.com, xtb.com, dukascopy.com). Not used as evidence.
 - Ifo search: fxstreet.com release pages only; no study found. Not used as evidence.
+
+### Searches in R876 (added 2026-12-23 R876; no new source opened)
+- JOLTS search: news-wire and broker pages only (fxstreet.com, liquidityfinder.com, titanfx.com, fxnx.com); no study found. Not used as evidence.
+- PCE search: news-wire and broker pages only (fxstreet.com, xtb.com); no study found. Not used as evidence.
+- Euro area GDP flash search: calendars and news pages only (caxton.io, cmegroup.com Econoday, fxstreet.com, tmgm.com, xtb.com, poundsterlinglive.com); no study found. Not used as evidence.
