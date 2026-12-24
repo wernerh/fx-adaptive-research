@@ -5276,3 +5276,8 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None for an item. **Status:** VERIFIED. Exchange vendor article, not peer reviewed.
 - 2026-12-24 R904 US bond market (SIFMA) early-close days -> dollar search: SIFMA press releases only (not cited); no study.
 - 2026-12-24 R904 Spanish / French / Italian flash CPI releases -> euro search: MNI previews/reviews, Econoday and Newsquawk headline pages only (not cited); no study.
+- 2026-12-24 R905 Chande Momentum Oscillator -> EUR/USD search; new source opened: [MQL5 blog post 782666, "Grid Chande Momentum Oscillator EA: Stable H1 Back Test Results on 28 Forex Pairs (2020-2026)"](https://www.mql5.com/en/blogs/post/782666). Vendor grid EA, broker real-tick tester, EUR/USD reported among 28 pairs; indicator thresholds and grid rules not disclosed, single full-span run, no out-of-sample split, no significance test, commissions/slippage not stated.
+  **Relevance:** None for an item. **Status:** VERIFIED (page opened). Vendor marketing, not peer reviewed.
+- 2026-12-24 R905 also opened: [QuantifiedStrategies, Chande Momentum Oscillator trading](https://quantifiedstrategies.substack.com/p/chande-momentum-oscillator-trading-08a): SPY only, rules behind paywall, no figures visible. Not usable.
+- 2026-12-24 R905 Pretty Good Oscillator -> forex search: TradingView / vendor indicator pages only (not cited); no study.
+- 2026-12-24 R905 Know Sure Thing -> exchange rates search: only already logged FX technical-rule papers; Strathmore SU+ hit returned a bot-check page (UNVERIFIED, not used).
