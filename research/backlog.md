@@ -11250,3 +11250,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) Osler FRBNY SR 150 and Savaser already logged (stop-loss clustering near round numbers; covered by round-number items).
   (c) arXiv 2411.16244 already logged (volatility, unsigned); other hits are news / broker commentary on EUR/GBP, not EUR/USD, no test, no costs.
 - No new source. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R912 (not an item; no item added)
+- 2026-12-24 R912 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "Efficiency Ratio" 0, "Kaufman" 4, "EU ETS" 2, "Schatz" 5 hits in research/backlog.md):
+  (a) Kaufman efficiency ratio trend filter -> EUR/USD; (b) EU ETS carbon price shocks -> EUR/USD; (c) Schatz / bond-futures intraday lead -> EUR/USD.
+- **Not added:** (a) all study hits already logged (St. Louis Fed WP 1999-016 / 2001-021 / 2006-046, WIFO WP 291 / 325, EconWPA 0512033, Essex 18805, City 13700, NBER w3818, HKU 229640); none tests the efficiency ratio, and KAMA is already covered.
+  (b) IPAM tid=12717 abstract did not load (UNVERIFIED); other hits already logged or study the reverse direction (FX -> carbon); no lagged EUR/USD rule.
+  (c) one new source opened (Chen & Gau, J. Futures Markets 2022): futures lead spot via order flow, no rule, no costs, needs futures order-flow data we do not hold; Eurex hedging paper and NY Fed SR 262 already logged.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
