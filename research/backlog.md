@@ -11159,3 +11159,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) study hits (arXiv 1906.10388, 1609.04640, 1504.06235) already logged; rest FXStreet commentary. (b) the one new source opened (Low, investingLive, 2026-12-04) is a monthly DXY seasonality note, no test, no costs, no EUR/USD; December / year-end angle already closed (annual event below the R090 power floor).
   (c) all study hits already logged (EXFormer arXiv 2512.12727, FEDS 2025-089, Phylaktis-Ehab, Warwick WRAP 180610).
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R900 (not an item; no item added)
+- 2026-12-24 R900 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "Swedish" 3, "Citi surprise" 2, "silver" 6 hits in research/backlog.md):
+  (a) Scandinavian currencies (NOK/SEK) lead-lag -> intraday EUR/USD; (b) Citi economic surprise index -> EUR/USD returns; (c) gold/silver ratio -> dollar next-day returns.
+- **Not added:** (a) the one new source opened (Nguyen 2017, NOVA SBE) is weekly NOK/EUR customer order flow, no EUR/USD, data not held; other study hits already logged.
+  (b) study hits already logged; rest broker commentary; surprise indices not held. (c) the one new source opened (Baur-Beckmann-Czudaj 2017) is monthly, predicts the gold price, not FX; lagged gold already NONE (E042).
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
