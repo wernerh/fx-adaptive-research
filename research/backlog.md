@@ -11145,3 +11145,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) vendor EA / TradingView pages; the one study opened (Papailias & Thomakos WP01/2014) gives only modified-minus-standard MA differences on EUR/USD 2000-2011, no absolute edge, no costs.
   (b) and (c) encyclopaedia / broker / vendor pages only, no study. Adaptive and classic MA trend rules already NONE on dev (E019, E054).
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R898 (not an item; no item added)
+- 2026-12-24 R898 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "GfK" 6, "industrial production" 4, "import prices" 3 hits in research/backlog.md):
+  (a) GfK German consumer climate release -> intraday EUR/USD; (b) euro area / German industrial production surprise -> EUR/USD high-frequency response; (c) US import price index release -> dollar reaction.
+- **Not added:** (a) and (b) calendar / broker news pages only (Investing.com, CME Econoday, XTB, Equiti, FXStreet, TradingView), no study; a surprise sign would need consensus data we do not hold.
+  (c) BLS / USITC / WEF pages are about exchange-rate pass-through into import prices (reverse direction); the one source opened (Swegal, BLS MLR Sept 2025) covers invoicing currency in BLS indexes, no market reaction, no rule.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
