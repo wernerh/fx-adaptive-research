@@ -11234,3 +11234,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) MQL5 forum PDFs, TradingView open-source scripts and FXCM generic backtesting guides only; no study, no costs; not opened, not cited.
   (c) study hits all already logged (core.ac.uk 74373954, Essex 18805, UCT thesis, St. Louis Fed WP 2001-021 / 2011-001 / 2011-021 / 2014-033, NBER w3818, HKU 229640, EconWPA 0512033); none tests the Detrended Price Oscillator. Nothing new opened.
 - No new source. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R910 (not an item; no item added)
+- 2026-12-24 R910 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "%B"/"Percent B" 0, "Rate of Change" 0, "Senior Loan" 2 hits in research/backlog.md):
+  (a) Bollinger %B rule -> EUR/USD; (b) rate-of-change momentum rule -> exchange rates; (c) Fed SLOOS release -> dollar / EUR/USD reaction.
+- **Not added:** (a) Aalto thesis link opened to an archive landing page (UNVERIFIED); other study hits already logged; vendor pages not cited. Bollinger rules are already covered by earlier mean-reversion items.
+  (b) the one new source opened (Schulmeister WIFO WP 291, 2007) is daily yen/dollar; momentum/MA rules ~0 out of sample 2000-2004 after a long decline; no EUR/USD rule to test.
+  (c) the one new source opened (FEDS Note 2026-02-23) is survey data only, no FX response; news pieces (Kitco 2023, MarketPulse) are single-day anecdotes; quarterly release gives ~12 dev events, far below the R090 power floor.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
