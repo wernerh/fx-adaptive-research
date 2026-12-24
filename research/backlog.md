@@ -11101,3 +11101,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) and (b) broker / news preview pages only (Dukascopy, FXStreet, DailyFX, Convera), no study; a surprise sign would need consensus data we do not hold.
   (c) study hits already logged (NBER w15020, IFDP 823, Norges Bank Staff Memo 5/2026); one new source (Dey & Neely 2010 survey) covers contemporaneous responses only, no lagged rule or costs.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R892 (not an item; no item added)
+- 2026-12-24 R892 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) German unemployment (Bundesagentur fuer Arbeit) release -> intraday EUR/USD; (b) euro area unemployment / retail sales announcements -> EUR/USD high-frequency response; (c) US Treasury FX report / manipulator designations -> exchange-rate reaction.
+- **Not added:** (a) calendar and news pages only (FXBlue, FXStreet, XTB, DailyFX, investinglive, Investing.com), no study; a surprise sign would need consensus data we do not hold.
+  (b) study hits already logged (Cagliesi-Bina-Tivegna, RePEc eca 2013-235612, BIS WP 105, Cardiff eprints, IFDP 823); one new hit (CEQURA WP 8, LMU) could not be opened (redirect to uni-muenchen.de not approved in time) -> UNVERIFIED, not used.
+  (c) policy commentary and Treasury report pages only (CFR, Mercatus, CSIS, treasury.gov); about 10 semi-annual reports on dev, none naming the euro area (R090 power floor), no FX event study.
+- No new verified source. 0 trials used (dev 264, val 9, total 273).
