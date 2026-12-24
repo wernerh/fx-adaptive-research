@@ -11226,3 +11226,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) FXStreet / XTB news previews and headline pages only, no study; quarterly release gives ~36 dev events, below the R090 power floor, and is unsigned without consensus data (not held).
   (c) study hits all already logged or already noted in this file (St. Louis Fed WP 2011-001, NBER w3818, EUR thesis 6392, HKU 229640, Essex 18630, City 13700, EconWPA 0512033); none is about the Balance of Power indicator; the rest vendor pages. Nothing new opened.
 - No new source. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R909 (not an item; no item added)
+- 2026-12-24 R909 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "Japanese trade balance" 0, "Japan trade" 2, "Schaff" 5, "Detrended Price" 2 hits in research/backlog.md):
+  (a) Japanese trade balance release -> USD/JPY / EUR/USD intraday reaction; (b) Schaff Trend Cycle -> forex rule (EUR/USD backtest); (c) Detrended Price Oscillator -> exchange-rate trading rule profitability.
+- **Not added:** (a) only study hit is Hashimoto & Ito NBER w15020 (already logged, R321/~line 3933: USD/JPY only, contemporaneous/volatility, no drift, no costs); other hits are a CIRJE workshop copy / Dallas Fed WP of related announcement work and a CME Econoday calendar page; no lagged EUR/USD rule. Monthly release gives ~36 dev events, below the R090 power floor.
+  (b) MQL5 forum PDFs, TradingView open-source scripts and FXCM generic backtesting guides only; no study, no costs; not opened, not cited.
+  (c) study hits all already logged (core.ac.uk 74373954, Essex 18805, UCT thesis, St. Louis Fed WP 2001-021 / 2011-001 / 2011-021 / 2014-033, NBER w3818, HKU 229640, EconWPA 0512033); none tests the Detrended Price Oscillator. Nothing new opened.
+- No new source. 0 trials used (dev 264, val 9, total 273).
