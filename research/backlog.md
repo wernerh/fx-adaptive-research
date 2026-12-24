@@ -11109,3 +11109,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) study hits already logged (Cagliesi-Bina-Tivegna, RePEc eca 2013-235612, BIS WP 105, Cardiff eprints, IFDP 823); one new hit (CEQURA WP 8, LMU) could not be opened (redirect to uni-muenchen.de not approved in time) -> UNVERIFIED, not used.
   (c) policy commentary and Treasury report pages only (CFR, Mercatus, CSIS, treasury.gov); about 10 semi-annual reports on dev, none naming the euro area (R090 power floor), no FX event study.
 - No new verified source. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R893 (not an item; no item added)
+- 2026-12-24 R893 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) Bank of Canada rate decisions -> EUR/USD spillover; (b) US CPI release -> later EUR/USD drift; (c) euro area HICP flash -> intraday EUR/USD.
+- **Not added:** (a) the one new source opened (Aublin & Camara, arXiv 2509.13578) is a monthly VAR on CAD/EUR and CAD/USD, no EUR/USD, no lagged test, no costs; BoC SWP 2025-33 already logged.
+  (b) the one new source opened (Jacob, LSEG tick-history note) covers seconds-scale yield / S&P futures reactions to seven 2021-2022 surprises, no EUR/USD, no drift; post-CPI drift angle already closed in earlier refills.
+  (c) calendar / consensus pages only; angle already closed (earlier refill notes); surprise sign would need consensus data we do not hold.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
