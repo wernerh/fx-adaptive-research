@@ -5208,3 +5208,8 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None for an item. **Status:** VERIFIED (web page, model summary).
 - 2026-12-24 R890 US tax day -> USD demand search: BNY Short Thoughts, MNI and Accounting Today are commentary/news (funding markets, TGA), not cited; BIS WP 1406 already logged. No FX study.
 - 2026-12-24 R890 Tokyo close -> pre-London reversal search: Krohn fixings-around-the-clock, BoC SWP 2021-48, AEA 2020 and BIS Mueller slides already logged (not re-opened); TradingView / Dummies / ForexFactory pages not evidence, not cited.
+- 2026-12-24 R891 US advance GDP release -> EUR/USD search: Dukascopy market-news and FXStreet preview pages only (commentary, not cited); no study.
+- 2026-12-24 R891 ISM services PMI surprise -> EUR/USD search: FXStreet / Dukascopy / DailyFX / Convera release-day notes only (commentary, not cited); no study.
+- 2026-12-24 R891 factory orders / consumer credit announcements -> FX search: NBER w15020, FRB IFDP 823 and Norges Bank Staff Memo 5/2026 already logged (not re-opened).
+  New source opened: [Dey & Neely, "A survey of announcement effects on foreign exchange returns", FRB St. Louis Review 92(5), 2010, pp. 417-464, DOI 10.20955/r.92.417-64](https://ideas.repec.org/a/fip/fedlrv/y2010isepp417-464nv.92no.5.html) (RePEc abstract page, model-extracted summary; full text not opened). Literature survey of contemporaneous announcement responses and order flow; abstract gives no post-announcement drift or trading rule.
+  **Relevance:** None for an item. **Status:** VERIFIED (abstract page only).

@@ -11094,3 +11094,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) hits are BNY commentary, MNI / Accounting Today funding-market news and a BIS WP 1406 already logged; no FX study; ~6 tax days on dev (R090 power floor).
   (c) study hits are the Krohn / fixing-around-the-clock papers and BoC SWP 2021-48 already logged (fixing windows tested E022-E025, E032); rest TradingView ideas, not evidence.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R891 (not an item; no item added)
+- 2026-12-24 R891 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) US advance GDP release -> EUR/USD; (b) ISM services PMI surprise -> EUR/USD; (c) US factory orders / consumer credit announcements -> FX high-frequency response.
+- **Not added:** (a) and (b) broker / news preview pages only (Dukascopy, FXStreet, DailyFX, Convera), no study; a surprise sign would need consensus data we do not hold.
+  (c) study hits already logged (NBER w15020, IFDP 823, Norges Bank Staff Memo 5/2026); one new source (Dey & Neely 2010 survey) covers contemporaneous responses only, no lagged rule or costs.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
