@@ -11086,3 +11086,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) study hits already logged (Skidmore, GTV China News, CESifo WP 7239); rest news pages. (b) only already-logged ECB blog / Ehrmann hits; no new study.
   (c) the one new source opened (Ito & Hashimoto, NBER-EASE 17 chapter c6983) is EBS order-flow price impact, in-sample, nothing beyond 30 minutes, no session lead-lag test, no costs; order-flow data not held.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R890 (not an item; no item added)
+- 2026-12-24 R890 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) Japanese investment trust (toshin) launches -> EUR demand / EUR/USD; (b) US April tax day / corporate tax payments -> USD demand, EUR/USD; (c) Tokyo-session close -> reversal before the London open in EUR/USD.
+- **Not added:** (a) the one new source opened (Kamio, Daiwa Institute of Research column 2017-05-08) is qualitative, no exchange-rate test; rest are fund pages and ForexLive / FXStreet flow commentary; toshin launch dates not held.
+  (b) hits are BNY commentary, MNI / Accounting Today funding-market news and a BIS WP 1406 already logged; no FX study; ~6 tax days on dev (R090 power floor).
+  (c) study hits are the Krohn / fixing-around-the-clock papers and BoC SWP 2021-48 already logged (fixing windows tested E022-E025, E032); rest TradingView ideas, not evidence.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
