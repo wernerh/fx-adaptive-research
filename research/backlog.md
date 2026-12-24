@@ -11210,3 +11210,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) the one new source opened (Degiannakis, MPRA 80163, 2016) trades realized volatility itself as an asset (long/short RV vs forecast), not signed spot EUR/USD; no costs; sample 1998-2011. Not a spot rule we can test.
   (c) the one new source opened (Cheng & Finesi, ESM DP27, May 2026) is a policy discussion; FX effects listed as a risk channel, not measured; no rule.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R907 (not an item; no item added)
+- 2026-12-24 R907 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "ECB accounts" 5, "ECB minutes" 3, "yield spread" 3, "Mass Index" 3 hits in research/backlog.md):
+  (a) ECB monetary policy meeting accounts publication -> EUR/USD reaction; (b) US-German 2-year yield spread change -> next-day EUR/USD; (c) Mass Index "reversal bulge" rule -> EUR/USD.
+- **Not added:** (a) study hits all already logged (Istrefi-Odendahl-Sestieri BdF WP859, BdE DT 2431, ECB WP 2281, ECB blog 2026-09-24, VoxEU ECB exchange-rate communication column, Bundesbank MR Jan 2026); the rest news pages; nothing new opened.
+  (b) the one new source opened (Shor, FXCM insights, 2023-06-27) reports only a contemporaneous 77% correlation of the 2-year spread with EUR/USD; no lagged test, no rule, no costs; the repo also holds no yield data.
+  (c) QuantifiedStrategies Mass Index page returned a bot-check page (UNVERIFIED, not used); other hits are TradingView / vendor indicator pages (not cited); no study.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).

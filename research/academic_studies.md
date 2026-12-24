@@ -5286,3 +5286,7 @@ US session. That is unproven, which is exactly why E001 comes first.
 - 2026-12-24 R906 euro stablecoin flows -> EUR/USD search; new source opened: [Cheng & Finesi, "Europe in the global stablecoin debate: risks and opportunities", ESM Discussion Paper 27, May 2026](https://www.esm.europa.eu/system/files/document/2026-05/DP27.pdf). Policy paper; cross-border FX effects named as a risk channel but not measured in the part read (first 100k of 254k characters); no rule.
   **Relevance:** None for an item. **Status:** VERIFIED (PDF opened, partially read).
 - 2026-12-24 R906 hidden Markov regime-switching intraday EUR/USD search: hits already logged (arXiv 2606.06190, 2402.05272) or noted in research/backlog.md; nothing new opened.
+- 2026-12-24 R907 US-German 2-year yield spread -> EUR/USD search; new source opened: [Shor, "The 02-year spread continues to drive EURUSD", FXCM Insights, 2023-06-27](https://www.fxcm.com/uk/insights/the-02-year-spread-continues-to-drive-eurusd/). Broker commentary; single chart snapshot, 77% contemporaneous correlation; no lagged test, no rule, no costs.
+  **Relevance:** None for an item (contemporaneous, no yield data in repo). **Status:** VERIFIED (page opened).
+- 2026-12-24 R907 ECB meeting accounts -> EUR/USD search: study hits already logged (BdF WP859, BdE DT 2431, ECB WP 2281, ECB blog 2026-09-24); nothing new opened.
+- 2026-12-24 R907 Mass Index -> forex search: QuantifiedStrategies page returned a bot-check page (UNVERIFIED, not used); vendor indicator pages only; no study.
