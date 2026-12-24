@@ -11079,3 +11079,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) the one new source opened (Chernov-Dahlquist-Lochstoer, NBER w32900) is a multi-currency portfolio study; other hits already logged; no single-pair vol-managed EUR/USD test.
   (c) broker seasonality pages only (IBKR / FOREX.com, not studies, not opened); December angle already closed (R190-era notes ~line 2229: 6 Decembers on dev, R090 power floor).
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R889 (not an item; no item added)
+- 2026-12-24 R889 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) China (NBS / Caixin) PMI release -> intraday EUR/USD; (b) ECB President speeches outside meetings -> EUR/USD; (c) USD/JPY Tokyo-session moves -> later EUR/USD (cross-pair lead-lag).
+- **Not added:** (a) study hits already logged (Skidmore, GTV China News, CESifo WP 7239); rest news pages. (b) only already-logged ECB blog / Ehrmann hits; no new study.
+  (c) the one new source opened (Ito & Hashimoto, NBER-EASE 17 chapter c6983) is EBS order-flow price impact, in-sample, nothing beyond 30 minutes, no session lead-lag test, no costs; order-flow data not held.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
