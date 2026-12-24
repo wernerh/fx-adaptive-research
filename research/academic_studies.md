@@ -5264,3 +5264,7 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None for an item (equity ETF, no FX, underperforms benchmark; MA-difference family already NONE in E019/E054). **Status:** VERIFIED. TradingView / AvaTrade / forextester pages not cited.
 - 2026-12-24 R901 Ehlers Fisher transform -> FX search: Ehlers' expository articles (mql5 mirrors, not studies, not cited); study hits already logged (FRB St. Louis WP 2011-021, NBER w3818, UCT, HKU).
 - 2026-12-24 R901 Ulcer index -> currency timing search: encyclopaedia / broker / TradingView pages only (not cited); no study.
+- 2026-12-24 R902 ECB Consumer Expectations Survey -> EUR/USD search; new source opened: [Baumann, Caprari, Dossche, Kocharkov & Kouvavas, "Consumer expectations and actions during the recent trade tensions", ECB Economic Bulletin Focus, issue 6/2025](https://www.ecb.europa.eu/press/economic-bulletin/focus/2025/html/ecb.ebbox202506_02~9cf38f9b4e.el.html). Uses June 2025 CES data on tariff effects on inflation / growth expectations and spending; no exchange-rate reaction test, no rule.
+  **Relevance:** None for an item. **Status:** VERIFIED. FXStreet / TMGM headline pages not cited.
+- 2026-12-24 R902 NY Fed Survey of Consumer Expectations -> dollar search: headline news pages and NY Fed press releases only (not cited); no study.
+- 2026-12-24 R902 ECB bank lending survey publication -> euro search: ECB calendar / press-release pages and one commentary page only (not cited); no study.

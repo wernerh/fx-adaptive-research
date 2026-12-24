@@ -11173,3 +11173,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) the one new source opened (Shah, QuantInsti blog, 2026-12-15) tests AO > 0 on SPY only, in-sample, rule trails buy-and-hold after costs; rest TradingView / broker pages. AO is a 5/34 median-price MA difference, same family as MA trend rules already NONE (E019, E054).
   (b) Ehlers' own expository articles (mql5 mirrors) and study hits already logged (FRB St. Louis WP 2011-021, NBER w3818, UCT, HKU); no tested EUR/USD rule. (c) encyclopaedia / broker / TradingView pages only, no study.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R902 (not an item; no item added)
+- 2026-12-24 R902 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "consumer expectations survey" 1, "Survey of Consumer Expectations" 2, "bank lending survey" 8 hits in research/backlog.md):
+  (a) ECB Consumer Expectations Survey release -> EUR/USD; (b) NY Fed Survey of Consumer Expectations release -> intraday dollar; (c) ECB bank lending survey publication -> euro announcement effect.
+- **Not added:** (a) FXStreet / TMGM headline pages only; the one source opened (Baumann et al., ECB Economic Bulletin Focus 6/2025) studies consumer expectations under trade tensions, no FX reaction, no rule.
+  (b) FXStreet / TMGM headline pages and NY Fed press releases only, no study. (c) ECB release calendar / press-release pages and one commentary page, no study. Monthly surveys give ~72 dev events, unsigned without consensus data.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
