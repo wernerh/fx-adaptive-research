@@ -11117,3 +11117,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) the one new source opened (Jacob, LSEG tick-history note) covers seconds-scale yield / S&P futures reactions to seven 2021-2022 surprises, no EUR/USD, no drift; post-CPI drift angle already closed in earlier refills.
   (c) calendar / consensus pages only; angle already closed (earlier refill notes); surprise sign would need consensus data we do not hold.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R894 (not an item; no item added)
+- 2026-12-24 R894 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches:
+  (a) US Treasury TIC data release -> EUR/USD; (b) Fed Chair semiannual congressional testimony -> exchange-rate response; (c) ECB Financial Stability Review publication -> EUR/USD.
+- **Not added:** (a) and (c) official release / calendar / news pages only, no study.
+  (b) Gordon-Lunsford already logged; the one new source opened (Alexopoulos et al., U Toronto WP 737) covers equities / VIX / Eurodollar futures only, emotion measures not held, ~10 testimonies on dev (R090 power floor).
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
