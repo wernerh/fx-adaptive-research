@@ -11138,3 +11138,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) vendor/TradingView pages only, no study. (b) no MAMA/FAMA study; PMC5004863 (ASEAN-5 adjustable MAs, KAMA) now opened: no EUR/USD, one-year OOS, mixed.
   (c) the one study opened (Priskos 2018, USU) finds no VIDYA crossover significantly beats buy-and-hold on FXE after Hansen SPA: evidence against, and an adaptive-MA trend item (FRAMA, E054) already returned NONE.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R897 (not an item; no item added)
+- 2026-12-24 R897 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "Hull moving" 1, "DEMA"/"TEMA" 0, "ALMA" 1 hits in research/backlog.md):
+  (a) Hull moving average -> EUR/USD; (b) DEMA / TEMA -> exchange rates; (c) Arnaud Legoux MA (ALMA) -> forex.
+- **Not added:** (a) vendor EA / TradingView pages; the one study opened (Papailias & Thomakos WP01/2014) gives only modified-minus-standard MA differences on EUR/USD 2000-2011, no absolute edge, no costs.
+  (b) and (c) encyclopaedia / broker / vendor pages only, no study. Adaptive and classic MA trend rules already NONE on dev (E019, E054).
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
