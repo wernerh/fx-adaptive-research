@@ -5272,3 +5272,7 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None for an item. **Status:** VERIFIED. ECB macroprudential bulletin mirrors not cited.
 - 2026-12-24 R903 US court tariff rulings -> dollar search: news and broker commentary pages only (not cited); no study.
 - 2026-12-24 R903 Korean won / Seoul open -> EUR/USD lead-lag search: news pages only (not cited); no study.
+- 2026-12-24 R904 CME EUR/USD futures quarterly expiry / roll -> spot search; new source opened: [CME Group, "Price discovery and complementary liquidity to roll forward FX risk", 2022](https://www.cmegroup.com/articles/2022/price-discovery-complementary-liquidity-to-roll-forward-fx-risk.html). Descriptive roll statistics for the Sep-22 contract (85% of EUR/USD open interest rolled, 73% in the week before expiry, peak roll hour 02:00-03:00 CT); no spot price or return test, no rule, no costs beyond quoted tick spread.
+  **Relevance:** None for an item. **Status:** VERIFIED. Exchange vendor article, not peer reviewed.
+- 2026-12-24 R904 US bond market (SIFMA) early-close days -> dollar search: SIFMA press releases only (not cited); no study.
+- 2026-12-24 R904 Spanish / French / Italian flash CPI releases -> euro search: MNI previews/reviews, Econoday and Newsquawk headline pages only (not cited); no study.

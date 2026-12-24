@@ -11188,3 +11188,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) news / FXStreet / XTB commentary on the May 2025 CIT and Feb 2026 Supreme Court tariff rulings only, no study; a handful of unscheduled events, below the R090 power floor and not pre-timeable.
   (c) Korea Times / MNI / Traders Union news on 24-hour KRW trading only, no study; KRW data not held.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R904 (not an item; no item added)
+- 2026-12-24 R904 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "quarterly expiry" 0, "futures roll" 15, "SIFMA" 3, "early close" 4, "regional CPI" 0, "state CPI" 9 hits in research/backlog.md):
+  (a) CME EUR/USD futures quarterly expiry / roll week -> spot EUR/USD; (b) US bond market early-close days -> afternoon dollar; (c) Spanish / French / Italian flash CPI releases -> EUR/USD.
+- **Not added:** (a) the one new source opened (CME Group 2022 roll article) is descriptive roll volume only, no spot price test, no rule, no costs; about 4 expiries per year gives ~24 dev events, below the R090 power floor.
+  (b) SIFMA press releases only, no study; ~2-3 early-close days per year, below the power floor. (c) MNI / Econoday / Newsquawk headline pages only, no study; unsigned without consensus data (not held), same gap as German state CPI.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
