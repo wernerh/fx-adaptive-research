@@ -11152,3 +11152,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) and (b) calendar / broker news pages only (Investing.com, CME Econoday, XTB, Equiti, FXStreet, TradingView), no study; a surprise sign would need consensus data we do not hold.
   (c) BLS / USITC / WEF pages are about exchange-rate pass-through into import prices (reverse direction); the one source opened (Swegal, BLS MLR Sept 2025) covers invoicing currency in BLS indexes, no market reaction, no rule.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R899 (not an item; no item added)
+- 2026-12-24 R899 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "EUR/GBP" 10, "Santa" 1, "December" several hits in research/backlog.md):
+  (a) EUR/GBP lead-lag -> intraday EUR/USD; (b) "Santa Claus rally" / late-December dollar seasonality; (c) recent (2026) EUR/USD intraday predictability papers with OOS and costs.
+- **Not added:** (a) study hits (arXiv 1906.10388, 1609.04640, 1504.06235) already logged; rest FXStreet commentary. (b) the one new source opened (Low, investingLive, 2026-12-04) is a monthly DXY seasonality note, no test, no costs, no EUR/USD; December / year-end angle already closed (annual event below the R090 power floor).
+  (c) all study hits already logged (EXFormer arXiv 2512.12727, FEDS 2025-089, Phylaktis-Ehab, Warwick WRAP 180610).
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
