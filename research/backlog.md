@@ -11166,3 +11166,10 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) the one new source opened (Nguyen 2017, NOVA SBE) is weekly NOK/EUR customer order flow, no EUR/USD, data not held; other study hits already logged.
   (b) study hits already logged; rest broker commentary; surprise indices not held. (c) the one new source opened (Baur-Beckmann-Czudaj 2017) is monthly, predicts the gold price, not FX; lagged gold already NONE (E042).
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R901 (not an item; no item added)
+- 2026-12-24 R901 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "Awesome" 3, "Fisher transform" 4, "Ulcer" 3 hits in research/backlog.md):
+  (a) Bill Williams Awesome Oscillator -> EUR/USD; (b) Ehlers Fisher transform -> exchange rates; (c) Ulcer index / drawdown timing -> currencies.
+- **Not added:** (a) the one new source opened (Shah, QuantInsti blog, 2026-12-15) tests AO > 0 on SPY only, in-sample, rule trails buy-and-hold after costs; rest TradingView / broker pages. AO is a 5/34 median-price MA difference, same family as MA trend rules already NONE (E019, E054).
+  (b) Ehlers' own expository articles (mql5 mirrors) and study hits already logged (FRB St. Louis WP 2011-021, NBER w3818, UCT, HKU); no tested EUR/USD rule. (c) encyclopaedia / broker / TradingView pages only, no study.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
