@@ -11180,3 +11180,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) FXStreet / TMGM headline pages only; the one source opened (Baumann et al., ECB Economic Bulletin Focus 6/2025) studies consumer expectations under trade tensions, no FX reaction, no rule.
   (b) FXStreet / TMGM headline pages and NY Fed press releases only, no study. (c) ECB release calendar / press-release pages and one commentary page, no study. Monthly surveys give ~72 dev events, unsigned without consensus data.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R903 (not an item; no item added)
+- 2026-12-24 R903 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "stress test" 10, "Supreme Court" 2, "Korean" in research/backlog.md checked):
+  (a) bank stress test result announcements -> euro / EUR/USD; (b) US court rulings on tariffs -> intraday dollar; (c) Korean won / Seoul open lead-lag -> intraday EUR/USD.
+- **Not added:** (a) the one new source opened (Sahin & de Haan, DNB WP 463, 2015) studies bank stocks and CDS around the ECB Comprehensive Assessment only, no FX, no rule; ECB WP 2054 already UNVERIFIED (R-note line 4298); other hits are ECB bulletin language mirrors.
+  (b) news / FXStreet / XTB commentary on the May 2025 CIT and Feb 2026 Supreme Court tariff rulings only, no study; a handful of unscheduled events, below the R090 power floor and not pre-timeable.
+  (c) Korea Times / MNI / Traders Union news on 24-hour KRW trading only, no study; KRW data not held.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).

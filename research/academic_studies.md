@@ -5268,3 +5268,7 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None for an item. **Status:** VERIFIED. FXStreet / TMGM headline pages not cited.
 - 2026-12-24 R902 NY Fed Survey of Consumer Expectations -> dollar search: headline news pages and NY Fed press releases only (not cited); no study.
 - 2026-12-24 R902 ECB bank lending survey publication -> euro search: ECB calendar / press-release pages and one commentary page only (not cited); no study.
+- 2026-12-24 R903 bank stress test announcements -> euro search; new source opened: [Sahin & de Haan, "Market reactions to the ECB's Comprehensive Assessment", DNB Working Paper No. 463, February 2015](https://www.dnb.nl/media/g2rjncnc/working-paper-463.pdf). Event study of bank stock returns and CDS spreads; no exchange-rate test, no rule, no costs.
+  **Relevance:** None for an item. **Status:** VERIFIED. ECB macroprudential bulletin mirrors not cited.
+- 2026-12-24 R903 US court tariff rulings -> dollar search: news and broker commentary pages only (not cited); no study.
+- 2026-12-24 R903 Korean won / Seoul open -> EUR/USD lead-lag search: news pages only (not cited); no study.
