@@ -11218,3 +11218,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) the one new source opened (Shor, FXCM insights, 2023-06-27) reports only a contemporaneous 77% correlation of the 2-year spread with EUR/USD; no lagged test, no rule, no costs; the repo also holds no yield data.
   (c) QuantifiedStrategies Mass Index page returned a bot-check page (UNVERIFIED, not used); other hits are TradingView / vendor indicator pages (not cited); no study.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R908 (not an item; no item added)
+- 2026-12-24 R908 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "Qstick" 0, "Balance of Power" 2, "GDP flash" 5, "Eurostat GDP flash" 1 hits in research/backlog.md):
+  (a) Qstick indicator -> forex rule; (b) euro area preliminary (flash) GDP release -> EUR/USD reaction; (c) Balance of Power indicator -> exchange-rate rule.
+- **Not added:** (a) TradingView open-source scripts only (Qstick backtest, 123 Reversal + Qstick combo), no study, no costs; not opened, not cited.
+  (b) FXStreet / XTB news previews and headline pages only, no study; quarterly release gives ~36 dev events, below the R090 power floor, and is unsigned without consensus data (not held).
+  (c) study hits all already logged or already noted in this file (St. Louis Fed WP 2011-001, NBER w3818, EUR thesis 6392, HKU 229640, Essex 18630, City 13700, EconWPA 0512033); none is about the Balance of Power indicator; the rest vendor pages. Nothing new opened.
+- No new source. 0 trials used (dev 264, val 9, total 273).
