@@ -11202,3 +11202,11 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) the one new source opened (MQL5 blog 782666, grid CMO EA, 28 pairs, H1, 2020-01-01..2026-10-08) is a grid money-management EA with unstated thresholds, one in-sample run, no significance test, and most of its span falls in val/OOS; QuantifiedStrategies CMO post is SPY only, rules paywalled.
   (b) TradingView / vendor indicator pages only, no study. (c) Only already logged FX technical-rule papers; the Strathmore repository hit returned a bot-check page (not opened, not used).
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R906 (not an item; no item added)
+- 2026-12-24 R906 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first: "Hidden Markov" 3, "HAR" via "realized" families, "stablecoin" 20, "tokenized" 0 hits in research/backlog.md):
+  (a) hidden Markov regime-switching intraday EUR/USD rule; (b) HAR / realized-volatility forecasts -> EUR/USD timing rule; (c) euro stablecoin (EURC) flows -> EUR/USD.
+- **Not added:** (a) all hits already logged (arXiv 2606.06190, 2402.05272) or already noted in this file (arXiv 2310.04536, MPRA 21154); nothing new opened.
+  (b) the one new source opened (Degiannakis, MPRA 80163, 2016) trades realized volatility itself as an asset (long/short RV vs forecast), not signed spot EUR/USD; no costs; sample 1998-2011. Not a spot rule we can test.
+  (c) the one new source opened (Cheng & Finesi, ESM DP27, May 2026) is a policy discussion; FX effects listed as a risk channel, not measured; no rule.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
