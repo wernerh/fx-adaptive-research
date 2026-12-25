@@ -11258,3 +11258,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (b) IPAM tid=12717 abstract did not load (UNVERIFIED); other hits already logged or study the reverse direction (FX -> carbon); no lagged EUR/USD rule.
   (c) one new source opened (Chen & Gau, J. Futures Markets 2022): futures lead spot via order flow, no rule, no costs, needs futures order-flow data we do not hold; Eurex hedging paper and NY Fed SR 262 already logged.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R913 (not an item; no item added)
+- 2026-12-25 R913 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Three standard searches (keyword check first over research/, knowledge/, agent_logs/: "Xetra" 2, "closing auction" 4, "semiannual investment plan" 3, "VIX expiry" 2, "OPEX" 1):
+  (a) European cash-equity close (17:30 CET) -> late-session EUR/USD; (b) Japanese life insurers' semiannual investment plans -> EUR/USD; (c) equity / VIX option expiry days -> EUR/USD.
+- **Not added:** (a) all study hits already logged; no study tests the equity close on EUR/USD. (b) news on stated intentions only; study hit already logged; about 2 events per year gives ~20 dev events, below the R090 power floor. (c) the one new source opened (Dalvi & LaFond, NYU Stern 2026) is equity options microstructure only, no FX; other hits are broker FX-expiry commentary, no test, no costs.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
