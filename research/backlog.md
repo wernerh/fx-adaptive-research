@@ -11309,3 +11309,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) candlestick patterns on EUR/USD with costs; (b) ADP employment release -> EUR/USD; (c) point-and-figure trading rules in FX.
 - **Not added:** (a) one new source opened (Orquín-Serrano, Mathematics 2020): EUR/USD 2003-2018, adaptive candlestick classes and ML filters, out-of-sample net of luck and costs below zero on all four timeframes; negative evidence, nothing new to test. (b) release previews only, no study, no rule; the 08:15 ET slot overlaps B21/E026 (NONE). (c) already logged studies only.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R921 (not an item; no item added)
+- 2026-12-25 R921 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Keyword check first over research/, knowledge/, agent_logs/ (~35 indicator, chart-pattern and release terms; least covered: "Elder-Ray" 0, "Elder Ray" 3, "Darvas" 5, "Alligator" 6, "Guppy" 7, "Stochastic RSI" 7). Three standard searches:
+  (a) Elder Ray bull/bear power on EUR/USD; (b) Darvas box breakout in currency markets with costs; (c) Guppy multiple moving average (GMMA) exchange-rate rule profitability.
+- **Not added:** (a) TradingView open-source scripts only, no study, no costs. (b) and (c) academic hits all already logged (e.g. Essex repository 18805, Cardiff "Illusory profitability", USC FX filter rules, City Kos & Hartwig, Cogent unibo 996996); FXOpen Darvas page is a vendor explainer; QuantifiedStrategies GMMA page returned a bot-verification page only (UNVERIFIED, not used). A Darvas box is a channel-breakout rule and GMMA a multiple-MA trend rule, both covered by NONE trend tests (E019, E054).
+- No new source logged. 0 trials used (dev 264, val 9, total 273).
