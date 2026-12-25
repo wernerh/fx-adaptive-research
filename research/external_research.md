@@ -28,3 +28,8 @@ It is recorded so we know which claims are circulating and can test them. Label 
 - **Link:** https://backtrex.com/en/backtests/connors-rsi-2-eur-usd (opened via web-fetch, vendor page, run dated 2026-10-02).
 - **Claim:** daily EUR/USD 2016-10-02..2026-10-01; Connors RSI(2) <5 / >95 entries with 200-day SMA filter, 5-SMA exits; 0.02%/side commission, no slippage, no OOS split. Reported: 75 trades, win rate 54.67%, profit factor 0.78, total return -4.5% (buy-and-hold +0.1%).
 - **Our view:** vendor backtest, single in-sample run, not evidence; negative net result anyway. Short-horizon daily reversal family already tested (E021, E028, E035). No item.
+
+### 2026-12-25: Engineering Alpha (Substack), "Back-testing a famous profitable strategy" (Connors RSI(2), hourly EUR/USD) (added R929)
+- **Link:** https://abouttrading.substack.com/p/back-testing-a-famous-profitable (opened via web-fetch).
+- **Claim:** hourly EUR/USD since 2011; long when above 200-period SMA and RSI(2) < 5, short mirrored at > 95, exit on 5-period MA cross. Hit ratio 78.00%, risk-reward 0.47; no profit factor or net return given; "we did not account for transaction costs"; no OOS split; author notes exit tweaks gave "better results" (unreported, i.e. post-hoc).
+- **Our view:** vendor/blog claim, gross of costs, in-sample. Gross expectancy implied by the two figures is small per trade on hourly bars, where the SPEC 4 spread is a large fraction of the average move; the daily version (Backtrex, R431) has PF 0.78 net. Short-horizon reversal family already NONE (E021, E028, E035). No item.
