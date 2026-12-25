@@ -11291,3 +11291,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) retail FX client positioning as a contrarian EUR/USD signal; (b) Heikin Ashi rule on EUR/USD with costs; (c) Bill Williams Market Facilitation Index forex test.
 - **Not added:** (a) broker sentiment commentary only, no study; sentiment history not held. (b) one new source opened (Roy Trivedi, MPRA 90439): ten in-sample HA variants, about three months intraday and two years daily, no costs, no significance test; a daily HA rule is a smoothed momentum rule already covered by NONE trend tests. (c) vendor pages only.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R918 (not an item; no item added)
+- 2026-12-25 R918 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Keyword check first over research/, knowledge/, agent_logs/ (~45 indicator, calendar, central-bank and liquidity terms; least covered: "Challenger" 2, "Treasury General Account" 2, "reverse repo" 2, "Juneteenth" 2). Three standard searches:
+  (a) Challenger job-cuts release -> EUR/USD reaction; (b) Treasury General Account changes -> dollar predictability; (c) Fed reverse repo (ON RRP) usage -> EUR/USD.
+- **Not added:** (a) broker / news commentary only (FXStreet, XTB, babypips), no study, no rule, no costs; monthly release gives ~72 dev events with no verified signed basis. (b) FEDS Note on TGA fluctuations already logged; one new source opened (McCarthy & Snudden, RBA RDP 2025-09): monthly period-average forecasts, bilateral nominal rates behave like random walks, no trading rule, no costs. (c) TradingView chart ideas and MNI operation notices only, no test.
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
