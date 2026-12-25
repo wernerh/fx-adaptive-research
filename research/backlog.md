@@ -11297,3 +11297,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Challenger job-cuts release -> EUR/USD reaction; (b) Treasury General Account changes -> dollar predictability; (c) Fed reverse repo (ON RRP) usage -> EUR/USD.
 - **Not added:** (a) broker / news commentary only (FXStreet, XTB, babypips), no study, no rule, no costs; monthly release gives ~72 dev events with no verified signed basis. (b) FEDS Note on TGA fluctuations already logged; one new source opened (McCarthy & Snudden, RBA RDP 2025-09): monthly period-average forecasts, bilateral nominal rates behave like random walks, no trading rule, no costs. (c) TradingView chart ideas and MNI operation notices only, no test.
 - New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R919 (not an item; no item added)
+- 2026-12-25 R919 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Keyword check first over research/, knowledge/, agent_logs/ (~50 indicator and calendar terms; least covered: "Accumulative Swing" 0, "Negative Volume" 0, "Linear regression slope" 0, "Price Volume Trend" 0). Three standard searches:
+  (a) Accumulative Swing Index on EUR/USD; (b) Negative Volume Index currency rule; (c) linear-regression-slope trend filter on EUR/USD with costs.
+- **Not added:** (a) vendor guides and already logged studies only. (b) volume-based rule, spot FX volume not held; CXO summary of Hsu-Taylor-Wang 2016 already logged (developed-market predictability gone by 1996). (c) one new source opened (Zaitsev arXiv physics/0607076): equities tick microstructure, no FX, no rule; a regression-slope sign rule is a smoothed momentum rule already covered by NONE trend tests (E019, E054).
+- New source logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
