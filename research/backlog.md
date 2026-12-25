@@ -11369,3 +11369,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) ECB monetary-policy account release -> EUR/USD; (b) crude oil overnight / hourly return -> next EUR/USD move; (c) FX / Treasury futures quarterly roll -> spot EUR/USD.
 - **Not added:** (a) ECB account pages only, no reaction study; ~24 dev releases would be below the power floor. (b) two new sources opened (Weber, J. Energy Markets 2011: daily, contemporaneous only; Devpura, MethodsX 2021: hourly oil -> EUR/USD predictive power vanishes after controlling for COVID-19); oil data not held. (c) one new source opened (CME FX roll article): liquidity statistics, no directional claim.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R931 (not an item; no item added)
+- 2026-12-25 R931 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Keyword check first over research/, knowledge/, agent_logs/ (~60 indicator, cross-asset and funding terms; least covered: "ZLEMA" 1, "gold lead" 1, "IG client" 1, "TED spread" 2, "dealer position" 2). Three standard searches:
+  (a) zero-lag EMA crossover on EUR/USD with OOS and costs; (b) gold overnight return -> next-day EUR/USD; (c) TED spread / funding liquidity -> daily EUR/USD.
+- **Not added:** (a) all study hits already logged; a ZLEMA crossover is a moving-average trend rule in families already NONE (E054 FRAMA and earlier MA tests). (b) one new paper opened (Tanin-Sarker-Brooks, IRFA 2021): exchange rates -> gold, the reverse direction, no OOS, no costs; gold data not held. (c) two new sources opened (NYU Stern 2014 two-regime TED paper: equities only; Palenius 2014 thesis: contemporaneous monthly carry); two City University PDFs blocked (UNVERIFIED).
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
