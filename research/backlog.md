@@ -11405,3 +11405,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) ECB Forum on Central Banking (Sintra) speeches -> EUR/USD; (b) US ISM non-manufacturing / services PMI release -> intraday EUR/USD; (c) Richmond Fed manufacturing survey release -> dollar.
 - **Not added:** (a) only hit is the ECB Blog 24 Sep 2026 (Istrefi-Odendahl-Sestieri), already logged: contemporaneous OIS / equity reactions, no EUR/USD result, no drift test; Sintra / Jackson Hole angle already closed in an earlier refill. (b) one new source opened (Menghani, FXStreet 2019-03-05): unsigned average moves over the last five releases, no test, no costs; surprise tests stay blocked on a consensus calendar (B6). (c) only schedules and headline pages; no study.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### Refill note R937 (not an item; no item added)
+- 2026-12-26 R937 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Keyword check first over research/, knowledge/, agent_logs/ (~60 indicator, calendar, cross-asset and funding terms; least covered: "VIX spike" 0, "Swiss franc floor" 0, "GBP/USD lead" 1, "options expiry" 1, "Fed balance sheet" 2, "reverse repo" 2). Three standard searches:
+  (a) VIX spike -> next-day EUR/USD; (b) Fed ON RRP usage -> dollar; (c) GBP/USD -> EUR/USD intraday lead-lag.
+- **Not added:** (a) two new sources opened (Eeso 2025 thesis: DXY, in-sample, t=-0.83 alone; Fazio-Spohn 2026 preprint: S&P 500 only); VIX still has no verified runner-downloadable source (R117). (b) explainers and already logged papers only. (c) two new sources opened (Chen 2007 thesis: same-pair quote-vs-trade lead of 5-10 minutes in 1996; FCA OP63 2023: trader-type information shares, no EUR/USD); no cross-pair lagged rule.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
