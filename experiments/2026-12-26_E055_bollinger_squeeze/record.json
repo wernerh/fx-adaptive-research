@@ -11,14 +11,36 @@
   "variable_changed": "new family: volatility-contraction (Bollinger squeeze) gate on a band breakout with ATR stop / R-multiple target; entry exclusions, statistics and rule from E045/E047-E049/E053",
   "decision_rule": "< 300 trades -> NONE; SIGNAL if mean signed > 1.0 pip AND entry-NY-trading-date cluster bootstrap (2000 draws, seed 0) 95% CI lower > 0 AND one-sided t p < 0.05 (1 trial); WEAK if mean > 0 and (CI lower > 0 or p < 0.05); else NONE",
   "n_trials": 1,
-  "status": "preregistered",
+  "status": "complete",
   "command": "python scripts/run_e055_bollinger_squeeze.py | tee backtests/validation_reports/E055_results.txt",
   "preregistered_in": "R942",
-  "next_experiment": "collect the research-batch run; B68v only if B68 returns SIGNAL",
+  "next_experiment": "none (B68 closed NONE, B68v closed unearned); backlog refill next",
   "outputs": [
     "backtests/validation_reports/E055_results.json",
     "backtests/validation_reports/E055_results.txt",
     "backtests/validation_reports/E055_trades.csv"
   ],
-  "result": null
+  "result": {
+    "decision": "NONE",
+    "run_id": 51903571367,
+    "outputs_commit": "ee431e3",
+    "n": 656,
+    "n_dates": 542,
+    "mean_pips": 2.112,
+    "median_pips": -21.452,
+    "sd_pips": 50.925,
+    "hit_rate": 0.3293,
+    "t_stat": 1.062,
+    "t_p_one_sided": 0.1442,
+    "mean_ci95_date_cluster_boot": [
+      -1.752,
+      6.029
+    ],
+    "net_bidask_pips": 1.766,
+    "net_spec4_pips": 1.503,
+    "net_costs_x1_5_pips": 1.198,
+    "net_costs_x2_pips": 0.893,
+    "lead": false
+  },
+  "recorded_in": "R943"
 }

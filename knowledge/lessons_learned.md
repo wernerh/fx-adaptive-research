@@ -513,3 +513,14 @@ Process and methodology lessons. Use templates/lessons_learned_template.md for e
   easy to detect. Such items are cheap to settle here because the claimed size is far above the detection limit; smaller effects are not.
 - **Action:** B67 closed NONE (rejected_hypotheses.md); B67v closed unearned. No re-test with other N, W, split, bar close, one leg or the
   contrarian sign. Next: backlog refill.
+
+### 2026-12-26 R943: a wide-payoff breakout rule needs far more trades than one block gives to detect a 1-2 pip edge (E055)
+- **Context:** E055 (B68), H1 Bollinger squeeze breakout, 2 ATR stop, 3R target, dev entries 2015-02..2020-12, 1 trial (Al-murad, MQL5
+  blog: about +0.3 pips/trade tuning, +2.7 holdout, spread only, no test).
+- **Observation:** NONE (n 656, +2.112 pips/trade, date-cluster CI (-1.752, 6.029), p 0.1442; SD 50.925). SPEC 4 net +1.503, x1.5 +1.198.
+- **Evidence label:** [EXP]
+- **Lesson:** with per-trade SD near 50 pips, a few hundred trades leave a CI about 8 pips wide, so a rule of this shape can return
+  a positive mean above the 1-pip bar and still be NONE. Future items with wide stop/target payoffs should state the detectable effect
+  size at the expected trade count in their power note before being marked `ready`.
+- **Action:** B68 closed NONE (rejected_hypotheses.md); B68v closed unearned. No re-test with other band, percentile, window, stop,
+  target, time exit, gate removal, one leg or the fade sign. Next: backlog refill.

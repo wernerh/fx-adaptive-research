@@ -150,3 +150,8 @@ Session definitions used everywhere are in docs/SPEC.md section 2. Do not use an
 ### 2026-12-19 R857: FRAMA (N = 131) on daily EUR/USD 16:00 NY closes (E054, dev) [EXP]
 - 1290 test days 2016-2020: mean fractal dimension 1.533, mean alpha 0.1425 (median 0.0762), median |close - FRAMA| 59.77 pips, 197 sign
   flips, 6.35 days per position. Sign agreement with 12-month momentum (E019) 0.5899. See experiments/2026-12-19_E054_frama.
+
+### 2026-12-26 R943: H1 Bollinger(20, 2.0) squeezes and band breaks on EUR/USD (E055, dev) [EXP]
+- 2015-2020 dev: 37388 H1 bars, 4611 squeeze bars (width <= 10th pct of last 120), 2272 post-squeeze band-break signals (1087 up, 1185
+  down). Median ATR(14) 14.2 pips. With a 2 ATR stop / 3R target / 48-bar exit: 418 stops, 113 targets, 124 time exits of 656 tested
+  trades; median hold 1179 minutes. See experiments/2026-12-26_E055_bollinger_squeeze.
