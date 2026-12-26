@@ -1,0 +1,24 @@
+{
+  "experiment_id": "E055",
+  "date": "2026-12-26",
+  "instrument": "EURUSD",
+  "hypothesis": "B68: signed EUR/USD mid return > 1 pip per trade for an H1 Bollinger squeeze breakout (BB 20/2.0 population SD; squeeze = width <= 10th pct of last 120 H1 widths, within bars j-6..j-1; long on close > upper, short on close < lower), entry next minute open, stop 2 x ATR(14), target 3R, time exit after 48 H1 bars, entries 2015-02-01..2020-12-31, dev (Al-murad, MQL5 blog 785107)",
+  "blocks_used": [
+    "dev"
+  ],
+  "oos_touched": false,
+  "parent_experiment": null,
+  "variable_changed": "new family: volatility-contraction (Bollinger squeeze) gate on a band breakout with ATR stop / R-multiple target; entry exclusions, statistics and rule from E045/E047-E049/E053",
+  "decision_rule": "< 300 trades -> NONE; SIGNAL if mean signed > 1.0 pip AND entry-NY-trading-date cluster bootstrap (2000 draws, seed 0) 95% CI lower > 0 AND one-sided t p < 0.05 (1 trial); WEAK if mean > 0 and (CI lower > 0 or p < 0.05); else NONE",
+  "n_trials": 1,
+  "status": "preregistered",
+  "command": "python scripts/run_e055_bollinger_squeeze.py | tee backtests/validation_reports/E055_results.txt",
+  "preregistered_in": "R942",
+  "next_experiment": "collect the research-batch run; B68v only if B68 returns SIGNAL",
+  "outputs": [
+    "backtests/validation_reports/E055_results.json",
+    "backtests/validation_reports/E055_results.txt",
+    "backtests/validation_reports/E055_trades.csv"
+  ],
+  "result": null
+}

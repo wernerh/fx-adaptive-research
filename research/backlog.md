@@ -11430,7 +11430,8 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
 - **Not added:** (a) one new source opened (LuxAlgo QQE concept page): definition only, no data, no test; QQE is a smoothed-RSI variant of the oscillator family already NONE. (b) two new sources opened (Kolkova, IJEK 2017; Canteiro, ISCTE-IUL thesis 2025): neither tests Ease of Movement; EMA crossover / multi-indicator trend systems, in-sample, no costs. (c) no new source; fixing angle already covered (NY Fed SR 828, IMF WP/2025/133 logged earlier); CNY fix data not held.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
 
-### B68: Bollinger-band squeeze breakout, H1 EUR/USD (signal test, dev) · `ready` (Added 2026-12-26 R941 refill; 0 trials until pre-registered, 1 dev trial when it runs)
+### B68: Bollinger-band squeeze breakout, H1 EUR/USD (signal test, dev) → E055 · `running` (Added 2026-12-26 R941 refill; 0 trials until pre-registered, 1 dev trial when it runs)
+- 2026-12-26 R942: pre-registered as E055 (experiments/2026-12-26_E055_bollinger_squeeze/), rule unchanged, queued on research-batch; status `running`.
 - **Mechanism [PUB, weak]:** Al-murad (MQL5 blog 785107, 2026-12-16; research/academic_studies.md R941): after volatility contracts, a close outside
   the band starts a move that runs further than it reverts. Reading: volatility clustering plus order flow released after a quiet spell.
   **Sign fixed now: breakout (trend).** EURUSD figures as reported: tuning 2021-02..2024-11 468 trades, about +0.3 pips/trade; holdout 2024-12..2026-12
