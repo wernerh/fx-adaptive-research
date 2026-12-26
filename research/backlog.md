@@ -11567,3 +11567,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Chandelier exit on EUR/USD with spread and OOS; (b) stop hunt / liquidity sweep reversal on EUR/USD with statistics; (c) Twiggs Money Flow on EUR/USD, backtest.
 - **Not added:** (a) two new sources opened (Quant Factory Medium: Chandelier+ZLSMA on Bitcoin 5-min, Sharpe -0.33, no costs, no holdout; Hill, StockCharts 2016: equity ETFs daily, in-sample, no FX). (b) one new source opened (TradingView GoeqO1ev): rule description only, no defaults, no figures; Backtrex page already logged; false-break family already covered. (c) only indicator listings and the already logged KleinTank thesis. Nothing gives a fixed, signed EUR/USD rule with net returns.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R959 (not an item; no item added)
+- 2026-12-26 R959 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/backlog.md (~90 indicator, release and macro terms; least covered: "Waddah" 0, "Squeeze Momentum" 0, "SuperSmoother" 0, "Dow Theory" 2; Squeeze Momentum skipped as a variant of the B68/E055 Bollinger squeeze, NONE). Three standard searches:
+  (a) Waddah Attar Explosion on EUR/USD, backtest; (b) Ehlers SuperSmoother rule on FX with OOS; (c) Dow Theory rule on EUR/USD, evidence.
+- **Not added:** (a) only a StrategyQuant listing with no rule or figures, invite-only scripts and forum threads. (b) TASC Traders' Tips June 2025: equity-index examples only, no costs, no figures; USC filter-rules PDF not reachable (UNVERIFIED). (c) Lancinha Cardoso ISCTE 2019: Dow Theory untested; daily MACD/RSI on EUR/USD lose in absolute terms with 7-29 trades, no costs. Nothing gives a fixed, signed EUR/USD rule with net returns.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
