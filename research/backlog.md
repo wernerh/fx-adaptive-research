@@ -11429,3 +11429,49 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) QQE indicator on EUR/USD with OOS and costs; (b) Ease of Movement indicator on EUR/USD; (c) PBoC CNY daily fixing surprise -> EUR/USD.
 - **Not added:** (a) one new source opened (LuxAlgo QQE concept page): definition only, no data, no test; QQE is a smoothed-RSI variant of the oscillator family already NONE. (b) two new sources opened (Kolkova, IJEK 2017; Canteiro, ISCTE-IUL thesis 2025): neither tests Ease of Movement; EMA crossover / multi-indicator trend systems, in-sample, no costs. (c) no new source; fixing angle already covered (NY Fed SR 828, IMF WP/2025/133 logged earlier); CNY fix data not held.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
+
+### B68: Bollinger-band squeeze breakout, H1 EUR/USD (signal test, dev) · `ready` (Added 2026-12-26 R941 refill; 0 trials until pre-registered, 1 dev trial when it runs)
+- **Mechanism [PUB, weak]:** Al-murad (MQL5 blog 785107, 2026-12-16; research/academic_studies.md R941): after volatility contracts, a close outside
+  the band starts a move that runs further than it reverts. Reading: volatility clustering plus order flow released after a quiet spell.
+  **Sign fixed now: breakout (trend).** EURUSD figures as reported: tuning 2021-02..2024-11 468 trades, about +0.3 pips/trade; holdout 2024-12..2026-12
+  197 trades, about +2.7 pips/trade, spread included, no commission/slippage, no significance test.
+- **Why the prior is low:** vendor blog; parameters tuned on 2021-2024 across six pairs; the tuning-period edge is below SPEC 4 costs; breakout
+  relatives failed here (E004 Asian-range breakout, E048 1h swing-level break-and-retest, both NONE). New variable vs E048: the volatility-contraction gate.
+  Plus: our dev 2015-2020 lies entirely before the author's data, so it is a clean test of the author's fixed rule.
+- **H1 bars (fixed now):** clock hours in UTC, built from 1-minute mid bars (mid = (bid + ask)/2) opening in [h, h+1); open = first mid open, close =
+  last mid close, high/low = max mid high / min mid low. Hours with fewer than 30 one-minute bars are dropped (weekend edges, outages); indicators run over
+  the remaining bars in order.
+- **Indicators (fixed now, no fitting):** BB(20, 2.0) on H1 close, population SD; width W = upper - lower. Squeeze at bar i if W(i) <= the 10th percentile
+  (numpy linear) of W over bars i-119..i. ATR(14) Wilder on H1 bars.
+- **Signal (fixed now):** at H1 bar j, if a squeeze occurred at any bar in j-6..j-1 and close(j) > upper(j) -> long; close(j) < lower(j) -> short.
+  One position at a time; signals while a position is open are skipped and counted.
+- **Trade (fixed now):** entry = mid open of the first 1-minute bar at or after close of bar j + 1 min (<= + 5 min), else skipped. Stop = 2 x ATR(14) at j,
+  target = 3 x stop distance, both on mid; exit at the stop or target level when a later 1-minute mid high/low crosses it (stop first if both in one
+  minute; gap through -> that minute's open), else at the mid open of the first 1-minute bar at or after 48 H1 bars after entry. Skipped and counted:
+  entry spread > 2.0 pips; entry NY time in [16:30, 18:30).
+- **Test sample:** entries 2015-02-01..2020-12-31 (January 2015 warm-up). Positions still open at the end of dev are closed at the last dev bar and counted.
+- **Decision rule (draft, = E047/B66 rule):** < 300 trades -> NONE. SIGNAL if mean signed mid return > 1.0 pip per trade AND date-cluster bootstrap 95% CI
+  lower > 0 (resample NY entry trading dates, 2000 draws, seed 0) AND one-sided t p < 0.05 (1 trial). WEAK if mean > 0 and (CI lower > 0 or p < 0.05);
+  else NONE. A SIGNAL earns B68v.
+- **Power note:** roughly 100 trades a year expected (author: 665 in about 5.8 years), so about 600 on dev. Stops of about 2 H1 ATRs (~15-25 pips) and
+  3R targets give per-trade SD of roughly 20-30 pips, so SE about 1 pip: the test can reject the holdout size (+2.7) but not an edge near the 1-pip bar.
+- **Descriptive (not in rule):** long and short legs; exits by stop / target / time; by year; hit rate and profit factor; SPEC 4 net (bid/ask fills,
+  slippage, commission) and costs x1.5, x2; breakouts without the squeeze gate on the same dates. These must not be used to pick a variant.
+- **Tests needed:** BB width / percentile / ATR on a hand-made series; truncating bars after j leaves signal(j) unchanged; trade exits on a hand-made
+  path (stop first, time exit); no SIGNAL on a random walk.
+- **Data:** EUR/USD 1-minute bid/ask bars already in the pipeline; no new source. No Bollinger statistic has been computed on market data in this repo.
+- **Stop rule:** NONE or WEAK closes the family on dev: no re-test with other band, percentile, window, stop, target, time exit or the fade sign.
+
+### B68v: Bollinger squeeze breakout, val confirmation (signal test, val only) · `parked` (Added 2026-12-26 R941; earned only if B68 returns SIGNAL on dev; 1 val trial when it runs)
+- Same code, parameters and decision rule as B68; entries 2021-01-21..2023-06-30 (indicator warm-up from bars before 2021-01-21 inside the val
+  block is not available because of the embargo, so the first 120 H1 bars of val are warm-up). Note: val overlaps the author's tuning period (2021-2024).
+- Lead check: B68 and B68v both SIGNAL, and mean net > 0 at SPEC 4 costs and at x1.5 on both blocks. OOS stays locked.
+
+### Refill note R941 (B68 and B68v added)
+- 2026-12-26 R941 refill pass (no ready item, no run queued; last run 50511687954 recorded as E054). Keyword check first over research/, knowledge/,
+  agent_logs/ (least covered: "Bastille" 0, "Stochastic momentum" 0, "Bollinger squeeze" 2 earlier refill notes with no rule-level source). Three standard searches:
+  (a) Bollinger squeeze breakout on EUR/USD with holdout and costs; (b) European public holidays -> EUR/USD liquidity/returns; (c) Stochastic Momentum Index on EUR/USD.
+- **Added:** (a) gave B68 (Al-murad, MQL5 blog 785107, 2026-12-16): new since the R512-area squeeze note; first squeeze source with a fixed signed rule,
+  a holdout and spread. Low prior (see item); added because our dev block predates all of the author's data, so it tests the fixed rule cleanly.
+- **Not added:** (b) Strathclyde STAX record unreachable (UNVERIFIED); rest explainers or already logged. (c) only already logged technical-rule papers; none tests SMI.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 264, val 9, total 273).
