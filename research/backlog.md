@@ -11639,3 +11639,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Woodie pivot points on EUR/USD with spread; (b) Relative Vigor Index on EURUSD with profit factor; (c) Kagi chart strategy on EUR/USD with OOS.
 - **Not added:** (a) one new source opened (WH SelfInvest EUR/USD Pivot system): fixed M30 floor-pivot rule but results only in a screenshot, no costs, no holdout. (b) one source opened (MQL5 blog 768234): served page held no RVI content; other hits were grid EAs. (c) no Kagi test found; one new source opened (Backtrex Turtle EUR/USD): fixed daily rule, 80 trades, PF 0.94, -2.7% over 10 years, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R971 (not an item; no item added)
+- 2026-12-27 R971 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/, knowledge/, agent_logs/ (~60 indicator and candlestick terms; least covered: "Price Action Channel" 0, "Disparity" 1, "Fractals" 1, "Coral" 2, "hammer" 3, "pin bar" 3). Three standard searches:
+  (a) Disparity Index on EURUSD with spread; (b) Williams fractals breakout on EUR/USD with profit factor and OOS; (c) hammer candlestick on EURUSD with win rate.
+- **Not added:** (a) one new source opened (Codex Medium Disparity Index): truncated teaser, Google stock only, no figures. (b) one new source opened (ProRealCode EUR/USD H1 fractal breakout thread, page 6): rules not stated, figures only in screenshots, no costs, no holdout. (c) one new source opened (Liberated Stock Trader hammer test): Dow stocks only, Sharpe -0.05, no costs, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
