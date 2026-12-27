@@ -5637,3 +5637,13 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None. **Status:** VERIFIED (opened).
 - 2026-12-27 R979 Sentiment Zone Oscillator -> EURUSD search; opened [thinkorswim SentimentZone strategy reference](https://toslc.thinkorswim.com/center/reference/Tech-Indicators/strategies/R-S/SentimentZone): rule set from Khalil, S&C May 2012 (SZO SMA-30 zero cross + 60 EMA filter); no backtest, symbol or costs.
   **Relevance:** None. **Status:** VERIFIED (opened; Khalil 2012 article itself not opened, UNVERIFIED).
+- 2026-12-27 R980 Price Momentum Oscillator -> EURUSD search; opened [thinkorswim PMOStrat strategy reference](https://toslc.thinkorswim.com/center/reference/Tech-Indicators/strategies/L-P/PMOStrat): PMO (double-EMA-smoothed 1-bar ROC) vs EMA signal-line cross, long on cross up, short on cross down; no backtest, symbol or costs.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-27 R980 Price Momentum Oscillator -> EURUSD search; tried [MQL5 blog post 767926 "EURUSD 1H Momentum Test - Nova FI Trader Forex Preset"](https://www.mql5.com/en/blogs/post/767926): fetch returned the blog index, not the post; no figures seen.
+  **Relevance:** None. **Status:** UNVERIFIED (post content not retrieved).
+- 2026-12-27 R980 Elder SafeZone -> EUR/USD search; opened [LuxAlgo Elder SafeZone Stop concept page](https://www.luxalgo.com/library/concept/elder-safezone-stop.md): description only (lookback 10-30 bars, coefficient 2-3), no backtest.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-27 R980 Elder SafeZone -> EUR/USD search; opened [TradingView idea NMjYOOqi "EURUSD (4H) backtest: 69% Win rate (12.75 R)"](https://my.tradingview.com/chart/EURUSD/NMjYOOqi-EURUSD-4H-backtest-69-Win-rate-12-75-R) (makuchaku, 2020-10-30): discretionary structure-break retest, 13 trades, 12.75 R net, period and costs not stated, no holdout, internal figures conflict.
+  **Relevance:** None (discretionary, n=13, no costs). **Status:** VERIFIED (stored copy).
+- 2026-12-27 R980 Jurik MA -> EURUSD search; opened [MQL5 forum thread 173010 "Jurik", page 40](https://www.mql5.com/en/forum/173010/page40): 2013 posts on JJMA EA backtest mechanics; no EURUSD figures.
+  **Relevance:** None. **Status:** VERIFIED (opened).

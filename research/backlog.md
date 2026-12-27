@@ -11693,3 +11693,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Inverse Fisher Transform RSI on EURUSD with profit factor and spread; (b) DeMark Range Expansion Index on EUR/USD backtest; (c) Sentiment Zone Oscillator on EURUSD with OOS.
 - **Not added:** (a) two new sources opened (Szabo state-space NN FX paper: 7-pair H1 portfolio, no EUR/USD figures, costs unstated, OOS 2025 YTD only; TradesViz 4d524214: ES daily RSI, 4 trades); no Inverse Fisher FX test found. (b) one new source opened (ProRealCode TD REI): code only. (c) one new source opened (thinkorswim SentimentZone): Khalil 2012 rules, no backtest. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R980 (not an item; no item added)
+- 2026-12-27 R980 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/, knowledge/, agent_logs/ (~50 indicator and candlestick terms; least covered: "Price Momentum Oscillator" 0, "Elder SafeZone" 0, "Jurik" 1). Three standard searches:
+  (a) Price Momentum Oscillator on EURUSD with profit factor and spread; (b) Elder SafeZone stop on EUR/USD backtest; (c) Jurik moving average on EURUSD with OOS and costs.
+- **Not added:** (a) one source opened (thinkorswim PMOStrat: signal-line cross rules, no backtest); MQL5 blog 767926 not retrieved (UNVERIFIED). (b) two sources opened (LuxAlgo SafeZone: description only; TradingView NMjYOOqi: discretionary EURUSD H4, 13 trades, no costs, no holdout). (c) one source opened (MQL5 forum 173010 p40: no figures). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout; PMO cross is a smoothed-momentum / MA-cross variant, family already NONE.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
