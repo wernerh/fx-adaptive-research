@@ -11705,3 +11705,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Raschke Momentum Pinball on EURUSD backtest; (b) Crabel stretch / opening-range breakout on EUR/USD with profit factor and spread; (c) Rate of Change on EURUSD with OOS and costs.
 - **Not added:** (a) one new source opened (TradingView 6GBcsAQ6): one EURGBP example trade, no figures. (b) one new source opened (Backtests, Not Signals ORB): MNQ futures only, no FX; ORB family on EUR/USD already covered. (c) one new source opened (MQL5 blog 771482): 28-pair currency-strength momentum, median net PF 0.871 in-sample, 0/96 configs pass the author's bar, holdout unopened; cross-sectional and net negative. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R982 (not an item; no item added)
+- 2026-12-27 R982 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/, knowledge/, agent_logs/ (~55 indicator and forecasting terms; least covered: "Dynamic Momentum Index" 0, "Bressert" 0, "Holt-Winters" 0; almost all others 3-4). Three standard searches:
+  (a) Chande Dynamic Momentum Index on EURUSD with profit factor and spread; (b) Bressert double smoothed stochastic on EUR/USD backtest; (c) Holt-Winters / exponential smoothing EUR/USD forecast rule out-of-sample with costs.
+- **Not added:** (a) one new source opened (TradingView kZczzM7I): indicator description, no figures. (b) one new source opened (TradingView 1ufNYwM1): description only, no figures. (c) no new source; top hit Papatsimpas et al. SETN 2020 already logged (H2 2018 only, no costs, MA-type rule, family already NONE). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
