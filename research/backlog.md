@@ -11633,3 +11633,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Elder Impulse System on EURUSD with profit factor; (b) point-and-figure on EUR/USD with spread and OOS; (c) Laguerre RSI on EURUSD with win rate.
 - **Not added:** (a) two new sources opened (MQL5 forum 180737 Elder Impulse EA: figures only in images, qualitative EURUSD H1 claim; MQL5 blog 773192: unrelated XAUUSD grid EA). (b) one new source opened (Anderson, QUT draft: S&P 500 futures 1990-1998, full sample, no FX). (c) one new source opened (TradingView vWG3tMJh: rules only, no figures). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R970 (not an item; no item added)
+- 2026-12-27 R970 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/, knowledge/, agent_logs/ (~20 indicator and chart-type terms; least covered: "ConnorsRSI" 0 (but "Connors RSI" 9), "Woodie" 5, "Relative Vigor" 7, "Kagi" 8). Three standard searches:
+  (a) Woodie pivot points on EUR/USD with spread; (b) Relative Vigor Index on EURUSD with profit factor; (c) Kagi chart strategy on EUR/USD with OOS.
+- **Not added:** (a) one new source opened (WH SelfInvest EUR/USD Pivot system): fixed M30 floor-pivot rule but results only in a screenshot, no costs, no holdout. (b) one source opened (MQL5 blog 768234): served page held no RVI content; other hits were grid EAs. (c) no Kagi test found; one new source opened (Backtrex Turtle EUR/USD): fixed daily rule, 80 trades, PF 0.94, -2.7% over 10 years, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
