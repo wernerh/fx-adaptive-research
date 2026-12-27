@@ -11651,3 +11651,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Demand Index on EURUSD with spread; (b) Intraday Intensity on EUR/USD with profit factor; (c) Ehlers Sine Wave on EURUSD with OOS.
 - **Not added:** (a) one new source opened (Enlightened Stock Trading Demand Index page): illustrative rules only, no backtest, no FX. (b) no Intraday Intensity test found; hits were script listings and already logged sources. (c) one new source opened (QuantConnect forum 940): SPY good / AAPL poor claim, figures only in an image, unnamed forex pair, no costs, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R973 (not an item; no item added)
+- 2026-12-27 R973 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/, knowledge/, agent_logs/ (17 indicator terms; least covered: "Stoller" 1, "Projection Oscillator" 1, "Volatility Ratio" 1; others 9-18). Three standard searches:
+  (a) Stoller STARC bands on EURUSD with spread; (b) Projection Oscillator on EUR/USD with profit factor; (c) Schwager Volatility Ratio breakout on EURUSD with OOS.
+- **Not added:** (a) no STARC test found. (b) one new source opened (ProRealCode Projection Oscillator page): indicator rules only, no figures. (c) two new sources opened: ProRealCode EURUSD H1 volatility breakout (fixed rule but no figures in text, no costs, results only in an image; range-expansion breakout family already NONE on dev) and QuantInsti EPAT trend-following project (EURUSD TSMOM median OOS Sharpe 0.54; TSMOM already tested as E019 NONE). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout that is not already tested.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
