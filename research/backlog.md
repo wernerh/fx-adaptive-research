@@ -11645,3 +11645,9 @@ Trial count so far on dev: **264** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Disparity Index on EURUSD with spread; (b) Williams fractals breakout on EUR/USD with profit factor and OOS; (c) hammer candlestick on EURUSD with win rate.
 - **Not added:** (a) one new source opened (Codex Medium Disparity Index): truncated teaser, Google stock only, no figures. (b) one new source opened (ProRealCode EUR/USD H1 fractal breakout thread, page 6): rules not stated, figures only in screenshots, no costs, no holdout. (c) one new source opened (Liberated Stock Trader hammer test): Dow stocks only, Sharpe -0.05, no costs, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R972 (not an item; no item added)
+- 2026-12-27 R972 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/, knowledge/, agent_logs/ (~27 indicator, pattern and cycle terms; least covered: "Demand Index" 0, "Intraday Intensity" 0, "Projection Oscillator" 0, "Stoller" 0, "Volatility Ratio" 0, "Sine Wave" 0; most others 3-4). Three standard searches:
+  (a) Demand Index on EURUSD with spread; (b) Intraday Intensity on EUR/USD with profit factor; (c) Ehlers Sine Wave on EURUSD with OOS.
+- **Not added:** (a) one new source opened (Enlightened Stock Trading Demand Index page): illustrative rules only, no backtest, no FX. (b) no Intraday Intensity test found; hits were script listings and already logged sources. (c) one new source opened (QuantConnect forum 940): SPY good / AAPL poor claim, figures only in an image, unnamed forex pair, no costs, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).

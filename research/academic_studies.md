@@ -5582,3 +5582,9 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None (no fixed rule or figures). **Status:** VERIFIED (stored copy).
 - 2026-12-27 R971 hammer candlestick -> EURUSD search; opened [Liberated Stock Trader, hammer candlestick test](https://www.liberatedstocktrader.com/hammer-candlestick-pattern/): 30 Dow stocks daily 2003-2023, 2,219 trades, 52.1% win rate, +0.18% avg per trade, Sharpe -0.05, next-open entry / 10-day exit, no costs (page says wins "erased by slippage and trading costs"), no holdout, no FX.
   **Relevance:** None for EUR/USD. **Status:** VERIFIED (stored copy).
+
+- 2026-12-27 R972 Demand Index -> EURUSD search; opened [Enlightened Stock Trading, "Demand Index"](https://enlightenedstocktrading.com/demand-index): indicator description with illustrative rules (e.g. long when 5-day average of the Demand Index > 60 and price above 20-day MA); no backtest, instrument, period, trade count, costs or holdout; no FX.
+  **Relevance:** None. **Status:** VERIFIED (stored copy).
+- 2026-12-27 R972 Intraday Intensity -> EUR/USD search; no Intraday Intensity test found (hits were TradingView script listings and sources already logged, e.g. MQL5 blog 785045, EA31337 gist a3bdfd78). No new source opened for this angle.
+- 2026-12-27 R972 Ehlers Sine Wave -> EURUSD search; opened [QuantConnect forum discussion 940, Ehlers Sine Wave (MESA) C# port](https://www.quantconnect.com/forum/discussion/940): author says it "performs quite well on SPY but fails miserably on" AAPL; a commenter tested an unnamed forex pair; results only in an image, no figures, period, costs or holdout in text; a commenter warns of overfitting.
+  **Relevance:** None for EUR/USD. **Status:** VERIFIED (stored copy).
