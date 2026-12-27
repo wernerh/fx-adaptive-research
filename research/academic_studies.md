@@ -5610,3 +5610,9 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None. **Status:** VERIFIED.
 - 2026-12-27 R975 Chaikin Oscillator -> EURUSD search; opened [FXOpen, TradingView FsE1yQ4l "How to Use the Chaikin Oscillator in Trading"](https://www.tradingview.com/chart/GBPUSD/FsE1yQ4l-How-to-Use-the-Chaikin-Oscillator-in-Trading/): formula and an unnamed chart example; no backtest, no EUR/USD figures. Other hits were grid EAs and sources already logged (MQL5 blog 785261, Unger Academy Euro FX, EMM backtest, QuantInsti EPAT).
   **Relevance:** None. **Status:** VERIFIED (stored copy).
+- 2026-12-27 R976 Chande Forecast Oscillator -> EURUSD search; opened [TradingView xsLdMJyT "Chande Forecast Oscillator Backtest"](https://www.tradingview.com/script/xsLdMJyT-Chande-Forecast-Oscillator-Backtest): one-line indicator description; strategy report and code not in the page text; no symbol, period, figures, costs or holdout.
+  **Relevance:** None. **Status:** VERIFIED (stored copy).
+- 2026-12-27 R976 Raschke Holy Grail -> EURUSD search; opened [Rana, TradingView DAHFic0E "Linda Raschke Holy Grail Pullback"](https://de.tradingview.com/script/DAHFic0E-Linda-Raschke-Holy-Grail-Pullback-Jayadev-Rana/): ADX(14) > 30 and rising, first touch of the 20 average, trigger above the touch-bar high within 5 bars, ATR-buffered stop, 20-bar-high target; some defaults unstated; no figures, costs excluded, no holdout.
+  **Relevance:** None (no measured result). **Status:** VERIFIED.
+- 2026-12-27 R976 same search; opened [MQL5 article 24280 "RaschkeEA" (Anti and Holy Grail setups)](https://www.mql5.com/en/articles/24280): recommends EURUSD H4; estimates 20-40 Anti and 10-20 Holy Grail signals a year, stated as "not a formally verified backtest claim"; no period, trade count, profit factor, costs or holdout.
+  **Relevance:** None (no measured result; frequency below the dev power floor). **Status:** VERIFIED (stored copy).
