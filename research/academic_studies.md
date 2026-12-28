@@ -5779,3 +5779,11 @@ US session. That is unproven, which is exactly why E001 comes first.
 - 2026-12-28 R1004 zero-lag MACD; [Quantified Strategies, zero lag MACD](https://www.quantifiedstrategies.com/zero-lag-macd/) returned a bot-verification page. **Status:** UNVERIFIED (not opened, not used).
 - 2026-12-28 R1004 MACD baseline; opened [MQL5 blog 782962, audit of MetaQuotes MACD Sample EA](https://www.mql5.com/en/blogs/post/782962): EURUSD H1 2015-01-02..2026-11-23, real ticks, historical spreads + swaps, 837 trades, PF 0.90, net -1,618 EUR on 10,000 EUR, max DD 2,408 EUR; PF 0.87 / 0.85 at costs x1.5 / x2; three time blocks, no walk-forward; sample overlaps the locked OOS range.
   **Relevance:** None (negative; default MACD rule loses after costs). **Status:** VERIFIED (opened).
+
+- 2026-12-28 R1005 crab harmonic; opened [Mruk, Take Profit Trader's App, Crab pattern trading](https://takeprofitapp.com/en/learn/crab-pattern-trading) (2026-04-17): H4, 250 trading days 2024-2025, EURUSD 18 crabs, 13 wins (72.2%), PF 4.93; trade definition and selection not stated, no costs, no holdout.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R1005 quarter-end flows; opened [satelysfx, TradingView 5bVqPNtN, FX quarter end](https://www.tradingview.com/chart/6E1!/5bVqPNtN-FX-quarter-end-a-high-probability-recurring-pattern) (2025-06-28): fade the month/quarter's strongest currencies into the London 4pm fix on CME 6E; no sample, counts, win rate, costs or holdout.
+  **Relevance:** None (opinion; month-end fix already tested as E007). **Status:** VERIFIED (opened).
+- 2026-12-28 R1005 flags/pennants; opened [Katsanos, Detecting Breakouts From Flags & Pennants, S&C V.23:5 (PDF copy)](https://c.mql5.com/forextsd/forum/1/flags_amp_pennants_.pdf): US stocks, 4-stock backtest 2000-12-04..2005-01-14 with 1-7 trades per stock, one 13-hit exploration, $10 commission, no significance tests, no FX.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+
