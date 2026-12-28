@@ -5767,3 +5767,9 @@ US session. That is unproven, which is exactly why E001 comes first.
 - 2026-12-28 R1002 on-neck candlestick; opened [Bulkowski, On Neck, thepatternsite.com](https://www.thepatternsite.com/OnNeck.html): bearish continuation 56% ("near random"), overall rank 33 of 103; stock indexes only, no sample size or period; no FX.
   **Relevance:** None. **Status:** VERIFIED (opened). "Rate check" search: market commentary only (e.g. [Convera daily update](https://convera.com/blog/market-insights/fx-research/daily-market-updates/yen-shock-overwhelms-central-bank-bonanza/), not opened, not used); rate checks are a JPY event, no EUR/USD study found.
 
+- 2026-12-28 R1003 matching low candlestick; opened [zeta-zetra, Matching Low (docs-forex-strategies-python)](https://zeta-zetra.github.io/docs-forex-strategies-python/candlestick/matchinglow.html): EURUSD M15 2020-2022, commission none; results only as images, no figures in text.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R1003 Coppock curve; opened [MQL5 blog 783296, Grid Coppock Curve EA H4, 28 pairs 2020-2026](https://www.mql5.com/en/blogs/post/783296): EURUSD single run 2020-01-01..2026-10-08, profit $827, equity DD $354, grid engine; no trade count, no PF, spread modelling not stated, no holdout.
+  **Relevance:** None (grid money management, no fixed signal rule). **Status:** VERIFIED (opened).
+- 2026-12-28 R1003 ADX / Directional Movement; opened [Vemtrac, ADX strategy for EUR/USD](https://vemtrac-trading.pages.dev/adx-strategy-for-eur-usd-trading/): H1, 2 years, 76 trades, 28 wins (36.8%), net -$7.23; rules, costs and holdout not stated; signal vendor page.
+  **Relevance:** None. **Status:** VERIFIED (opened).
