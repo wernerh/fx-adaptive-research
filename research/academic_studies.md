@@ -5732,3 +5732,13 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None (no own test, no FX figures). **Status:** VERIFIED (opened).
 - 2026-12-28 R995 Fibonacci extension -> EUR/USD search; opened [Gunawan, "Fibonacci Trading" (HKUST COMP 4971C, Summer 2020)](https://cse.hkust.edu.hk/~rossiter/independent_studies_projects/fibonacci_trading/fibonacci_trading.pdf): daily VV/VO/VB ETFs 2004-2020, retracement entries with projection targets, avg 27 trades, PF 2.39, CAGR 3.65% vs buy-and-hold 7.50%; extensions out of scope; commissions zero; no holdout; no FX.
   **Relevance:** None (equity ETFs, tiny n, no costs, no holdout). **Status:** VERIFIED (opened).
+- 2026-12-28 R996 Ross hook -> EUR/USD search; opened [Oxfordstrat R&D, "Ross Hook Pattern with Filter"](https://oxfordstrat.com/?p=6346) (2012-09-16, mod. 2016-09-28): 1-2-3 breakout then first-correction hook, stop entry beyond hook, hook-size filter swept 0.25-2.00, time exit swept 1-40 days, 6 x ATR(20) stop; 42 US futures 1980-2011, figures only in images, $0 or $50/round turn, no per-market (EUR) results, full-sample sweep, no holdout.
+  **Relevance:** None (portfolio futures, in-sample sweep, no EUR/USD figure). **Status:** VERIFIED (opened).
+- 2026-12-28 R996 Ross hook; opened [FBS, "Is Ross Hook the most powerful price action pattern?"](https://fbs.eu/en/analytics/articles/is-ross-hook-the-most-powerful-price-action-pattern-28523) (2021-10-18): rules and three exit options; repeats the Oxford 42-asset claim without a link; no own figures.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R996 Ross hook; opened [Lingrid, "Joe Ross Trading Strategy", TradingView ZbDtJs5E](https://tr.tradingview.com/chart/EURUSD/ZbDtJs5E-Joe-Ross-Trading-Strategy) (2023-09-22): definitions with GBPAUD/EURUSD screenshots; no figures, no costs, no holdout.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R996 three-bar reversal; opened [HPotter, "3-Bar-Reversal-Pattern Strategy Backtest", TradingView IPLkvrzq](https://www.tradingview.com/script/IPLkvrzq-3-Bar-Reversal-Pattern-Strategy-Backtest) (2016-11-22): daily pattern rules after Bulkowski (S&C, Jan 2000); no entry/exit or figures. Kaabar Substack 3-2-2 post (abouttrading.substack.com, 2022-12-03) paywalled: UNVERIFIED, not used.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R996 Tillson T3; opened [HPotter, "T3 Averages Backtest", TradingView 68qFWzD3](https://in.tradingview.com/script/68qFWzD3-T3-Averages-Backtest) (2017-11-29): T3 = GD(GD(GD(n))), v = 0.7; no rules beyond the average, no figures.
+  **Relevance:** None. **Status:** VERIFIED (opened).
