@@ -5762,3 +5762,8 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None. **Status:** VERIFIED (opened).
 - 2026-12-28 R1001 breakaway candlestick; opened [Myfxbook Breakaway pattern page](https://myfxbook.com/br/forex-market/patterns/breakaway/30,1): pattern description, signal grid empty (all dashes), no statistics.
   **Relevance:** None. **Status:** VERIFIED (opened). Herrick Payoff Index: no test found; the index needs futures open interest, which spot EUR/USD lacks.
+- 2026-12-28 R1002 tri-star candlestick; opened [Bulkowski, Bullish Tri-Star, thepatternsite.com](https://www.thepatternsite.com/TriStarBull.html): tested bullish reversal 60% of the time ("close to random"), overall rank 28 of 103, rare (frequency rank 79); no sample size, markets or period stated; no FX.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R1002 on-neck candlestick; opened [Bulkowski, On Neck, thepatternsite.com](https://www.thepatternsite.com/OnNeck.html): bearish continuation 56% ("near random"), overall rank 33 of 103; stock indexes only, no sample size or period; no FX.
+  **Relevance:** None. **Status:** VERIFIED (opened). "Rate check" search: market commentary only (e.g. [Convera daily update](https://convera.com/blog/market-insights/fx-research/daily-market-updates/yen-shock-overwhelms-central-bank-bonanza/), not opened, not used); rate checks are a JPY event, no EUR/USD study found.
+
