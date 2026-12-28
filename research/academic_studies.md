@@ -5742,3 +5742,8 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None. **Status:** VERIFIED (opened).
 - 2026-12-28 R996 Tillson T3; opened [HPotter, "T3 Averages Backtest", TradingView 68qFWzD3](https://in.tradingview.com/script/68qFWzD3-T3-Averages-Backtest) (2017-11-29): T3 = GD(GD(GD(n))), v = 0.7; no rules beyond the average, no figures.
   **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R997 kicker / candlesticks; opened [TradesViz, "Candlestick pattern effectiveness backtesting"](https://www.tradesviz.com/blog/candlestick-pattern-effectiveness-backtesting/) (2025-11-11, updated 2026-04-16): ES 15-min and AAPL only, 21-98 trades per pattern (e.g. ES bearish engulfing 33 trades, PF 2.73, May-Oct 2025); no kicker test, cost rates not stated, no holdout, no FX.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R997 Balance of Power; opened [Al Moosawi, "Grid Balance of Power EA: Stable H1 Back Test Results on 28 Forex Pairs", MQL5 blog 781595](https://www.mql5.com/en/blogs/post/781595) (2026-11-21): grid EA triggered by smoothed BOP zero cross; EURUSD H1 2020-01-01..2026-10-08 net +$10,720, max equity DD $24,816 (standard); real spreads; no trade count or PF; one full-period run with non-default inputs; no holdout.
+  **Relevance:** None (grid money management, not a signal; overlaps locked OOS). **Status:** VERIFIED (opened).
+- 2026-12-28 R997 Gann fan; Quantified Strategies "Gann Fan Trading Strategy" (quantifiedstrategies.com/gann-fan-trading-strategy/) returned a bot-verification page: UNVERIFIED, not used.
