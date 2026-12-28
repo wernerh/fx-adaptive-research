@@ -5773,3 +5773,9 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None (grid money management, no fixed signal rule). **Status:** VERIFIED (opened).
 - 2026-12-28 R1003 ADX / Directional Movement; opened [Vemtrac, ADX strategy for EUR/USD](https://vemtrac-trading.pages.dev/adx-strategy-for-eur-usd-trading/): H1, 2 years, 76 trades, 28 wins (36.8%), net -$7.23; rules, costs and holdout not stated; signal vendor page.
   **Relevance:** None. **Status:** VERIFIED (opened).
+
+- 2026-12-28 R1004 three line strike; opened [forexop.com, Three Line Strike](https://forexop.com/candlesticks/three-line-strike/): H1, GBPUSD/EURUSD/USDCHF/USDJPY/AUDUSD/USDCAD, ten-year history, hit rates only (average bullish 53%, bearish 64%; EURUSD 60% / 59%); "correct prediction" not defined; no trade count, PF, costs or holdout.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R1004 zero-lag MACD; [Quantified Strategies, zero lag MACD](https://www.quantifiedstrategies.com/zero-lag-macd/) returned a bot-verification page. **Status:** UNVERIFIED (not opened, not used).
+- 2026-12-28 R1004 MACD baseline; opened [MQL5 blog 782962, audit of MetaQuotes MACD Sample EA](https://www.mql5.com/en/blogs/post/782962): EURUSD H1 2015-01-02..2026-11-23, real ticks, historical spreads + swaps, 837 trades, PF 0.90, net -1,618 EUR on 10,000 EUR, max DD 2,408 EUR; PF 0.87 / 0.85 at costs x1.5 / x2; three time blocks, no walk-forward; sample overlaps the locked OOS range.
+  **Relevance:** None (negative; default MACD rule loses after costs). **Status:** VERIFIED (opened).
