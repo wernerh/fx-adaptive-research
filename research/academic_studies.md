@@ -5712,3 +5712,9 @@ US session. That is unproven, which is exactly why E001 comes first.
   **Relevance:** None (no figures; rule has many free parameters). **Status:** VERIFIED (opened).
 - 2026-12-28 R991 NFP pre-release drift -> EUR/USD search: hits were forex.com/OANDA market commentary (not evidence, not opened) and Robot Wealth "Exploiting the Non-Farm Payrolls drift" (already logged 2026-11-08 in research/external_research.md; look-ahead by construction). No new source.
 
+- 2026-12-28 R992 ICT Silver Bullet -> EURUSD search; opened [Backtrex, "ICT Silver Bullet backtest: complete results 2026"](https://backtrex.com/en/blog/ict-silver-bullet-backtest-results-complete): rules stated (ET windows 02:00-04:00, 10:00-11:00, 14:00-15:00; M1 three-candle FVG formed in window, entry on retrace with confirmed M1 close, H1/H4 structure filter, stop beyond gap, 1:1-2:1 R:R); no own trade counts, net results or profit factor; cites unnamed TradingView community win rates "45% to 65%" (hearsay); no costs, no holdout; promotional.
+  **Relevance:** None (no measured figures; discretionary structure filter). **Status:** VERIFIED (opened).
+- 2026-12-28 R992 AB=CD harmonic -> EUR/USD search; opened [Daveatt, TradingView TWSr0hGH "BEST ABCD Pattern Strategy"](https://in.tradingview.com/script/TWSr0hGH-BEST-ABCD-Pattern-Strategy) (2020-02-25): Williams-fractal AB=CD detection, USD stop/target; no rules in text, no symbol, period, trades or figures, no costs, no holdout. HKUST harmonic-pattern report already logged.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R992 Ehlers Super Smoother -> EURUSD search; opened [TradingView meGkldvn "Ehler's Super Smoother strategy"](https://www.tradingview.com/script/meGkldvn-Ehler-s-Super-Smoother-strategy/?amp): mean-reversion on the Super Smoother, "tried it on 15m timeframe", no symbol, rules, figures, costs or holdout in text.
+  **Relevance:** None. **Status:** VERIFIED (opened).
