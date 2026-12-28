@@ -5787,3 +5787,8 @@ US session. That is unproven, which is exactly why E001 comes first.
 - 2026-12-28 R1005 flags/pennants; opened [Katsanos, Detecting Breakouts From Flags & Pennants, S&C V.23:5 (PDF copy)](https://c.mql5.com/forextsd/forum/1/flags_amp_pennants_.pdf): US stocks, 4-stock backtest 2000-12-04..2005-01-14 with 1-7 trades per stock, one 13-hit exploration, $10 commission, no significance tests, no FX.
   **Relevance:** None. **Status:** VERIFIED (opened).
 
+- 2026-12-28 R1006 hook reversal; opened [Bulkowski, thepatternsite, Hook Reversal Up](https://www.thepatternsite.com/HRU.html): US stocks (1,201, >= $5) 1990-01..2013-03, 23,120 trades, win rates 57/43/46/53% (bull up/bull down/bear up/bear down), $10 commission per side, 52% trend continuation, no holdout, no FX.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R1006 hook reversal; opened [MQL5 blog 769814](https://www.mql5.com/en/blogs/post/769814): returned a blog index page; no EUR/USD pattern figures. **Relevance:** None. **Status:** VERIFIED (opened; no usable content).
+- 2026-12-28 R1006 island reversal; opened [LiteFinance, Island reversal pattern](https://www.litefinance.org/blog/for-professionals/100-most-efficient-forex-chart-patterns/island-reversal-pattern/): no statistics; one BAC H4 example. **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R1006 triple top; opened [Dukascopy MarketWatch, Triple Top Chart Pattern](https://www.dukascopy.com/swiss/english/marketwatch/articles/triple-top-pattern/): no statistics; uncited "70-80%" FAQ claim. **Relevance:** None. **Status:** VERIFIED (opened).
