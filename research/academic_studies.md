@@ -5758,3 +5758,7 @@ US session. That is unproven, which is exactly why E001 comes first.
 
 - 2026-12-28 R1000 Ehlers Reflex; opened [Reflex - A new Ehlers indicator, TradingView qpFGRuYr](https://www.tradingview.com/script/qpFGRuYr-Reflex-A-new-Ehlers-indicator) (S&C V38 port): one SPY daily example, long on Reflex zero-cross, 1.5 x ATR stop, 6 trades, 4 wins, +10.76%; no costs, no holdout, no FX. Far below the power floor.
 - 2026-12-28 R1000 Elder Bull/Bear Power: re-opened [TradingView dfKRefJa](https://in.tradingview.com/script/dfKRefJa-Elder-Ray-Bull-Power-Strategy-Backtest) (already logged R960): indicator definition only (High/Low minus EMA 13), no instrument, no figures. Thrusting candlestick: [Quantified Strategies bullish thrusting backtest](https://www.quantifiedstrategies.com/bullish-thrusting-candlestick-pattern-backtest/) returned a bot check -> UNVERIFIED, not used.
+- 2026-12-28 R1001 Bollinger Wave PM; opened [Mark Whistler's Wave PM, ProRealCode](https://www.prorealcode.com/prorealtime-indicators/mark-whistlers-wave-pm/?pnum=5): indicator description and ProBuilder code only, no backtest figures.
+  **Relevance:** None. **Status:** VERIFIED (opened).
+- 2026-12-28 R1001 breakaway candlestick; opened [Myfxbook Breakaway pattern page](https://myfxbook.com/br/forex-market/patterns/breakaway/30,1): pattern description, signal grid empty (all dashes), no statistics.
+  **Relevance:** None. **Status:** VERIFIED (opened). Herrick Payoff Index: no test found; the index needs futures open interest, which spot EUR/USD lacks.
