@@ -11747,3 +11747,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) R-Breaker on EURUSD with profit factor; (b) Dual Thrust on EUR/USD with spread and OOS; (c) Gopalakrishnan Range Index EURUSD backtest.
 - **Not added:** (a) no new source; hits already logged. (b) one new source opened (QuantConnect Dual Thrust library page): SPY hourly 2004-2017, Sharpe -0.17, no costs, no holdout, no FX; range-breakout family already NONE (E019/E055). (c) two new sources opened (TradingView 89qjkiB1: indicator only, no figures; ProRealCode reply 107123: EUR/USD H1 ADX-filtered oscillator range rule, ~3-month tests, figures only in screenshots, no holdout). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R989 (not an item; no item added)
+- 2026-12-28 R989 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check first over research/, knowledge/, agent_logs/ (~105 indicator, charting and candlestick terms; least covered: "Intraday Momentum Index" 0, "Stiffness" 0, "Moving Average Ribbon" 0, "Rocket RSI" 0, "Bias Ratio" 0). Three standard searches:
+  (a) Intraday Momentum Index on EURUSD with profit factor and spread; (b) Stiffness indicator on EUR/USD backtest; (c) moving average ribbon on EURUSD with OOS and costs.
+- **Not added:** (a) no new source; hits already logged; one MQL5 hit (768748) did not resolve (UNVERIFIED, not used). (b) one new source opened (Traders' Tips S&C 2018-11, Katsanos Stiffness): equities only, no trade counts, cost amounts not stated, no holdout. (c) one new source opened (TradingView kZn4HM2O): no figures; MA-cross family already NONE. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
