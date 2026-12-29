@@ -11867,3 +11867,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) EUR/USD weekend effect / Monday returns; (b) turn-of-the-month effect in EUR/USD; (c) dead cat bounce EURUSD backtest; (d) shark harmonic EURUSD backtest; (e) ATR volatility stop EURUSD out-of-sample.
 - **Not added:** (a)/(b) every hit already logged (Seasonax, RePEc beexfi/mulfin/applec/ijmfpp, MPRA 99365, NTU Dao, Southampton 402301, Roodbar Mohammadi thesis); calendar line already covered. (c) FOREX.com educational page, no statistics. (d) Take Profit Trader's App shark page: EURUSD H4 2024-2025, 17 setups, PF 3.00, no costs, selection unstated, no holdout, inside locked OOS range. (e) PineForge page has no figures; Fonseca preprint is NASDAQ-100 equities, PBO 0.93. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1009 (not an item; no item added)
+- 2026-12-29 R1009 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~60 indicator and calendar terms; least covered: "Gann Square" 0, "Relative Volatility Index" 0, "Wave Trend" 1). Standard searches:
+  (a) Relative Volatility Index (Dorsey) EURUSD backtest; (b) WaveTrend (LazyBear) EURUSD out-of-sample; (c) Gann Square of Nine EUR/USD statistics.
+- **Not added:** (a) HPotter TradingView script: code only, no figures; MQL5 768234 already logged. (b) TradeSymbiotic WaveTrend X: no figures; Dots3Red cross-statistics and arXiv 2511.16657 already logged. (c) Greenblatt FXStreet: discretionary hand-picked equity examples, no test. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
