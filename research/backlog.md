@@ -11963,3 +11963,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) DeMark pivot points EURUSD backtest; (b) homing pigeon / harami cross candlestick EURUSD backtest; (c) double bottom / falling wedge EURUSD automated backtest.
 - **Not added:** (a) Enlightened Stock Trading DeMark pivot page: definition only, no figures. (b) only definition pages, a Myfxbook pattern page that redirected off-host (not followed) and an already-logged TradingView script (eQBrIs2c, R968). (c) Backtrex double top/bottom: AUD/USD H4 2016-10-02..2026-10-01, 183 trades, win 34.97%, PF 1.00, net +0.18% after 0.02%/side commission, no holdout, no EUR/USD figures; other hits TradingView chart ideas. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1025 (not an item; no item added)
+- 2026-12-29 R1025 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~75 candlestick, chart-pattern, harmonic, ICT and indicator terms; least covered: "In neck" 0, "Symmetrical triangle" 0, "On neck" 1, "Rectangle" 1). Standard searches:
+  (a) on-neck / in-neck candlestick EURUSD backtest; (b) symmetrical triangle breakout EURUSD automated backtest; (c) rectangle range breakout EUR/USD backtest.
+- **Not added:** (a) Myfxbook in-neck pattern table: EURUSD and ~60 pairs, nine timeframes, every cell "-", no figures. (b) only TradingView chart ideas and MQL5 product/blog pages without retrievable figures. (c) QuantifiedStrategies rectangle page blocked by a bot check (UNVERIFIED, not used); other hits chart ideas and definition pages. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
