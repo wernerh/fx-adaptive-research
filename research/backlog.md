@@ -11951,3 +11951,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) rising/falling window candlestick EURUSD backtest; (b) ascending triangle / bull flag EURUSD automated backtest; (c) Ichimoku kumo twist EURUSD backtest.
 - **Not added:** (a), (b) only chart ideas, EA promotions and already-logged sources. (c) ForexTester KumoBreakout page: EUR/USD 2017-2019 single window, 2-point spread, best of four variants chosen after the fact, figures only in screenshots, timeframe stated inconsistently, no holdout; no kumo-twist test. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1023 (not an item; no item added)
+- 2026-12-29 R1023 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~125 indicator, pivot and candlestick terms; least covered: "Fibonacci pivot" 0, "Cumulative RSI" 0, "Long-legged" 0, "Rickshaw" 0). Standard searches:
+  (a) Fibonacci pivot points EURUSD backtest; (b) Connors Cumulative RSI EURUSD backtest; (c) long-legged doji / rickshaw man forex backtest.
+- **Not added:** (a) QuantInsti EPAT pivot project (2019): CME EUR/USD futures 1-min, in-sample -2.28% (Sharpe -0.4, 227 trades), 30-day holdout +1.49% (33 trades), gross, Fibonacci variant not clearly tested. (b) TradingView nI9Csm8g: TQQQ only, no figures; Backtrex RSI(2) EUR/USD already logged. (c) Liberated Stock Trader doji: Dow stocks daily, long-only, 55.6% win, no costs, no holdout, no FX; no long-legged test. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
