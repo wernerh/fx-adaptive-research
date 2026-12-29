@@ -11873,3 +11873,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Relative Volatility Index (Dorsey) EURUSD backtest; (b) WaveTrend (LazyBear) EURUSD out-of-sample; (c) Gann Square of Nine EUR/USD statistics.
 - **Not added:** (a) HPotter TradingView script: code only, no figures; MQL5 768234 already logged. (b) TradeSymbiotic WaveTrend X: no figures; Dots3Red cross-statistics and arXiv 2511.16657 already logged. (c) Greenblatt FXStreet: discretionary hand-picked equity examples, no test. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1010 (not an item; no item added)
+- 2026-12-29 R1010 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~100 indicator, pattern and flow terms; least covered: "Supply and demand zone" 0, "Butterfly spread" 0 (needs option data, not in repo), "Market Facilitation" 5, "Force Index" 6). Standard searches:
+  (a) supply and demand zones EURUSD backtest; (b) Elder Force Index EURUSD backtest; (c) Market Facilitation Index EURUSD backtest.
+- **Not added:** (a) Easterby MQL5 783344: 28 FX pairs 2016-2026, 11 mechanical zone methods, ~30,000 weekly-zone trades, cost-inclusive, best +0.02R/trade, 10/11 negative after costs, no EUR/USD-only figures (negative evidence); jorhl TradingView iAzlrDPt: discretionary, no results. (b) new hit behind bot check (UNVERIFIED); other hits already logged. (c) Njuki MQL5 17065: EURJPY M12 2023 optimisation, figures only in images, no costs, no forward test. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
