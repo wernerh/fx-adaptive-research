@@ -11969,3 +11969,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) on-neck / in-neck candlestick EURUSD backtest; (b) symmetrical triangle breakout EURUSD automated backtest; (c) rectangle range breakout EUR/USD backtest.
 - **Not added:** (a) Myfxbook in-neck pattern table: EURUSD and ~60 pairs, nine timeframes, every cell "-", no figures. (b) only TradingView chart ideas and MQL5 product/blog pages without retrievable figures. (c) QuantifiedStrategies rectangle page blocked by a bot check (UNVERIFIED, not used); other hits chart ideas and definition pages. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1026 (not an item; no item added)
+- 2026-12-29 R1026 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~80 candlestick, chart-pattern and indicator terms; least covered: "Meeting lines" 1, "Cup and handle" 2, "Separating lines" 4, "Ladder bottom" 4). Standard searches:
+  (a) meeting lines candlestick EURUSD backtest; (b) cup and handle forex EURUSD automated backtest; (c) separating lines / ladder bottom candlestick forex backtest.
+- **Not added:** (a) MQL5 blog 769814: fetch returned a listing page only, no meeting-lines test or EUR/USD figures; other hits definition pages. (b) LuxAlgo cup-and-handle page: Bulkowski stock statistics only (913 trades, 61% target attainment), no FX, costs or holdout. (c) Myfxbook separating-lines table: EURUSD cells all "-". Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
