@@ -11993,3 +11993,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Keltner channel EURUSD backtest out-of-sample costs; (b) Renko EURUSD strategy backtest; (c) Schaff Trend Cycle EURUSD backtest.
 - **Not added:** (a) MQL5 blog 785861: gold H1 2021-2026, Keltner fade/breakout PF 0.87-1.03, all inside matched random-entry 5-95% band, no holdout, no FX; other hits grid-EA promotions. (b) Trading Realism Renko reversal: ES futures 6 months, 819 trades, gross -$8,750, no costs, no holdout, no FX. (c) MQL5 blog 785999 grid STC EA: EURUSD H1 2020-2026 single in-sample run, net +$12,389 vs equity DD $70,783, no trade count, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1030 (not an item; no item added)
+- 2026-12-29 R1030 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~30 indicator and candlestick terms; least covered: "Pivot reversal" 1, "Concealing baby" 1, "Ultimate oscillator" 3). Standard searches:
+  (a) pivot reversal strategy EURUSD backtest; (b) concealing baby swallow candlestick forex backtest; (c) Ultimate Oscillator EURUSD backtest out-of-sample.
+- **Not added:** (a) TradingView NkmqfEAK: pivot-reversal tradeable win rate 49.3%-51.2% on BTCUSDT/EURUSD/ES1! 30m and 1h once confirmation lag is respected (displayed ~68% is repainting), no costs; fq8iiXQI no figures. (b) only definition pages and already-logged sources. (c) Quantified Strategies UO post paywalled, no figures, no FX. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
