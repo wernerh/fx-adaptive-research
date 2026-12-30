@@ -12071,3 +12071,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) upside gap two crows candlestick EURUSD backtest statistics; (b) Chaikin oscillator EURUSD backtest out-of-sample results; (c) Ehlers center of gravity oscillator forex backtest results.
 - **Not added:** (a) education pages and already-logged sources only. (b) MQL5 784950: Klinger grid EA, EURUSD H1 2020-2026 single in-sample run, net +$12,097 vs equity DD $23,569, no trade count, no holdout. (c) TradingView kxx2VH6l: no figures, SPY only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1043 (not an item; no item added)
+- 2026-12-30 R1043 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~33 indicator and candlestick terms; least covered: "Polarized fractal" 6, "Twiggs" 6, "Thrusting" 7). Standard searches:
+  (a) polarized fractal efficiency EURUSD backtest results; (b) Twiggs money flow forex EURUSD backtest out-of-sample; (c) thrusting line candlestick EURUSD statistics backtest.
+- **Not added:** (a) already-logged TradingView dTukyGTy only. (b) MQL5 786044: EURUSD M15 two-rule EA optimised on 2010-2025, 1,502 trades, PF 1.52, 2026 holdout +$12 at 0.01 lot, filters not fully specified. (c) education pages and already-logged sources. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
