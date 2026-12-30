@@ -12059,3 +12059,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) on neck candlestick pattern EURUSD backtest statistics; (b) rising three methods candlestick forex EURUSD backtest results; (c) deliberation candlestick pattern forex backtest win rate.
 - **Not added:** (a) and (b) Myfxbook pattern tables: EURUSD empty in every timeframe; other hits education pages. (c) TradingView V7zrJCBC: illustrative, asset-less numbers only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1041 (not an item; no item added)
+- 2026-12-30 R1041 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~36 indicator and candlestick terms plus ~20 macro/calendar terms; all already covered; least covered technical terms: "Chande Kroll" 6, "Qstick" 6, "Aroon" 21 with no gold/FX luck-control study logged). Standard searches:
+  (a) EUR/USD intraday return predictability paper 2026 out-of-sample transaction costs; (b) Aroon indicator EURUSD backtest results out-of-sample; (c) Chande Kroll stop forex EURUSD backtest statistics.
+- **Not added:** (a) only already-logged papers. (b) MQL5 787191: gold only, oscillator-follow PF 1.25 but fragile (negative without best 2% of trades, mostly 2026), no holdout, no EUR/USD. (c) education pages and an already-logged gist. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
