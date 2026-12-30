@@ -12077,3 +12077,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) polarized fractal efficiency EURUSD backtest results; (b) Twiggs money flow forex EURUSD backtest out-of-sample; (c) thrusting line candlestick EURUSD statistics backtest.
 - **Not added:** (a) already-logged TradingView dTukyGTy only. (b) MQL5 786044: EURUSD M15 two-rule EA optimised on 2010-2025, 1,502 trades, PF 1.52, 2026 holdout +$12 at 0.01 lot, filters not fully specified. (c) education pages and already-logged sources. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1044 (not an item; no item added)
+- 2026-12-30 R1044 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~40 candlestick and DSP-indicator terms; least covered: "Ehlers MESA" 1, "Tristar" 3, "Three white soldiers" 4). Standard searches:
+  (a) MESA adaptive moving average MAMA FAMA EURUSD backtest out-of-sample; (b) doji tri-star candlestick EURUSD backtest statistics; (c) three white soldiers EURUSD backtest win rate.
+- **Not added:** (a) MQL5 article 23444: EURUSD M30 five-week single window, 203 trades, PF 1.18, no holdout; MQL5 article 23038: six markets 2021-2025 walk-forward, "all filters deteriorate out of sample", no EUR/USD figures in text. (b) only already-logged sources and education pages. (c) Backtrex USD/JPY H1 2016-2026, 2,474 trades, PF 0.75, net -68.6% with commission, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
