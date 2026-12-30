@@ -12053,3 +12053,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) z-score mean reversion EURUSD backtest out-of-sample costs; (b) three black crows candlestick EURUSD backtest statistics; (c) abandoned baby candlestick forex backtest results win rate.
 - **Not added:** (a) MQL5 article 24652: three 20-bar z-score variants on XAUUSD M15 and US30/BTCUSD H4, 2026-01..09, PF 0.18-7.02, no trade counts, spread filter off, no holdout, EUR/USD only in a formula example; TradingView ymvBzYSw: no results, target ranges only. (b) Myfxbook three-black-crows table: EURUSD empty in every timeframe; other hits chart ideas. (c) only the already-logged volity.io page and education/definition pages. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1040 (not an item; no item added)
+- 2026-12-30 R1040 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~80 indicator, candlestick and chart-pattern terms; least covered: "On neck" 3, "Rising three" 5, "Deliberation" 6). Standard searches:
+  (a) on neck candlestick pattern EURUSD backtest statistics; (b) rising three methods candlestick forex EURUSD backtest results; (c) deliberation candlestick pattern forex backtest win rate.
+- **Not added:** (a) and (b) Myfxbook pattern tables: EURUSD empty in every timeframe; other hits education pages. (c) TradingView V7zrJCBC: illustrative, asset-less numbers only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
