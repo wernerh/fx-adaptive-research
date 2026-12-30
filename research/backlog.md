@@ -12035,3 +12035,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) bat harmonic pattern EURUSD backtest results out-of-sample; (b) crab harmonic pattern forex EURUSD backtest statistics; (c) hanging man candlestick EURUSD backtest statistics.
 - **Not added:** (a) only the already-logged TradingView MZSdHs7Y idea and single-chart ideas without figures. (b) TradingView script 6IDKt96R: per-chart "HELD" PRZ share on loaded history, no values, no holdout; other hits already logged. (c) Trendlyne 31610: stock screener, "No backtest run available"; QuantifiedStrategies page bot-blocked (UNVERIFIED, not used). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1037 (not an item; no item added)
+- 2026-12-30 R1037 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~65 candlestick, indicator and calendar terms; least covered: "Takuri" 0, "Kicking" 1, "Sunday gap" 1). Standard searches:
+  (a) takuri line candlestick backtest results win rate; (b) kicking candlestick pattern forex EURUSD backtest statistics; (c) EURUSD weekend gap fill Sunday open statistics backtest.
+- **Not added:** (a) Bulkowski Takuri line: stocks, 66% bullish reversal, rank 47/103, no FX, costs or holdout. (b) Myfxbook kicking table: EURUSD empty in every timeframe. (c) MQL5 blog 781610: gold-only descriptive gap-fill rates (509 weekends), no costs, no rule, no holdout; EUR/USD gap sources already logged. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
