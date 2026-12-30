@@ -12041,3 +12041,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) takuri line candlestick backtest results win rate; (b) kicking candlestick pattern forex EURUSD backtest statistics; (c) EURUSD weekend gap fill Sunday open statistics backtest.
 - **Not added:** (a) Bulkowski Takuri line: stocks, 66% bullish reversal, rank 47/103, no FX, costs or holdout. (b) Myfxbook kicking table: EURUSD empty in every timeframe. (c) MQL5 blog 781610: gold-only descriptive gap-fill rates (509 weekends), no costs, no rule, no holdout; EUR/USD gap sources already logged. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1038 (not an item; no item added)
+- 2026-12-30 R1038 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~27 pattern and indicator terms; least covered: "Gap and go" 0, "Turtle soup" 5, "Andrews pitchfork" 6). Standard searches:
+  (a) turtle soup false breakout strategy EURUSD backtest results; (b) Andrews pitchfork forex EURUSD backtest statistics; (c) gap and go strategy forex EURUSD backtest win rate.
+- **Not added:** (a) only already-logged turtle-soup sources and chart ideas. (b) EarnForex guide: no backtest, unattributed "80%" median-line claim. (c) cTrader 1129: NAS100 vendor figures (PF 1.40, no costs, no holdout); MQL5 783576: gold, PF 0.79, negative holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
