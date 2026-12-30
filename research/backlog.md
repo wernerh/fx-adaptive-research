@@ -12065,3 +12065,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) EUR/USD intraday return predictability paper 2026 out-of-sample transaction costs; (b) Aroon indicator EURUSD backtest results out-of-sample; (c) Chande Kroll stop forex EURUSD backtest statistics.
 - **Not added:** (a) only already-logged papers. (b) MQL5 787191: gold only, oscillator-follow PF 1.25 but fragile (negative without best 2% of trades, mostly 2026), no holdout, no EUR/USD. (c) education pages and an already-logged gist. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1042 (not an item; no item added)
+- 2026-12-30 R1042 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~50 indicator and candlestick terms; least covered: "Upside gap two crows" 3, "Center of gravity" 6, "Chaikin oscillator" 6). Standard searches:
+  (a) upside gap two crows candlestick EURUSD backtest statistics; (b) Chaikin oscillator EURUSD backtest out-of-sample results; (c) Ehlers center of gravity oscillator forex backtest results.
+- **Not added:** (a) education pages and already-logged sources only. (b) MQL5 784950: Klinger grid EA, EURUSD H1 2020-2026 single in-sample run, net +$12,097 vs equity DD $23,569, no trade count, no holdout. (c) TradingView kxx2VH6l: no figures, SPY only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
