@@ -12281,3 +12281,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) displaced moving average strategy EURUSD backtest results profit factor trades; (b) percentage price oscillator PPO EURUSD backtest results out-of-sample; (c) speed resistance lines strategy forex EURUSD backtest statistics.
 - **Not added:** (a) DMA hits were generic MT4 tester reports without DMA rules or EUR/USD DMA statistics. (b) MQL5 blog 785522 grid PPO EA: EURUSD H1 2020-2026, net $2,639 vs equity DD $2,070, no trade count, no PF, grid exits, no holdout; StockCharts PPO SystemTrader articles are US equities. (c) LuxAlgo speed resistance lines: indicator page only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1078 (not an item; no item added)
+- 2026-12-31 R1078 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~50 indicator and pattern terms; least covered: "Wilder volatility"/"Volatility system" 0, "Bollinger %b" 4, "Psychological line" 7). Standard searches:
+  (a) Wilder volatility system strategy EURUSD backtest results profit factor trades; (b) Bollinger %b strategy EURUSD backtest results out-of-sample; (c) psychological line PSY indicator forex EURUSD backtest statistics.
+- **Not added:** (a) TradingView YReIYYzc ATR Pro Trend System: PF 1.89-2.44 claimed over unnamed markets 2015-2025, no asset, trade count, costs or holdout. (b) %b hits without %b-specific EUR/USD statistics. (c) abouttrading substack PSY article: paywalled, no figures. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
