@@ -12287,3 +12287,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Wilder volatility system strategy EURUSD backtest results profit factor trades; (b) Bollinger %b strategy EURUSD backtest results out-of-sample; (c) psychological line PSY indicator forex EURUSD backtest statistics.
 - **Not added:** (a) TradingView YReIYYzc ATR Pro Trend System: PF 1.89-2.44 claimed over unnamed markets 2015-2025, no asset, trade count, costs or holdout. (b) %b hits without %b-specific EUR/USD statistics. (c) abouttrading substack PSY article: paywalled, no figures. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1079 (not an item; no item added)
+- 2026-12-31 R1079 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~57 indicator and pattern terms; least covered: "Trend vigor" 0, "Moving average envelope" 1, "Coral trend" 5). Standard searches:
+  (a) Ehlers trend vigor indicator EURUSD backtest results; (b) moving average envelope strategy EURUSD backtest results profit factor trades out-of-sample; (c) coral trend indicator strategy EURUSD backtest results.
+- **Not added:** (a) R-bloggers Trend Vigor IV: 30 US ETFs, no FX, holdout 2011-2014 PF 1.46 on 482 trades, no costs. (b) MQL5 blog 777080: undisclosed five-module EURUSD EA, 4,744 trades, PF 1.23, optimised in-sample, no holdout, no envelope rules. (c) TradingView kc6Itas8 Coral Trend Pullback: rules only, no results. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
