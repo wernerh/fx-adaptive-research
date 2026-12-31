@@ -12275,3 +12275,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Elder Thermometer indicator backtest EURUSD; (b) Chande Trend Score backtest forex results; (c) Ehlers Elegant Oscillator backtest EUR/USD.
 - **Not added:** (a) fxcodebase Elder's Market Thermometer thread: indicator code only, no results. (b) Tradingpedia Chande TrendScore page: definition only (-10..+10 over 20 closes), no results. (c) TradingView pppgminz Elegant Oscillator Backtest [loxx]: protected script, no reported asset, period, trades or PF. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1077 (not an item; no item added)
+- 2026-12-31 R1077 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~150 indicator and pattern terms; least covered: "Displaced moving average" 0, "Percentage price oscillator" 0, "Speed resistance" 0; "Average true range", "Historical volatility", "Typical price", "Weighted close" 0 skipped as building blocks, not rules). Standard searches:
+  (a) displaced moving average strategy EURUSD backtest results profit factor trades; (b) percentage price oscillator PPO EURUSD backtest results out-of-sample; (c) speed resistance lines strategy forex EURUSD backtest statistics.
+- **Not added:** (a) DMA hits were generic MT4 tester reports without DMA rules or EUR/USD DMA statistics. (b) MQL5 blog 785522 grid PPO EA: EURUSD H1 2020-2026, net $2,639 vs equity DD $2,070, no trade count, no PF, grid exits, no holdout; StockCharts PPO SystemTrader articles are US equities. (c) LuxAlgo speed resistance lines: indicator page only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
