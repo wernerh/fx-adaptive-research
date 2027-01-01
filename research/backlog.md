@@ -12305,3 +12305,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) price zone oscillator strategy EURUSD backtest results; (b) Ehlers decycler trading strategy forex EURUSD backtest results; (c) Bill Williams accelerator oscillator strategy EURUSD backtest profit factor trades.
 - **Not added:** (a) thinkorswim PriceZoneOscillatorLX: rules only, no results. (b) only indicator scripts and the already-logged MQL5 23444. (c) TradingView yPiJgjyR AC backtest: no results; MQL5 787329 AO on gold H1: PF 1.13-1.17, at or inside random-entry band, fragile to top 2% of trades, no holdout, no EUR/USD. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1082 (not an item; no item added)
+- 2027-01-01 R1082 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/backlog.md (least covered: "Bill Williams fractal" 0, "True Strength" 2, "VHF" 2). Standard searches:
+  (a) Bill Williams fractal breakout strategy EURUSD backtest results profit factor trades; (b) vertical horizontal filter VHF strategy EURUSD backtest out-of-sample; (c) True Strength Index TSI strategy EURUSD backtest costs.
+- **Not added:** (a) MQL5 article 23575 First Fractal Breakout: DE40 M5 full-period optimised (440 trades, no PF, no holdout) and XAUUSD split PF 1.33 -> 1.30, no EUR/USD, spread not stated. (b) only already-logged sources (TradingView 9t7qidqL, MQL5 786044, Unger Academy Euro FX prior-day breakout, a variant of already-tested S006). (c) MQL5 blog 787008 grid TSI EA: EURUSD H4 2020-2026, $4.46 cent vs DD $2.05 cent, no trade count, no PF, no holdout. Nothing gives a fixed, signed, EUR/USD-testable rule with independent holdout evidence.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
