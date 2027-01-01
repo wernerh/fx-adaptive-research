@@ -12413,3 +12413,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) EUR/USD volatility risk premium predicting returns out of sample; (b) PBOC USD/CNY fixing surprise -> EUR/USD Asian session; (c) Kalman-filter trend following on EUR/USD with costs and holdout.
 - **Not added:** (a) only already-logged sources (CEPR DP9549, forward-vol papers); implied-vol data not in the repo. (b) ING/FXStreet 2024-03-25: yuan-only moves, no EUR/USD statistics; fixing consensus data not in the repo. (c) MQL5 article 24567: EUR/USD PF 0.89, Sharpe -1.17, no costs stated, no holdout; TradingView nd8EpyQ5: ETH only, no results. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1100 (not an item; no item added)
+- 2027-01-01 R1100 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (least covered: "EU-Bond" 0, "ECB minutes" 1, "Fed Chair testimony" 1). Searches (standard + one extended):
+  (a) ECB monetary policy accounts release -> EUR/USD; (b) Fed Chair semiannual testimony -> EUR/USD intraday; (c) EU-Bond (NGEU) syndication days -> EUR.
+- **Not added:** (a) Admiral Markets 2026: qualitative only; VoxEU/CEPR DP 21606 (ECB FX communication 2002-2023): no systematic intended-direction EUR effect, effects fade within days, no rule/costs/OOS; ECB accounts release dates are also not in the repo. (b) XTB 2024-03-06: single event, no numbers; ~2 testimonies/year gives too few dev events for the power floor (lesson R090). (c) Commission syndication list failed to load; no source ties syndication days to EUR/USD returns. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
