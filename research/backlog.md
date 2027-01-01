@@ -12401,3 +12401,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) US weekly jobless claims -> EUR/USD reaction statistics; (b) Ifo business climate release -> EUR/USD intraday; (c) DST transition weeks -> EUR/USD returns.
 - **Not added:** (a) XTB 2026-01-08: single release, "mixed" reaction, no pips; surprise needs consensus data (B6 blocked). (b) FXStreet 2026-01-26: preview only, no statistics. (c) Durham/Nower news page: weekly-average depreciation during DST across ten currencies, no magnitude, no EUR/USD result, USD effect "minimal"; ~12 transition windows on dev, no power. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1098 (not an item; no item added)
+- 2027-01-01 R1098 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (least covered: "Savor" 0, "night effect" 1, "Moskowitz" 3). Standard searches:
+  (a) macro-announcement-day premium in currency returns; (b) time-series momentum EUR/USD out-of-sample net of costs; (c) FX intraday vs overnight return decomposition.
+- **Not added:** (a) Du (NAU WP): dollar-index exposure priced in stocks on announcement days, no FX return or rule; Ai/Bansal/Guo NBER 31923: equity survey, FX only via citations (FOMC currency premium already covered by the Mueller et al. entries). (b) search returned only multi-currency cross-sectional/TSMOM papers, none EUR/USD-specific with costs and holdout; none opened beyond the list (not logged as sources). (c) Fortuin 2022 thesis: US equities only; FX analogue (Krohn/Mueller/Whelan) already in repo. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
