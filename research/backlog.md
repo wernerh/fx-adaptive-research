@@ -12419,3 +12419,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) ECB monetary policy accounts release -> EUR/USD; (b) Fed Chair semiannual testimony -> EUR/USD intraday; (c) EU-Bond (NGEU) syndication days -> EUR.
 - **Not added:** (a) Admiral Markets 2026: qualitative only; VoxEU/CEPR DP 21606 (ECB FX communication 2002-2023): no systematic intended-direction EUR effect, effects fade within days, no rule/costs/OOS; ECB accounts release dates are also not in the repo. (b) XTB 2024-03-06: single event, no numbers; ~2 testimonies/year gives too few dev events for the power floor (lesson R090). (c) Commission syndication list failed to load; no source ties syndication days to EUR/USD returns. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1101 (not an item; no item added)
+- 2027-01-01 R1101 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "Juneteenth" 3, "CFTC" 4, "ISM" 4). Standard searches:
+  (a) CFTC positioning extremes -> EUR/USD returns; (b) Juneteenth US-holiday EUR/USD behaviour; (c) ISM manufacturing release -> EUR/USD reaction.
+- **Not added:** (a) FXStreet 2026-12-07: EUR crowded-short mean 12-week change -0.04% (6 episodes), crowded-long hit 54.7% vs 47.1% base, no t-stats/costs/holdout; weekly horizon and CFTC data outside the repo's intraday scope. (b) XTB 2026-06-19: qualitative only; ~1 event/year. (c) FXStreet 2018-09-03: unsigned average moves over 5 releases; signed effect needs consensus (B6 blocked). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
