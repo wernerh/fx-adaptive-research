@@ -12425,3 +12425,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) CFTC positioning extremes -> EUR/USD returns; (b) Juneteenth US-holiday EUR/USD behaviour; (c) ISM manufacturing release -> EUR/USD reaction.
 - **Not added:** (a) FXStreet 2026-12-07: EUR crowded-short mean 12-week change -0.04% (6 episodes), crowded-long hit 54.7% vs 47.1% base, no t-stats/costs/holdout; weekly horizon and CFTC data outside the repo's intraday scope. (b) XTB 2026-06-19: qualitative only; ~1 event/year. (c) FXStreet 2018-09-03: unsigned average moves over 5 releases; signed effect needs consensus (B6 blocked). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1102 (not an item; no item added)
+- 2027-01-01 R1102 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (least covered "Fed blackout" 3, "ECB blackout" 4, "NFP revision" 2, "dot plot" 8). Standard searches:
+  (a) FOMC blackout / pre-announcement drift -> USD; (b) dot-plot (SEP) vs non-SEP FOMC meetings -> EUR/USD; (c) NFP surprises/revisions -> EUR/USD.
+- **Not added:** (a) Liberty Street 2018: equities only; the press-conference split vanished in 2019 (all meetings have one); FX version (Karnaukh) already logged and tested nearby. (b) XTB 2026-12-09: single event, release move reversed same day. (c) FXStreet 2021-09-02: 14 releases, unsigned/unclear convention, fades by 60 min, needs consensus data (B6 blocked). Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
