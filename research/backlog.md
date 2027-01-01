@@ -12329,3 +12329,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) forecast oscillator Chande strategy EURUSD backtest results; (b) WaveTrend oscillator strategy EURUSD backtest profit factor trades; (c) Jurik moving average strategy forex EURUSD backtest out-of-sample.
 - **Not added:** (a) TradingView UzWNaJp8: bar-colour script, no results; other hits already logged. (b) TradingView JBkhGG04 MA Shift WaveTrend: ETH/USD 4H, 224 trades, no PF, no holdout, no EUR/USD. (c) no Jurik results; MQL5 article 20488 EURUSD D1 SMA 30/60 crossover 2022-2025, 135 trades, PF < 1, ML variants in-sample only; forextsd arttrader_v1_5 EURUSD H1 2001-2006, 949 trades, PF 0.93. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1086 (not an item; no item added)
+- 2027-01-01 R1086 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (least covered: "Voss" 0, "Universal oscillator" 0, "Market meanness" 0). Standard searches:
+  (a) Ehlers Voss predictive filter strategy EURUSD backtest results; (b) Ehlers Universal Oscillator strategy forex EURUSD backtest profit factor trades; (c) Market Meanness Index filter strategy EURUSD backtest out-of-sample.
+- **Not added:** (a) TradingView CymW3DRi: XBTUSD 4h 2016-2020, Sharpe 0.361, no trades/PF/costs/holdout, no EUR/USD. (b) thinkorswim UniversalOscillatorStrat: rules only, no results. (c) TradingView idea tKAOrxs6: unquantified; MQL5 article 22911 (EURUSD H1 MACD, OOS 2023-08..2024-12): naive 673 trades -350.1 pips gross, tuned gate 21 trades +67.0 gross, no costs, author calls it not robust. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
