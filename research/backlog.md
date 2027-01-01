@@ -12353,3 +12353,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Fed H.4.1 weekly balance-sheet release -> next-day EUR/USD; (b) US Treasury auction tail -> intraday EUR/USD reaction; (c) ECB weekly financial statement -> euro intraday.
 - **Not added:** (a) and (c) returned only data pages and already-logged papers (NY Fed SR1188, BoC SWP 2025-29, Krohn, Somogyi, Bundesbank 972880); no FX evidence for either weekly release. (b) EBC and forex.com explainers: qualitative dollar link, yield-only or hypothetical numbers; a tail signal also needs when-issued yields not in the repo. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1090 (not an item; no item added)
+- 2027-01-01 R1090 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ on cross-asset/positioning terms (least covered: "retail sentiment" 1, "gold lead" 1, "10-year yield" 1). Standard searches:
+  (a) retail trader sentiment contrarian EUR/USD backtest; (b) gold lead-lag -> EUR/USD intraday; (c) US 10-year yield change -> intraday EUR/USD lead-lag; plus (d) academic retail FX positioning / order-flow papers.
+- **Not added:** (a) DailyFX SSI page: snapshot only, no figures; (d) academic hits all already logged, and position-ratio data are not in the repo. (b) rahulsp-research cross-asset study: no lead-lag for gold at M1 (negative OOS R^2), no EUR/USD; CXO: no exploitable predictive relationship weekly/monthly 1999-2016. (c) commentary only; yield data not in the repo. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
