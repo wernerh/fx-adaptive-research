@@ -12299,3 +12299,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) Savitzky-Golay filter trading strategy EURUSD backtest results; (b) Kirshenbaum bands strategy forex backtest results; (c) Ehlers Rocket RSI backtest EURUSD results.
 - **Not added:** (a) MQL5 article 24393 Savitzky-Golay crossover EA: EURUSD 1,411 trades, PF 0.87, net loss, costs and dates not stated, no holdout (signed negative; not a candidate). (b) no Kirshenbaum-specific test found. (c) TASC May 2018 RocketRSI: DJIA stocks only, in-sample optimised, no costs, no holdout. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1081 (not an item; no item added)
+- 2027-01-01 R1081 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (~80 indicator and pattern terms; least covered: "Price zone oscillator" 0, "Decycler" 5, "Accelerator oscillator" 6). Standard searches:
+  (a) price zone oscillator strategy EURUSD backtest results; (b) Ehlers decycler trading strategy forex EURUSD backtest results; (c) Bill Williams accelerator oscillator strategy EURUSD backtest profit factor trades.
+- **Not added:** (a) thinkorswim PriceZoneOscillatorLX: rules only, no results. (b) only indicator scripts and the already-logged MQL5 23444. (c) TradingView yPiJgjyR AC backtest: no results; MQL5 787329 AO on gold H1: PF 1.13-1.17, at or inside random-entry band, fragile to top 2% of trades, no holdout, no EUR/USD. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
