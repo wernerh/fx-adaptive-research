@@ -12509,3 +12509,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) German trade balance release -> EUR/USD; (b) euro-area retail sales release -> EUR/USD; (c) US housing starts release -> EUR/USD.
 - **Not added:** (a) XTB 2026-03-10: single release, ~+0.2%, surprise-conditional, no sample/costs/holdout. (b) XTB 2025-12-04: single release, negligible reaction, no figure. (c) XTB 2021-08-18: single release, small reaction, no measured move. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1116 (not an item; no item added)
+- 2027-01-02 R1116 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; all ten candidate terms at 4+ files; picked "Sentix" 4, "M3" 4, "durable goods" 4). Standard searches:
+  (a) Sentix investor confidence release -> EUR/USD; (b) euro-area M3 money supply release -> EUR/USD; (c) US durable goods orders release -> EUR/USD.
+- **Not added:** (a) FXStreet 2026-08-10: single release, move attributed to the dollar after NFP, Sentix effect not isolated. (b) Continuum Economics 2024-01-26: single release, EUR/USD barely reacted, no figures. (c) FXStreet 2022-05-25: single-release preview, qualitative, surprise-conditional. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
