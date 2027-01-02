@@ -12491,3 +12491,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) lagged US 10y real yield (TIPS) change -> next-day EUR/USD; (b) lagged 2-year US-German spread change -> next-day EUR/USD; (c) US breakeven inflation change -> EUR/USD.
 - **Not added:** (a) Volmageddon 2026-04-06: contemporaneous, in-sample, broad dollar not EUR/USD, no rule/costs/holdout. (b) FXCM 2023-06-27: one unqualified 0.77 correlation; Macquarie WP 16-07 monthly, excludes EUR, no costs. (c) breakeven insignificant even same-day. Nothing gives a fixed, signed, cost-inclusive lagged EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1113 (not an item; no item added)
+- 2027-01-02 R1113 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "Chinese trade" 1, "US Treasury refunding" 1, "copper" 5). Standard searches:
+  (a) China trade balance release -> EUR/USD; (b) US Treasury quarterly refunding announcement -> EUR/USD; (c) lagged copper return -> next-day EUR/USD.
+- **Not added:** (a) FXStreet 2019-01-14: single release, qualitative, EUR/USD actually +13 pips that day, no sample/test. (b) MarketPulse 2023-11-01: single event, no EUR/USD figure (only 10y yield -14.6 bp); 4 events/year, ~24 dev observations. (c) UCD Cosmos copper XGBoost page: copper price only, no FX, random (non-time-ordered) split, no costs. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
