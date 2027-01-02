@@ -12443,3 +12443,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) month-end Treasury index extension -> USD / EUR/USD; (b) retail order-book / round-number order clustering -> EUR/USD predictability; (c) Italian election / sovereign political event risk -> EUR/USD.
 - **Not added:** (a) NY Fed Liberty Street 2024-09 (rev. 2025-10): BrokerTec Treasuries 2020-2024, month-end volume +46%, price impact -28%; no FX or price-move figures (month-end FX already covered by B1/B8/E007). (b) Lallouache & Abergel arXiv 1307.5440: EBS EUR/USD 2010-2012 price clustering at round numbers, descriptive only, no rule or costs. (c) CME Group 2018-02-26 (Norland): pre-event options skew for one Italian election, no realised moves. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1105 (not an item; no item added)
+- 2027-01-02 R1105 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "full moon" 2, "Swiss National Bank" 2, "quad witching" 2, "flash crash" 2). Standard searches:
+  (a) lunar cycle / full moon -> currency returns; (b) SNB monetary policy assessment -> EUR/USD; (c) quarterly equity-derivative expiry (quad witching) -> EUR/USD.
+- **Not added:** (a) MQL5 article 19530: EUR/USD weekly ML, test set reused for early stopping, likely same-bar leakage, no trades/costs/tests. (b) SNB QB 2020/1: CHF reaction to rate changes only, no EUR/USD figure; SNB dates not in the repo calendar and ~4 events/year. (c) babypips 2026-12-18: no FX statistics. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
