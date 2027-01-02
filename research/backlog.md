@@ -12449,3 +12449,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) lunar cycle / full moon -> currency returns; (b) SNB monetary policy assessment -> EUR/USD; (c) quarterly equity-derivative expiry (quad witching) -> EUR/USD.
 - **Not added:** (a) MQL5 article 19530: EUR/USD weekly ML, test set reused for early stopping, likely same-bar leakage, no trades/costs/tests. (b) SNB QB 2020/1: CHF reaction to rate changes only, no EUR/USD figure; SNB dates not in the repo calendar and ~4 events/year. (c) babypips 2026-12-18: no FX statistics. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1106 (not an item; no item added)
+- 2027-01-02 R1106 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "ex-dividend" 1, "Sintra" 3-4, "Diwali" 3). Standard searches:
+  (a) April/May dividend-season repatriation -> EUR/USD; (b) ECB Sintra forum -> EUR/USD; (c) Diwali / Indian festival flows -> EUR/USD.
+- **Not added:** (a) SocGen via investingLive 2024-04-03: DXY -0.5% April / +0.9% May, 65% of years since 2004, no EUR/USD, tests, costs or holdout; monthly horizon gives ~2 dev observations per month (no power). (b) ING via FXStreet 2025-07-02: one event, qualitative. (c) Hits concern INR/gold only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
