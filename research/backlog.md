@@ -12455,3 +12455,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) April/May dividend-season repatriation -> EUR/USD; (b) ECB Sintra forum -> EUR/USD; (c) Diwali / Indian festival flows -> EUR/USD.
 - **Not added:** (a) SocGen via investingLive 2024-04-03: DXY -0.5% April / +0.9% May, 65% of years since 2004, no EUR/USD, tests, costs or holdout; monthly horizon gives ~2 dev observations per month (no power). (b) ING via FXStreet 2025-07-02: one event, qualitative. (c) Hits concern INR/gold only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1107 (not an item; no item added)
+- 2027-01-02 R1107 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "Treasury International Capital" 5, "GDP advance" 8, "Philly Fed" 12). Standard searches:
+  (a) US TIC capital-flow release -> EUR/USD; (b) US advance GDP surprise -> EUR/USD intraday; (c) Philadelphia Fed manufacturing index -> EUR/USD.
+- **Not added:** (a) FRED FORTREASNET16713: monthly euro-area Treasury flows, ~6-week lag, no FX figures, no dev power at monthly horizon. (b) Dukascopy 2021-10-28: one release, +15/-10 pips, no statistics; surprise sign needs consensus data not in repo. (c) FXStreet 2023-08-17: one release, DXY only. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
