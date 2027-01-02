@@ -12473,3 +12473,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) German factory orders release -> EUR/USD; (b) UoM consumer sentiment -> EUR/USD intraday; (c) December / year-end USD seasonality (cross-currency basis, G-SIB) -> EUR/USD.
 - **Not added:** (a) FXStreet 2019-09-05: single-release preview, qualitative. (b) FXStreet 2018-07-12: five releases, ~10 pips / 15 min, surprise-conditional ranges only, needs consensus data not in repo. (c) CME Group 2026-11-25: G5 basket since 2000, no EUR figure, magnitude or test, ~6 dev Decembers. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1110 (not an item; no item added)
+- 2027-01-02 R1110 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "core PCE" 0, "ECB bank lending survey" 6, "debt ceiling" 11). Standard searches:
+  (a) US core PCE release -> EUR/USD; (b) ECB bank lending survey release -> EUR/USD; (c) US debt-ceiling episodes -> EUR/USD.
+- **Not added:** (a) FXStreet 2026-12-22: ranges only (15 pre-Christmas days, 11 2026 days), direction held 4/11, no costs or holdout. (b) ECB press release 2026-10-27: no release time, no FX reaction; 4 events/year. (c) ING THINK 2023-05-10: qualitative desk view; ~1-2 dev episodes. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
