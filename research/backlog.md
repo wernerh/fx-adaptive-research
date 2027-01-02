@@ -12479,3 +12479,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) US core PCE release -> EUR/USD; (b) ECB bank lending survey release -> EUR/USD; (c) US debt-ceiling episodes -> EUR/USD.
 - **Not added:** (a) FXStreet 2026-12-22: ranges only (15 pre-Christmas days, 11 2026 days), direction held 4/11, no costs or holdout. (b) ECB press release 2026-10-27: no release time, no FX reaction; 4 events/year. (c) ING THINK 2023-05-10: qualitative desk view; ~1-2 dev episodes. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1111 (not an item; no item added)
+- 2027-01-02 R1111 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "crude oil inventor" 1, "Eurostat GDP" 3, "French CPI" 3, "Spanish CPI" 3). Standard searches:
+  (a) Eurostat preliminary flash GDP -> EUR/USD; (b) French/Spanish preliminary CPI -> EUR/USD; (c) EIA weekly crude inventories -> EUR/USD.
+- **Not added:** (a) FXStreet 2019-01-31: unsigned 10-70 pip range from a proprietary map, surprise-conditional, no sample/costs/holdout, needs consensus data (B6 blocked). (b) XTB 2025-06-27: one release, +0.2% on a beat, surprise-conditional. (c) FXStreet 2019-07-24: WTI only, no FX figure. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
