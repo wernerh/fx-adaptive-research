@@ -12497,3 +12497,9 @@ Trial count so far on dev: **265** (E001: 7, E006: 14, E004: 1, E007: 4, E008: 4
   (a) China trade balance release -> EUR/USD; (b) US Treasury quarterly refunding announcement -> EUR/USD; (c) lagged copper return -> next-day EUR/USD.
 - **Not added:** (a) FXStreet 2019-01-14: single release, qualitative, EUR/USD actually +13 pips that day, no sample/test. (b) MarketPulse 2023-11-01: single event, no EUR/USD figure (only 10y yield -14.6 bp); 4 events/year, ~24 dev observations. (c) UCD Cosmos copper XGBoost page: copper price only, no FX, random (non-time-ordered) split, no costs. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
 - New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
+
+### Refill note R1114 (not an item; no item added)
+- 2027-01-02 R1114 refill pass (no ready item, no run queued; last run 51903571367 recorded as E055). Keyword check over research/, knowledge/, agent_logs/ (saturated; least covered "Chicago Fed National" 2, "euro-area unemployment" 9, "current account" 11). Standard searches:
+  (a) euro-area unemployment release -> EUR/USD; (b) Chicago Fed National Activity Index release -> EUR/USD; (c) euro-area monthly current account (ECB BoP) -> EUR/USD.
+- **Not added:** (a) XTB 2025-09-01: single release, -0.1% giveback, surprise-conditional, no sample/costs/holdout. (b) FXStreet 2022-09-26: explicitly no significant dollar impact, no EUR/USD figure. (c) ECB press release 2025-10-20: statistics only, no release time or FX reaction. Nothing gives a fixed, signed, cost-inclusive EUR/USD effect with a holdout.
+- New sources logged in research/academic_studies.md. 0 trials used (dev 265, val 9, total 274).
